@@ -1,0 +1,46 @@
+[
+  {
+    "text": "Si",
+    "startMs": 0,
+    "endMs": 160,
+    "timestampMs": 80,
+    "confidence": null
+  },
+  {
+    "text": " Tol,",
+    "startMs": 240,
+    "endMs": 640,
+    "timestampMs": 440,
+    "confidence": null
+  },
+  {
+    "text": " lumingon",
+    "startMs": 1040,
+    "endMs": 1600,
+    "timestampMs": 1320,
+    "confidence": null
+  },
+  {
+    "text": " para",
+    "startMs": 1680,
+    "endMs": 1840,
+    "timestampMs": 1760,
+    "confidence": null
+  },
+  {
+    "text": " magyabang.",
+    "startMs": 1960,
+    "endMs": 2800,
+    "timestampMs": 2380,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Nadulas.",
+    "startMs": 3040,
+    "endMs": 3840,
+    "timestampMs": 3440,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

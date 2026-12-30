@@ -1,0 +1,74 @@
+[
+  {
+    "text": "At",
+    "startMs": 0,
+    "endMs": 240,
+    "timestampMs": 120,
+    "confidence": null
+  },
+  {
+    "text": " bakit",
+    "startMs": 360,
+    "endMs": 560,
+    "timestampMs": 460,
+    "confidence": null
+  },
+  {
+    "text": " ipinapasa",
+    "startMs": 640,
+    "endMs": 1120,
+    "timestampMs": 880,
+    "confidence": null
+  },
+  {
+    "text": " natin",
+    "startMs": 1160,
+    "endMs": 1440,
+    "timestampMs": 1300,
+    "confidence": null
+  },
+  {
+    "text": " ang",
+    "startMs": 1520,
+    "endMs": 1600,
+    "timestampMs": 1560,
+    "confidence": null
+  },
+  {
+    "text": " bayad?",
+    "startMs": 1720,
+    "endMs": 2440,
+    "timestampMs": 2080,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Walang",
+    "startMs": 2480,
+    "endMs": 2640,
+    "timestampMs": 2560,
+    "confidence": null
+  },
+  {
+    "text": " konduktor,",
+    "startMs": 2720,
+    "endMs": 3627,
+    "timestampMs": 3174,
+    "confidence": null
+  },
+  {
+    "text": " walang",
+    "startMs": 3653,
+    "endMs": 3840,
+    "timestampMs": 3747,
+    "confidence": null
+  },
+  {
+    "text": " makina.",
+    "startMs": 3960,
+    "endMs": 4800,
+    "timestampMs": 4380,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

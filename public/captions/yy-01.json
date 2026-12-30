@@ -1,0 +1,81 @@
+[
+  {
+    "text": "Ang",
+    "startMs": 0,
+    "endMs": 240,
+    "timestampMs": 120,
+    "confidence": null
+  },
+  {
+    "text": " yo-yo",
+    "startMs": 400,
+    "endMs": 640,
+    "timestampMs": 520,
+    "confidence": null
+  },
+  {
+    "text": " na",
+    "startMs": 680,
+    "endMs": 720,
+    "timestampMs": 700,
+    "confidence": null
+  },
+  {
+    "text": " nilaro",
+    "startMs": 800,
+    "endMs": 1120,
+    "timestampMs": 960,
+    "confidence": null
+  },
+  {
+    "text": " mo?",
+    "startMs": 1240,
+    "endMs": 1440,
+    "timestampMs": 1340,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Pinoy",
+    "startMs": 1920,
+    "endMs": 2160,
+    "timestampMs": 2040,
+    "confidence": null
+  },
+  {
+    "text": " ang",
+    "startMs": 2200,
+    "endMs": 2240,
+    "timestampMs": 2220,
+    "confidence": null
+  },
+  {
+    "text": " nagpasikat",
+    "startMs": 2280,
+    "endMs": 2800,
+    "timestampMs": 2540,
+    "confidence": null
+  },
+  {
+    "text": " niyan",
+    "startMs": 2840,
+    "endMs": 2960,
+    "timestampMs": 2900,
+    "confidence": null
+  },
+  {
+    "text": " sa",
+    "startMs": 3000,
+    "endMs": 3040,
+    "timestampMs": 3020,
+    "confidence": null
+  },
+  {
+    "text": " Amerika.",
+    "startMs": 3120,
+    "endMs": 3840,
+    "timestampMs": 3480,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

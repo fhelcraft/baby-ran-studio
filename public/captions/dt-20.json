@@ -1,0 +1,94 @@
+[
+  {
+    "text": "Hindi",
+    "startMs": 0,
+    "endMs": 320,
+    "timestampMs": 160,
+    "confidence": null
+  },
+  {
+    "text": " rin",
+    "startMs": 400,
+    "endMs": 480,
+    "timestampMs": 440,
+    "confidence": null
+  },
+  {
+    "text": " permanente",
+    "startMs": 560,
+    "endMs": 1200,
+    "timestampMs": 880,
+    "confidence": null
+  },
+  {
+    "text": " ang",
+    "startMs": 1240,
+    "endMs": 1280,
+    "timestampMs": 1260,
+    "confidence": null
+  },
+  {
+    "text": " kabataan,",
+    "startMs": 1360,
+    "endMs": 2400,
+    "timestampMs": 1880,
+    "confidence": null
+  },
+  {
+    "text": " at",
+    "startMs": 2480,
+    "endMs": 2560,
+    "timestampMs": 2520,
+    "confidence": null
+  },
+  {
+    "text": " ang",
+    "startMs": 2640,
+    "endMs": 2720,
+    "timestampMs": 2680,
+    "confidence": null
+  },
+  {
+    "text": " mga",
+    "startMs": 2760,
+    "endMs": 2960,
+    "timestampMs": 2860,
+    "confidence": null
+  },
+  {
+    "text": " araw",
+    "startMs": 3040,
+    "endMs": 3360,
+    "timestampMs": 3200,
+    "confidence": null
+  },
+  {
+    "text": " na",
+    "startMs": 3440,
+    "endMs": 3520,
+    "timestampMs": 3480,
+    "confidence": null
+  },
+  {
+    "text": " akala",
+    "startMs": 3600,
+    "endMs": 3920,
+    "timestampMs": 3760,
+    "confidence": null
+  },
+  {
+    "text": " mo'y",
+    "startMs": 3960,
+    "endMs": 4160,
+    "timestampMs": 4060,
+    "confidence": null
+  },
+  {
+    "text": " paulit-ulit.",
+    "startMs": 4200,
+    "endMs": 5680,
+    "timestampMs": 4940,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

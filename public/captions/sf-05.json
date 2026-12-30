@@ -1,0 +1,74 @@
+[
+  {
+    "text": "Araw",
+    "startMs": 0,
+    "endMs": 320,
+    "timestampMs": 160,
+    "confidence": null
+  },
+  {
+    "text": " 30,",
+    "startMs": 360,
+    "endMs": 1520,
+    "timestampMs": 940,
+    "confidence": null
+  },
+  {
+    "text": " tatlo",
+    "startMs": 1640,
+    "endMs": 1840,
+    "timestampMs": 1740,
+    "confidence": null
+  },
+  {
+    "text": " na",
+    "startMs": 1920,
+    "endMs": 2000,
+    "timestampMs": 1960,
+    "confidence": null
+  },
+  {
+    "text": " ang",
+    "startMs": 2040,
+    "endMs": 2080,
+    "timestampMs": 2060,
+    "confidence": null
+  },
+  {
+    "text": " pader",
+    "startMs": 2160,
+    "endMs": 2400,
+    "timestampMs": 2280,
+    "confidence": null
+  },
+  {
+    "text": " mo.",
+    "startMs": 2480,
+    "endMs": 3120,
+    "timestampMs": 2800,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Hanggang",
+    "startMs": 3200,
+    "endMs": 3600,
+    "timestampMs": 3400,
+    "confidence": null
+  },
+  {
+    "text": " tuhod",
+    "startMs": 3640,
+    "endMs": 3920,
+    "timestampMs": 3780,
+    "confidence": null
+  },
+  {
+    "text": " lahat.",
+    "startMs": 4000,
+    "endMs": 4880,
+    "timestampMs": 4440,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

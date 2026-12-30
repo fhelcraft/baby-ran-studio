@@ -1,0 +1,89 @@
+[
+  {
+    "text": "Pero",
+    "startMs": 0,
+    "endMs": 240,
+    "timestampMs": 120,
+    "confidence": null
+  },
+  {
+    "text": " si",
+    "startMs": 320,
+    "endMs": 400,
+    "timestampMs": 360,
+    "confidence": null
+  },
+  {
+    "text": " Boyet,",
+    "startMs": 520,
+    "endMs": 1120,
+    "timestampMs": 820,
+    "confidence": null
+  },
+  {
+    "text": " umupo",
+    "startMs": 1200,
+    "endMs": 1520,
+    "timestampMs": 1360,
+    "confidence": null
+  },
+  {
+    "text": " talaga.",
+    "startMs": 1600,
+    "endMs": 2400,
+    "timestampMs": 2000,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Kumuha",
+    "startMs": 2480,
+    "endMs": 2800,
+    "timestampMs": 2640,
+    "confidence": null
+  },
+  {
+    "text": " pa",
+    "startMs": 2880,
+    "endMs": 2960,
+    "timestampMs": 2920,
+    "confidence": null
+  },
+  {
+    "text": " ng",
+    "startMs": 3040,
+    "endMs": 3120,
+    "timestampMs": 3080,
+    "confidence": null
+  },
+  {
+    "text": " plato.",
+    "startMs": 3160,
+    "endMs": 4160,
+    "timestampMs": 3660,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Natahimik",
+    "startMs": 4200,
+    "endMs": 4800,
+    "timestampMs": 4500,
+    "confidence": null
+  },
+  {
+    "text": " ang",
+    "startMs": 4880,
+    "endMs": 4960,
+    "timestampMs": 4920,
+    "confidence": null
+  },
+  {
+    "text": " mesa.",
+    "startMs": 5120,
+    "endMs": 5920,
+    "timestampMs": 5520,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

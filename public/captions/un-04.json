@@ -1,0 +1,59 @@
+[
+  {
+    "text": "'Yung",
+    "startMs": 0,
+    "endMs": 160,
+    "timestampMs": 80,
+    "confidence": null
+  },
+  {
+    "text": " bukas",
+    "startMs": 240,
+    "endMs": 560,
+    "timestampMs": 400,
+    "confidence": null
+  },
+  {
+    "text": " niya,",
+    "startMs": 640,
+    "endMs": 960,
+    "timestampMs": 800,
+    "confidence": null
+  },
+  {
+    "text": " tatlong",
+    "startMs": 1200,
+    "endMs": 1520,
+    "timestampMs": 1360,
+    "confidence": null
+  },
+  {
+    "text": " buwan",
+    "startMs": 1560,
+    "endMs": 1680,
+    "timestampMs": 1620,
+    "confidence": null
+  },
+  {
+    "text": " nang",
+    "startMs": 1760,
+    "endMs": 1840,
+    "timestampMs": 1800,
+    "confidence": null
+  },
+  {
+    "text": " hindi",
+    "startMs": 1880,
+    "endMs": 2080,
+    "timestampMs": 1980,
+    "confidence": null
+  },
+  {
+    "text": " dumarating.",
+    "startMs": 2160,
+    "endMs": 3040,
+    "timestampMs": 2600,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

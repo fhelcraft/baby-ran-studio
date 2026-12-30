@@ -1,0 +1,59 @@
+[
+  {
+    "text": "Naging",
+    "startMs": 0,
+    "endMs": 320,
+    "timestampMs": 160,
+    "confidence": null
+  },
+  {
+    "text": " bellboy",
+    "startMs": 480,
+    "endMs": 800,
+    "timestampMs": 640,
+    "confidence": null
+  },
+  {
+    "text": " siya",
+    "startMs": 840,
+    "endMs": 1040,
+    "timestampMs": 940,
+    "confidence": null
+  },
+  {
+    "text": " sa",
+    "startMs": 1120,
+    "endMs": 1200,
+    "timestampMs": 1160,
+    "confidence": null
+  },
+  {
+    "text": " isang",
+    "startMs": 1280,
+    "endMs": 1440,
+    "timestampMs": 1360,
+    "confidence": null
+  },
+  {
+    "text": " hotel",
+    "startMs": 1640,
+    "endMs": 1840,
+    "timestampMs": 1740,
+    "confidence": null
+  },
+  {
+    "text": " sa",
+    "startMs": 1920,
+    "endMs": 2000,
+    "timestampMs": 1960,
+    "confidence": null
+  },
+  {
+    "text": " California.",
+    "startMs": 2360,
+    "endMs": 2960,
+    "timestampMs": 2660,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

@@ -1,0 +1,78 @@
+[
+  {
+    "text": "Kaya",
+    "startMs": 0,
+    "endMs": 240,
+    "timestampMs": 120,
+    "confidence": null
+  },
+  {
+    "text": " nag-upgrade",
+    "startMs": 280,
+    "endMs": 800,
+    "timestampMs": 540,
+    "confidence": null
+  },
+  {
+    "text": " siya.",
+    "startMs": 880,
+    "endMs": 1680,
+    "timestampMs": 1280,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Pipe.",
+    "startMs": 1760,
+    "endMs": 2640,
+    "timestampMs": 2200,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Pulley.",
+    "startMs": 2680,
+    "endMs": 3440,
+    "timestampMs": 3060,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Panggilid.",
+    "startMs": 3520,
+    "endMs": 4640,
+    "timestampMs": 4080,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " CVT.",
+    "startMs": 4720,
+    "endMs": 5840,
+    "timestampMs": 5280,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Pati",
+    "startMs": 5880,
+    "endMs": 6080,
+    "timestampMs": 5980,
+    "confidence": null
+  },
+  {
+    "text": " busina,",
+    "startMs": 6160,
+    "endMs": 6800,
+    "timestampMs": 6480,
+    "confidence": null
+  },
+  {
+    "text": " pinalitan.",
+    "startMs": 6880,
+    "endMs": 7920,
+    "timestampMs": 7400,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

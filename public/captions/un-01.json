@@ -1,0 +1,81 @@
+[
+  {
+    "text": "Ito",
+    "startMs": 0,
+    "endMs": 320,
+    "timestampMs": 160,
+    "confidence": null
+  },
+  {
+    "text": " si",
+    "startMs": 400,
+    "endMs": 480,
+    "timestampMs": 440,
+    "confidence": null
+  },
+  {
+    "text": " Jepoy.",
+    "startMs": 520,
+    "endMs": 1120,
+    "timestampMs": 820,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Tatlong",
+    "startMs": 1600,
+    "endMs": 1920,
+    "timestampMs": 1760,
+    "confidence": null
+  },
+  {
+    "text": " buwan",
+    "startMs": 2000,
+    "endMs": 2160,
+    "timestampMs": 2080,
+    "confidence": null
+  },
+  {
+    "text": " nang",
+    "startMs": 2200,
+    "endMs": 2320,
+    "timestampMs": 2260,
+    "confidence": null
+  },
+  {
+    "text": " may",
+    "startMs": 2400,
+    "endMs": 2480,
+    "timestampMs": 2440,
+    "confidence": null
+  },
+  {
+    "text": " utang",
+    "startMs": 2560,
+    "endMs": 2800,
+    "timestampMs": 2680,
+    "confidence": null
+  },
+  {
+    "text": " kay",
+    "startMs": 2840,
+    "endMs": 2960,
+    "timestampMs": 2900,
+    "confidence": null
+  },
+  {
+    "text": " Aling",
+    "startMs": 3040,
+    "endMs": 3280,
+    "timestampMs": 3160,
+    "confidence": null
+  },
+  {
+    "text": " Nena.",
+    "startMs": 3320,
+    "endMs": 3920,
+    "timestampMs": 3620,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

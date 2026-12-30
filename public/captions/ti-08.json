@@ -1,0 +1,59 @@
+[
+  {
+    "text": "Hanggang",
+    "startMs": 0,
+    "endMs": 400,
+    "timestampMs": 200,
+    "confidence": null
+  },
+  {
+    "text": " sa",
+    "startMs": 480,
+    "endMs": 560,
+    "timestampMs": 520,
+    "confidence": null
+  },
+  {
+    "text": " siya",
+    "startMs": 600,
+    "endMs": 720,
+    "timestampMs": 660,
+    "confidence": null
+  },
+  {
+    "text": " lang",
+    "startMs": 800,
+    "endMs": 960,
+    "timestampMs": 880,
+    "confidence": null
+  },
+  {
+    "text": " ang",
+    "startMs": 1040,
+    "endMs": 1120,
+    "timestampMs": 1080,
+    "confidence": null
+  },
+  {
+    "text": " nakarating",
+    "startMs": 1200,
+    "endMs": 1600,
+    "timestampMs": 1400,
+    "confidence": null
+  },
+  {
+    "text": " sa",
+    "startMs": 1680,
+    "endMs": 1760,
+    "timestampMs": 1720,
+    "confidence": null
+  },
+  {
+    "text": " kabila.",
+    "startMs": 1813,
+    "endMs": 2640,
+    "timestampMs": 2227,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

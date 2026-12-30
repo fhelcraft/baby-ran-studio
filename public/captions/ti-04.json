@@ -1,0 +1,80 @@
+[
+  {
+    "text": "Si",
+    "startMs": 0,
+    "endMs": 160,
+    "timestampMs": 80,
+    "confidence": null
+  },
+  {
+    "text": " Jepoy,",
+    "startMs": 240,
+    "endMs": 1200,
+    "timestampMs": 720,
+    "confidence": null
+  },
+  {
+    "text": " sumayad",
+    "startMs": 1280,
+    "endMs": 1760,
+    "timestampMs": 1520,
+    "confidence": null
+  },
+  {
+    "text": " pa",
+    "startMs": 1840,
+    "endMs": 1920,
+    "timestampMs": 1880,
+    "confidence": null
+  },
+  {
+    "text": " lang",
+    "startMs": 2000,
+    "endMs": 2080,
+    "timestampMs": 2040,
+    "confidence": null
+  },
+  {
+    "text": " ang",
+    "startMs": 2120,
+    "endMs": 2160,
+    "timestampMs": 2140,
+    "confidence": null
+  },
+  {
+    "text": " paa,",
+    "startMs": 2240,
+    "endMs": 2880,
+    "timestampMs": 2560,
+    "confidence": null
+  },
+  {
+    "text": " bumalik",
+    "startMs": 2960,
+    "endMs": 3360,
+    "timestampMs": 3160,
+    "confidence": null
+  },
+  {
+    "text": " na",
+    "startMs": 3400,
+    "endMs": 3440,
+    "timestampMs": 3420,
+    "confidence": null
+  },
+  {
+    "text": " sa",
+    "startMs": 3520,
+    "endMs": 3600,
+    "timestampMs": 3560,
+    "confidence": null
+  },
+  {
+    "text": " pampang.",
+    "startMs": 3707,
+    "endMs": 4640,
+    "timestampMs": 4174,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

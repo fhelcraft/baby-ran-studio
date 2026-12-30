@@ -1,0 +1,52 @@
+[
+  {
+    "text": "At",
+    "startMs": 0,
+    "endMs": 160,
+    "timestampMs": 80,
+    "confidence": null
+  },
+  {
+    "text": " alam",
+    "startMs": 320,
+    "endMs": 480,
+    "timestampMs": 400,
+    "confidence": null
+  },
+  {
+    "text": " mo",
+    "startMs": 520,
+    "endMs": 560,
+    "timestampMs": 540,
+    "confidence": null
+  },
+  {
+    "text": " kung",
+    "startMs": 600,
+    "endMs": 720,
+    "timestampMs": 660,
+    "confidence": null
+  },
+  {
+    "text": " ano",
+    "startMs": 840,
+    "endMs": 960,
+    "timestampMs": 900,
+    "confidence": null
+  },
+  {
+    "text": " ang",
+    "startMs": 1000,
+    "endMs": 1040,
+    "timestampMs": 1020,
+    "confidence": null
+  },
+  {
+    "text": " masakit?",
+    "startMs": 1120,
+    "endMs": 2080,
+    "timestampMs": 1600,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

@@ -1,0 +1,73 @@
+[
+  {
+    "text": "Pucha,",
+    "startMs": 0,
+    "endMs": 880,
+    "timestampMs": 440,
+    "confidence": null
+  },
+  {
+    "text": " binili",
+    "startMs": 960,
+    "endMs": 1280,
+    "timestampMs": 1120,
+    "confidence": null
+  },
+  {
+    "text": " ni",
+    "startMs": 1360,
+    "endMs": 1440,
+    "timestampMs": 1400,
+    "confidence": null
+  },
+  {
+    "text": " Donald",
+    "startMs": 1600,
+    "endMs": 1760,
+    "timestampMs": 1680,
+    "confidence": null
+  },
+  {
+    "text": " Duncan",
+    "startMs": 1840,
+    "endMs": 2080,
+    "timestampMs": 1960,
+    "confidence": null
+  },
+  {
+    "text": " ang",
+    "startMs": 2160,
+    "endMs": 2240,
+    "timestampMs": 2200,
+    "confidence": null
+  },
+  {
+    "text": " kumpanya,",
+    "startMs": 2293,
+    "endMs": 3040,
+    "timestampMs": 2667,
+    "confidence": null
+  },
+  {
+    "text": " pati",
+    "startMs": 3120,
+    "endMs": 3253,
+    "timestampMs": 3187,
+    "confidence": null
+  },
+  {
+    "text": " ang",
+    "startMs": 3307,
+    "endMs": 3360,
+    "timestampMs": 3334,
+    "confidence": null
+  },
+  {
+    "text": " pangalan.",
+    "startMs": 3413,
+    "endMs": 4400,
+    "timestampMs": 3907,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

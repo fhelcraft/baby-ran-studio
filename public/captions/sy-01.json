@@ -1,0 +1,66 @@
+[
+  {
+    "text": "Tatlong",
+    "startMs": 0,
+    "endMs": 400,
+    "timestampMs": 200,
+    "confidence": null
+  },
+  {
+    "text": " senyas",
+    "startMs": 480,
+    "endMs": 880,
+    "timestampMs": 680,
+    "confidence": null
+  },
+  {
+    "text": " ng",
+    "startMs": 960,
+    "endMs": 1040,
+    "timestampMs": 1000,
+    "confidence": null
+  },
+  {
+    "text": " Pinoy",
+    "startMs": 1120,
+    "endMs": 1520,
+    "timestampMs": 1320,
+    "confidence": null
+  },
+  {
+    "text": " na",
+    "startMs": 1600,
+    "endMs": 1680,
+    "timestampMs": 1640,
+    "confidence": null
+  },
+  {
+    "text": " hindi",
+    "startMs": 1720,
+    "endMs": 2080,
+    "timestampMs": 1900,
+    "confidence": null
+  },
+  {
+    "text": " maintindihan",
+    "startMs": 2240,
+    "endMs": 2720,
+    "timestampMs": 2480,
+    "confidence": null
+  },
+  {
+    "text": " ng",
+    "startMs": 2800,
+    "endMs": 2880,
+    "timestampMs": 2840,
+    "confidence": null
+  },
+  {
+    "text": " foreigner.",
+    "startMs": 2960,
+    "endMs": 3760,
+    "timestampMs": 3360,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

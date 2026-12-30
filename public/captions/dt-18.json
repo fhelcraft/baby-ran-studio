@@ -1,0 +1,81 @@
+[
+  {
+    "text": "Pero",
+    "startMs": 0,
+    "endMs": 240,
+    "timestampMs": 120,
+    "confidence": null
+  },
+  {
+    "text": " sandali.",
+    "startMs": 480,
+    "endMs": 1520,
+    "timestampMs": 1000,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Sino",
+    "startMs": 1560,
+    "endMs": 1840,
+    "timestampMs": 1700,
+    "confidence": null
+  },
+  {
+    "text": " ba",
+    "startMs": 1880,
+    "endMs": 1920,
+    "timestampMs": 1900,
+    "confidence": null
+  },
+  {
+    "text": " talaga",
+    "startMs": 2040,
+    "endMs": 2400,
+    "timestampMs": 2220,
+    "confidence": null
+  },
+  {
+    "text": " ang",
+    "startMs": 2480,
+    "endMs": 2560,
+    "timestampMs": 2520,
+    "confidence": null
+  },
+  {
+    "text": " pinaglalaanan",
+    "startMs": 2640,
+    "endMs": 3440,
+    "timestampMs": 3040,
+    "confidence": null
+  },
+  {
+    "text": " mo",
+    "startMs": 3480,
+    "endMs": 3520,
+    "timestampMs": 3500,
+    "confidence": null
+  },
+  {
+    "text": " ng",
+    "startMs": 3600,
+    "endMs": 3760,
+    "timestampMs": 3680,
+    "confidence": null
+  },
+  {
+    "text": " buhay",
+    "startMs": 3813,
+    "endMs": 4080,
+    "timestampMs": 3947,
+    "confidence": null
+  },
+  {
+    "text": " mo?",
+    "startMs": 4200,
+    "endMs": 4880,
+    "timestampMs": 4540,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

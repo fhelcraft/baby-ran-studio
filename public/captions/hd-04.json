@@ -1,0 +1,81 @@
+[
+  {
+    "text": "Mabilis",
+    "startMs": 0,
+    "endMs": 480,
+    "timestampMs": 240,
+    "confidence": null
+  },
+  {
+    "text": " kang",
+    "startMs": 533,
+    "endMs": 640,
+    "timestampMs": 587,
+    "confidence": null
+  },
+  {
+    "text": " nagsimula.",
+    "startMs": 720,
+    "endMs": 1760,
+    "timestampMs": 1240,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Kalahati",
+    "startMs": 1840,
+    "endMs": 2320,
+    "timestampMs": 2080,
+    "confidence": null
+  },
+  {
+    "text": " pa",
+    "startMs": 2400,
+    "endMs": 2480,
+    "timestampMs": 2440,
+    "confidence": null
+  },
+  {
+    "text": " lang,",
+    "startMs": 2640,
+    "endMs": 3040,
+    "timestampMs": 2840,
+    "confidence": null
+  },
+  {
+    "text": " sabi",
+    "startMs": 3120,
+    "endMs": 3360,
+    "timestampMs": 3240,
+    "confidence": null
+  },
+  {
+    "text": " mo,",
+    "startMs": 3480,
+    "endMs": 3840,
+    "timestampMs": 3660,
+    "confidence": null
+  },
+  {
+    "text": " bukas",
+    "startMs": 3920,
+    "endMs": 4240,
+    "timestampMs": 4080,
+    "confidence": null
+  },
+  {
+    "text": " na",
+    "startMs": 4320,
+    "endMs": 4400,
+    "timestampMs": 4360,
+    "confidence": null
+  },
+  {
+    "text": " lang.",
+    "startMs": 4560,
+    "endMs": 5200,
+    "timestampMs": 4880,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

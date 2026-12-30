@@ -1,0 +1,66 @@
+[
+  {
+    "text": "Ang",
+    "startMs": 0,
+    "endMs": 160,
+    "timestampMs": 80,
+    "confidence": null
+  },
+  {
+    "text": " mahalaga,",
+    "startMs": 240,
+    "endMs": 1200,
+    "timestampMs": 720,
+    "confidence": null
+  },
+  {
+    "text": " nabuhay",
+    "startMs": 1240,
+    "endMs": 1680,
+    "timestampMs": 1460,
+    "confidence": null
+  },
+  {
+    "text": " ka",
+    "startMs": 1760,
+    "endMs": 1840,
+    "timestampMs": 1800,
+    "confidence": null
+  },
+  {
+    "text": " ba",
+    "startMs": 1960,
+    "endMs": 2080,
+    "timestampMs": 2020,
+    "confidence": null
+  },
+  {
+    "text": " ayon",
+    "startMs": 2160,
+    "endMs": 2400,
+    "timestampMs": 2280,
+    "confidence": null
+  },
+  {
+    "text": " sa",
+    "startMs": 2440,
+    "endMs": 2480,
+    "timestampMs": 2460,
+    "confidence": null
+  },
+  {
+    "text": " gusto",
+    "startMs": 2560,
+    "endMs": 2800,
+    "timestampMs": 2680,
+    "confidence": null
+  },
+  {
+    "text": " mo?",
+    "startMs": 2920,
+    "endMs": 3600,
+    "timestampMs": 3260,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

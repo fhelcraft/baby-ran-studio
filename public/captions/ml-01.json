@@ -1,0 +1,80 @@
+[
+  {
+    "text": "Tatlong",
+    "startMs": 0,
+    "endMs": 400,
+    "timestampMs": 200,
+    "confidence": null
+  },
+  {
+    "text": " sinasabi",
+    "startMs": 480,
+    "endMs": 960,
+    "timestampMs": 720,
+    "confidence": null
+  },
+  {
+    "text": " ng",
+    "startMs": 1040,
+    "endMs": 1120,
+    "timestampMs": 1080,
+    "confidence": null
+  },
+  {
+    "text": " Pinoy",
+    "startMs": 1240,
+    "endMs": 1520,
+    "timestampMs": 1380,
+    "confidence": null
+  },
+  {
+    "text": " na",
+    "startMs": 1600,
+    "endMs": 1680,
+    "timestampMs": 1640,
+    "confidence": null
+  },
+  {
+    "text": " hindi",
+    "startMs": 1720,
+    "endMs": 2080,
+    "timestampMs": 1900,
+    "confidence": null
+  },
+  {
+    "text": " totoo,",
+    "startMs": 2120,
+    "endMs": 3040,
+    "timestampMs": 2580,
+    "confidence": null
+  },
+  {
+    "text": " pero",
+    "startMs": 3160,
+    "endMs": 3520,
+    "timestampMs": 3340,
+    "confidence": null
+  },
+  {
+    "text": " hindi",
+    "startMs": 3680,
+    "endMs": 4000,
+    "timestampMs": 3840,
+    "confidence": null
+  },
+  {
+    "text": " rin",
+    "startMs": 4080,
+    "endMs": 4160,
+    "timestampMs": 4120,
+    "confidence": null
+  },
+  {
+    "text": " kasinungalingan.",
+    "startMs": 4240,
+    "endMs": 5280,
+    "timestampMs": 4760,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

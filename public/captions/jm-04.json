@@ -1,0 +1,32 @@
+[
+  {
+    "text": "Ah,",
+    "startMs": 0,
+    "endMs": 640,
+    "timestampMs": 320,
+    "confidence": null
+  },
+  {
+    "text": " okay.",
+    "startMs": 720,
+    "endMs": 1120,
+    "timestampMs": 920,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Karera",
+    "startMs": 1600,
+    "endMs": 2000,
+    "timestampMs": 1800,
+    "confidence": null
+  },
+  {
+    "text": " tayo?",
+    "startMs": 2040,
+    "endMs": 2640,
+    "timestampMs": 2340,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

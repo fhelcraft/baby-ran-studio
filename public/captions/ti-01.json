@@ -1,0 +1,74 @@
+[
+  {
+    "text": "Apat",
+    "startMs": 0,
+    "endMs": 320,
+    "timestampMs": 160,
+    "confidence": null
+  },
+  {
+    "text": " na",
+    "startMs": 360,
+    "endMs": 400,
+    "timestampMs": 380,
+    "confidence": null
+  },
+  {
+    "text": " tatawid",
+    "startMs": 480,
+    "endMs": 880,
+    "timestampMs": 680,
+    "confidence": null
+  },
+  {
+    "text": " ng",
+    "startMs": 960,
+    "endMs": 1040,
+    "timestampMs": 1000,
+    "confidence": null
+  },
+  {
+    "text": " ilog.",
+    "startMs": 1280,
+    "endMs": 1800,
+    "timestampMs": 1540,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Sino",
+    "startMs": 2080,
+    "endMs": 2320,
+    "timestampMs": 2200,
+    "confidence": null
+  },
+  {
+    "text": " ang",
+    "startMs": 2400,
+    "endMs": 2480,
+    "timestampMs": 2440,
+    "confidence": null
+  },
+  {
+    "text": " makakarating",
+    "startMs": 2560,
+    "endMs": 3040,
+    "timestampMs": 2800,
+    "confidence": null
+  },
+  {
+    "text": " sa",
+    "startMs": 3080,
+    "endMs": 3120,
+    "timestampMs": 3100,
+    "confidence": null
+  },
+  {
+    "text": " kabila?",
+    "startMs": 3200,
+    "endMs": 3840,
+    "timestampMs": 3520,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "text": "Ang",
+    "startMs": 0,
+    "endMs": 240,
+    "timestampMs": 120,
+    "confidence": null
+  },
+  {
+    "text": " tapang,",
+    "startMs": 400,
+    "endMs": 1120,
+    "timestampMs": 760,
+    "confidence": null
+  },
+  {
+    "text": " nauubos",
+    "startMs": 1160,
+    "endMs": 1920,
+    "timestampMs": 1540,
+    "confidence": null
+  },
+  {
+    "text": " sa",
+    "startMs": 1960,
+    "endMs": 2000,
+    "timestampMs": 1980,
+    "confidence": null
+  },
+  {
+    "text": " gitna.",
+    "startMs": 2120,
+    "endMs": 2880,
+    "timestampMs": 2500,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

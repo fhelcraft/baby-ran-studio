@@ -1,0 +1,67 @@
+[
+  {
+    "text": "Bayanihan",
+    "startMs": 0,
+    "endMs": 560,
+    "timestampMs": 280,
+    "confidence": null
+  },
+  {
+    "text": " daw",
+    "startMs": 640,
+    "endMs": 720,
+    "timestampMs": 680,
+    "confidence": null
+  },
+  {
+    "text": " sa",
+    "startMs": 800,
+    "endMs": 880,
+    "timestampMs": 840,
+    "confidence": null
+  },
+  {
+    "text": " bulsa.",
+    "startMs": 1000,
+    "endMs": 1840,
+    "timestampMs": 1420,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Walang",
+    "startMs": 1920,
+    "endMs": 2080,
+    "timestampMs": 2000,
+    "confidence": null
+  },
+  {
+    "text": " resibo,",
+    "startMs": 2160,
+    "endMs": 2880,
+    "timestampMs": 2520,
+    "confidence": null
+  },
+  {
+    "text": " puro",
+    "startMs": 2920,
+    "endMs": 3120,
+    "timestampMs": 3020,
+    "confidence": null
+  },
+  {
+    "text": " tiwala",
+    "startMs": 3200,
+    "endMs": 3600,
+    "timestampMs": 3400,
+    "confidence": null
+  },
+  {
+    "text": " lang.",
+    "startMs": 3680,
+    "endMs": 4480,
+    "timestampMs": 4080,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

@@ -1,0 +1,741 @@
+[
+  {
+    "id": "01",
+    "speaker": "N",
+    "text": "Bakit tayo nagsasabi ng tabi-tabi po sa punso?",
+    "frames": 99,
+    "words": [
+      {
+        "text": "Bakit",
+        "startMs": 0,
+        "endMs": 320,
+        "timestampMs": 160,
+        "confidence": null
+      },
+      {
+        "text": " tayo",
+        "startMs": 360,
+        "endMs": 560,
+        "timestampMs": 460,
+        "confidence": null
+      },
+      {
+        "text": " nagsasabi",
+        "startMs": 600,
+        "endMs": 1200,
+        "timestampMs": 900,
+        "confidence": null
+      },
+      {
+        "text": " ng",
+        "startMs": 1320,
+        "endMs": 1440,
+        "timestampMs": 1380,
+        "confidence": null
+      },
+      {
+        "text": " tabi-tabi",
+        "startMs": 1600,
+        "endMs": 2080,
+        "timestampMs": 1840,
+        "confidence": null
+      },
+      {
+        "text": " po",
+        "startMs": 2160,
+        "endMs": 2320,
+        "timestampMs": 2240,
+        "confidence": null
+      },
+      {
+        "text": " sa",
+        "startMs": 2400,
+        "endMs": 2480,
+        "timestampMs": 2440,
+        "confidence": null
+      },
+      {
+        "text": " punso?",
+        "startMs": 2640,
+        "endMs": 3280,
+        "timestampMs": 2960,
+        "confidence": null,
+        "pageBreakAfter": true
+      }
+    ]
+  },
+  {
+    "id": "02",
+    "speaker": "N",
+    "text": "Sinasabing may nakatira doon: ang nuno sa punso.",
+    "frames": 118,
+    "words": [
+      {
+        "text": "Sinasabing",
+        "startMs": 0,
+        "endMs": 720,
+        "timestampMs": 360,
+        "confidence": null
+      },
+      {
+        "text": " may",
+        "startMs": 800,
+        "endMs": 880,
+        "timestampMs": 840,
+        "confidence": null
+      },
+      {
+        "text": " nakatira",
+        "startMs": 960,
+        "endMs": 1280,
+        "timestampMs": 1120,
+        "confidence": null
+      },
+      {
+        "text": " doon:",
+        "startMs": 1360,
+        "endMs": 2200,
+        "timestampMs": 1780,
+        "confidence": null
+      },
+      {
+        "text": " ang",
+        "startMs": 2240,
+        "endMs": 2400,
+        "timestampMs": 2320,
+        "confidence": null
+      },
+      {
+        "text": " nuno",
+        "startMs": 2480,
+        "endMs": 2800,
+        "timestampMs": 2640,
+        "confidence": null
+      },
+      {
+        "text": " sa",
+        "startMs": 2880,
+        "endMs": 2960,
+        "timestampMs": 2920,
+        "confidence": null
+      },
+      {
+        "text": " punso.",
+        "startMs": 3040,
+        "endMs": 4000,
+        "timestampMs": 3520,
+        "confidence": null,
+        "pageBreakAfter": true
+      }
+    ]
+  },
+  {
+    "id": "03",
+    "speaker": "N",
+    "text": "Matandang espiritu daw ito. Nuno, ibig sabihin, ninuno.",
+    "frames": 161,
+    "words": [
+      {
+        "text": "Matandang",
+        "startMs": 0,
+        "endMs": 560,
+        "timestampMs": 280,
+        "confidence": null
+      },
+      {
+        "text": " espiritu",
+        "startMs": 680,
+        "endMs": 1200,
+        "timestampMs": 940,
+        "confidence": null
+      },
+      {
+        "text": " daw",
+        "startMs": 1240,
+        "endMs": 1360,
+        "timestampMs": 1300,
+        "confidence": null
+      },
+      {
+        "text": " ito.",
+        "startMs": 1440,
+        "endMs": 2320,
+        "timestampMs": 1880,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " Nuno,",
+        "startMs": 2400,
+        "endMs": 3200,
+        "timestampMs": 2800,
+        "confidence": null
+      },
+      {
+        "text": " ibig",
+        "startMs": 3280,
+        "endMs": 3440,
+        "timestampMs": 3360,
+        "confidence": null
+      },
+      {
+        "text": " sabihin,",
+        "startMs": 3480,
+        "endMs": 4320,
+        "timestampMs": 3900,
+        "confidence": null
+      },
+      {
+        "text": " ninuno.",
+        "startMs": 4440,
+        "endMs": 5360,
+        "timestampMs": 4900,
+        "confidence": null,
+        "pageBreakAfter": true
+      }
+    ]
+  },
+  {
+    "id": "04",
+    "speaker": "N",
+    "text": "Kapag naapakan mo ang punso niya, magagalit daw siya.",
+    "frames": 111,
+    "words": [
+      {
+        "text": "Kapag",
+        "startMs": 0,
+        "endMs": 320,
+        "timestampMs": 160,
+        "confidence": null
+      },
+      {
+        "text": " naapakan",
+        "startMs": 400,
+        "endMs": 880,
+        "timestampMs": 640,
+        "confidence": null
+      },
+      {
+        "text": " mo",
+        "startMs": 960,
+        "endMs": 1040,
+        "timestampMs": 1000,
+        "confidence": null
+      },
+      {
+        "text": " ang",
+        "startMs": 1120,
+        "endMs": 1200,
+        "timestampMs": 1160,
+        "confidence": null
+      },
+      {
+        "text": " punso",
+        "startMs": 1320,
+        "endMs": 1600,
+        "timestampMs": 1460,
+        "confidence": null
+      },
+      {
+        "text": " niya,",
+        "startMs": 1640,
+        "endMs": 2160,
+        "timestampMs": 1900,
+        "confidence": null
+      },
+      {
+        "text": " magagalit",
+        "startMs": 2240,
+        "endMs": 2880,
+        "timestampMs": 2560,
+        "confidence": null
+      },
+      {
+        "text": " daw",
+        "startMs": 2920,
+        "endMs": 3120,
+        "timestampMs": 3020,
+        "confidence": null
+      },
+      {
+        "text": " siya.",
+        "startMs": 3160,
+        "endMs": 3680,
+        "timestampMs": 3420,
+        "confidence": null,
+        "pageBreakAfter": true
+      }
+    ]
+  },
+  {
+    "id": "05",
+    "speaker": "N",
+    "text": "Lagnat, sakit ng katawan, at pamamaga raw ang parusa.",
+    "frames": 135,
+    "words": [
+      {
+        "text": "Lagnat,",
+        "startMs": 0,
+        "endMs": 960,
+        "timestampMs": 480,
+        "confidence": null
+      },
+      {
+        "text": " sakit",
+        "startMs": 1040,
+        "endMs": 1280,
+        "timestampMs": 1160,
+        "confidence": null
+      },
+      {
+        "text": " ng",
+        "startMs": 1360,
+        "endMs": 1440,
+        "timestampMs": 1400,
+        "confidence": null
+      },
+      {
+        "text": " katawan,",
+        "startMs": 1480,
+        "endMs": 2320,
+        "timestampMs": 1900,
+        "confidence": null
+      },
+      {
+        "text": " at",
+        "startMs": 2400,
+        "endMs": 2480,
+        "timestampMs": 2440,
+        "confidence": null
+      },
+      {
+        "text": " pamamaga",
+        "startMs": 2520,
+        "endMs": 3040,
+        "timestampMs": 2780,
+        "confidence": null
+      },
+      {
+        "text": " raw",
+        "startMs": 3120,
+        "endMs": 3280,
+        "timestampMs": 3200,
+        "confidence": null
+      },
+      {
+        "text": " ang",
+        "startMs": 3360,
+        "endMs": 3440,
+        "timestampMs": 3400,
+        "confidence": null
+      },
+      {
+        "text": " parusa.",
+        "startMs": 3520,
+        "endMs": 4480,
+        "timestampMs": 4000,
+        "confidence": null,
+        "pageBreakAfter": true
+      }
+    ]
+  },
+  {
+    "id": "06",
+    "speaker": "N",
+    "text": "Kaya ang tinatakbuhan nila, hindi doktor. Albularyo.",
+    "frames": 130,
+    "words": [
+      {
+        "text": "Kaya",
+        "startMs": 0,
+        "endMs": 240,
+        "timestampMs": 120,
+        "confidence": null
+      },
+      {
+        "text": " ang",
+        "startMs": 320,
+        "endMs": 400,
+        "timestampMs": 360,
+        "confidence": null
+      },
+      {
+        "text": " tinatakbuhan",
+        "startMs": 480,
+        "endMs": 1120,
+        "timestampMs": 800,
+        "confidence": null
+      },
+      {
+        "text": " nila,",
+        "startMs": 1240,
+        "endMs": 1760,
+        "timestampMs": 1500,
+        "confidence": null
+      },
+      {
+        "text": " hindi",
+        "startMs": 1800,
+        "endMs": 2080,
+        "timestampMs": 1940,
+        "confidence": null
+      },
+      {
+        "text": " doktor.",
+        "startMs": 2120,
+        "endMs": 3200,
+        "timestampMs": 2660,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " Albularyo.",
+        "startMs": 3320,
+        "endMs": 4320,
+        "timestampMs": 3820,
+        "confidence": null,
+        "pageBreakAfter": true
+      }
+    ]
+  },
+  {
+    "id": "07",
+    "speaker": "N",
+    "text": "Magtatawas daw siya, para malaman kung sino ang nagalit.",
+    "frames": 130,
+    "words": [
+      {
+        "text": "Magtatawas",
+        "startMs": 0,
+        "endMs": 720,
+        "timestampMs": 360,
+        "confidence": null
+      },
+      {
+        "text": " daw",
+        "startMs": 760,
+        "endMs": 960,
+        "timestampMs": 860,
+        "confidence": null
+      },
+      {
+        "text": " siya,",
+        "startMs": 1000,
+        "endMs": 1600,
+        "timestampMs": 1300,
+        "confidence": null
+      },
+      {
+        "text": " para",
+        "startMs": 1680,
+        "endMs": 1840,
+        "timestampMs": 1760,
+        "confidence": null
+      },
+      {
+        "text": " malaman",
+        "startMs": 1920,
+        "endMs": 2480,
+        "timestampMs": 2200,
+        "confidence": null
+      },
+      {
+        "text": " kung",
+        "startMs": 2520,
+        "endMs": 2720,
+        "timestampMs": 2620,
+        "confidence": null
+      },
+      {
+        "text": " sino",
+        "startMs": 2800,
+        "endMs": 3040,
+        "timestampMs": 2920,
+        "confidence": null
+      },
+      {
+        "text": " ang",
+        "startMs": 3120,
+        "endMs": 3200,
+        "timestampMs": 3160,
+        "confidence": null
+      },
+      {
+        "text": " nagalit.",
+        "startMs": 3240,
+        "endMs": 4320,
+        "timestampMs": 3780,
+        "confidence": null,
+        "pageBreakAfter": true
+      }
+    ]
+  },
+  {
+    "id": "08",
+    "speaker": "N",
+    "text": "Tapos babalik sila sa punso para humingi ng tawad.",
+    "frames": 118,
+    "words": [
+      {
+        "text": "Tapos",
+        "startMs": 0,
+        "endMs": 480,
+        "timestampMs": 240,
+        "confidence": null
+      },
+      {
+        "text": " babalik",
+        "startMs": 560,
+        "endMs": 960,
+        "timestampMs": 760,
+        "confidence": null
+      },
+      {
+        "text": " sila",
+        "startMs": 1040,
+        "endMs": 1200,
+        "timestampMs": 1120,
+        "confidence": null
+      },
+      {
+        "text": " sa",
+        "startMs": 1280,
+        "endMs": 1360,
+        "timestampMs": 1320,
+        "confidence": null
+      },
+      {
+        "text": " punso",
+        "startMs": 1440,
+        "endMs": 1920,
+        "timestampMs": 1680,
+        "confidence": null
+      },
+      {
+        "text": " para",
+        "startMs": 2080,
+        "endMs": 2240,
+        "timestampMs": 2160,
+        "confidence": null
+      },
+      {
+        "text": " humingi",
+        "startMs": 2320,
+        "endMs": 2680,
+        "timestampMs": 2500,
+        "confidence": null
+      },
+      {
+        "text": " ng",
+        "startMs": 2720,
+        "endMs": 2880,
+        "timestampMs": 2800,
+        "confidence": null
+      },
+      {
+        "text": " tawad.",
+        "startMs": 2920,
+        "endMs": 3920,
+        "timestampMs": 3420,
+        "confidence": null,
+        "pageBreakAfter": true
+      }
+    ]
+  },
+  {
+    "id": "09",
+    "speaker": "N",
+    "text": "Minsan, may alay pa. Puting manok.",
+    "frames": 108,
+    "words": [
+      {
+        "text": "Minsan,",
+        "startMs": 0,
+        "endMs": 800,
+        "timestampMs": 400,
+        "confidence": null
+      },
+      {
+        "text": " may",
+        "startMs": 920,
+        "endMs": 1040,
+        "timestampMs": 980,
+        "confidence": null
+      },
+      {
+        "text": " alay",
+        "startMs": 1160,
+        "endMs": 1360,
+        "timestampMs": 1260,
+        "confidence": null
+      },
+      {
+        "text": " pa.",
+        "startMs": 1440,
+        "endMs": 2240,
+        "timestampMs": 1840,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " Puting",
+        "startMs": 2280,
+        "endMs": 2560,
+        "timestampMs": 2420,
+        "confidence": null
+      },
+      {
+        "text": " manok.",
+        "startMs": 2680,
+        "endMs": 3600,
+        "timestampMs": 3140,
+        "confidence": null,
+        "pageBreakAfter": true
+      }
+    ]
+  },
+  {
+    "id": "10",
+    "speaker": "N",
+    "text": "Ang buong linya pala: tabi-tabi po, baka kayo mabunggo.",
+    "frames": 132,
+    "words": [
+      {
+        "text": "Ang",
+        "startMs": 0,
+        "endMs": 160,
+        "timestampMs": 80,
+        "confidence": null
+      },
+      {
+        "text": " buong",
+        "startMs": 240,
+        "endMs": 480,
+        "timestampMs": 360,
+        "confidence": null
+      },
+      {
+        "text": " linya",
+        "startMs": 600,
+        "endMs": 800,
+        "timestampMs": 700,
+        "confidence": null
+      },
+      {
+        "text": " pala:",
+        "startMs": 880,
+        "endMs": 1640,
+        "timestampMs": 1260,
+        "confidence": null
+      },
+      {
+        "text": " tabi-tabi",
+        "startMs": 1680,
+        "endMs": 2240,
+        "timestampMs": 1960,
+        "confidence": null
+      },
+      {
+        "text": " po,",
+        "startMs": 2480,
+        "endMs": 2747,
+        "timestampMs": 2614,
+        "confidence": null
+      },
+      {
+        "text": " baka",
+        "startMs": 2773,
+        "endMs": 3040,
+        "timestampMs": 2907,
+        "confidence": null
+      },
+      {
+        "text": " kayo",
+        "startMs": 3120,
+        "endMs": 3280,
+        "timestampMs": 3200,
+        "confidence": null
+      },
+      {
+        "text": " mabunggo.",
+        "startMs": 3333,
+        "endMs": 4480,
+        "timestampMs": 3907,
+        "confidence": null,
+        "pageBreakAfter": true
+      }
+    ]
+  },
+  {
+    "id": "11",
+    "speaker": "N",
+    "text": "Maniwala ka man o hindi, libre naman ang magpaalam.",
+    "frames": 108,
+    "words": [
+      {
+        "text": "Maniwala",
+        "startMs": 0,
+        "endMs": 560,
+        "timestampMs": 280,
+        "confidence": null
+      },
+      {
+        "text": " ka",
+        "startMs": 640,
+        "endMs": 720,
+        "timestampMs": 680,
+        "confidence": null
+      },
+      {
+        "text": " man",
+        "startMs": 800,
+        "endMs": 880,
+        "timestampMs": 840,
+        "confidence": null
+      },
+      {
+        "text": " o",
+        "startMs": 920,
+        "endMs": 960,
+        "timestampMs": 940,
+        "confidence": null
+      },
+      {
+        "text": " hindi,",
+        "startMs": 1040,
+        "endMs": 1840,
+        "timestampMs": 1440,
+        "confidence": null
+      },
+      {
+        "text": " libre",
+        "startMs": 1920,
+        "endMs": 2240,
+        "timestampMs": 2080,
+        "confidence": null
+      },
+      {
+        "text": " naman",
+        "startMs": 2320,
+        "endMs": 2480,
+        "timestampMs": 2400,
+        "confidence": null
+      },
+      {
+        "text": " ang",
+        "startMs": 2520,
+        "endMs": 2560,
+        "timestampMs": 2540,
+        "confidence": null
+      },
+      {
+        "text": " magpaalam.",
+        "startMs": 2680,
+        "endMs": 3680,
+        "timestampMs": 3180,
+        "confidence": null,
+        "pageBreakAfter": true
+      }
+    ]
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "text": "Walang",
+    "startMs": 0,
+    "endMs": 320,
+    "timestampMs": 160,
+    "confidence": null
+  },
+  {
+    "text": " makakaalam",
+    "startMs": 440,
+    "endMs": 1120,
+    "timestampMs": 780,
+    "confidence": null
+  },
+  {
+    "text": " kung",
+    "startMs": 1160,
+    "endMs": 1360,
+    "timestampMs": 1260,
+    "confidence": null
+  },
+  {
+    "text": " gaano",
+    "startMs": 1440,
+    "endMs": 1760,
+    "timestampMs": 1600,
+    "confidence": null
+  },
+  {
+    "text": " ka",
+    "startMs": 1800,
+    "endMs": 1840,
+    "timestampMs": 1820,
+    "confidence": null
+  },
+  {
+    "text": " nagsikap,",
+    "startMs": 1880,
+    "endMs": 2960,
+    "timestampMs": 2420,
+    "confidence": null
+  }
+]

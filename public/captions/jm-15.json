@@ -1,0 +1,67 @@
+[
+  {
+    "text": "Ikaw,",
+    "startMs": 0,
+    "endMs": 720,
+    "timestampMs": 360,
+    "confidence": null
+  },
+  {
+    "text": " sino",
+    "startMs": 800,
+    "endMs": 1040,
+    "timestampMs": 920,
+    "confidence": null
+  },
+  {
+    "text": " sa",
+    "startMs": 1080,
+    "endMs": 1120,
+    "timestampMs": 1100,
+    "confidence": null
+  },
+  {
+    "text": " tropa",
+    "startMs": 1200,
+    "endMs": 1440,
+    "timestampMs": 1320,
+    "confidence": null
+  },
+  {
+    "text": " mo",
+    "startMs": 1520,
+    "endMs": 1600,
+    "timestampMs": 1560,
+    "confidence": null
+  },
+  {
+    "text": " ang",
+    "startMs": 1640,
+    "endMs": 1680,
+    "timestampMs": 1660,
+    "confidence": null
+  },
+  {
+    "text": " ganito?",
+    "startMs": 1760,
+    "endMs": 2480,
+    "timestampMs": 2120,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " I-tag",
+    "startMs": 2520,
+    "endMs": 2800,
+    "timestampMs": 2660,
+    "confidence": null
+  },
+  {
+    "text": " mo.",
+    "startMs": 2920,
+    "endMs": 3360,
+    "timestampMs": 3140,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

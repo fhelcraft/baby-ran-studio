@@ -1,0 +1,53 @@
+[
+  {
+    "text": "Minsan",
+    "startMs": 0,
+    "endMs": 480,
+    "timestampMs": 240,
+    "confidence": null
+  },
+  {
+    "text": " gumagapang.",
+    "startMs": 520,
+    "endMs": 1840,
+    "timestampMs": 1180,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Parang",
+    "startMs": 1960,
+    "endMs": 2160,
+    "timestampMs": 2060,
+    "confidence": null
+  },
+  {
+    "text": " ninja",
+    "startMs": 2240,
+    "endMs": 2640,
+    "timestampMs": 2440,
+    "confidence": null
+  },
+  {
+    "text": " na",
+    "startMs": 2680,
+    "endMs": 2720,
+    "timestampMs": 2700,
+    "confidence": null
+  },
+  {
+    "text": " walang",
+    "startMs": 2800,
+    "endMs": 2960,
+    "timestampMs": 2880,
+    "confidence": null
+  },
+  {
+    "text": " pambayad.",
+    "startMs": 3040,
+    "endMs": 4000,
+    "timestampMs": 3520,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

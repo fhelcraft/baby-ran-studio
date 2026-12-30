@@ -1,0 +1,60 @@
+[
+  {
+    "text": "Si",
+    "startMs": 0,
+    "endMs": 160,
+    "timestampMs": 80,
+    "confidence": null
+  },
+  {
+    "text": " Jepoy,",
+    "startMs": 240,
+    "endMs": 1120,
+    "timestampMs": 680,
+    "confidence": null
+  },
+  {
+    "text": " may",
+    "startMs": 1240,
+    "endMs": 1360,
+    "timestampMs": 1300,
+    "confidence": null
+  },
+  {
+    "text": " talento.",
+    "startMs": 1480,
+    "endMs": 2360,
+    "timestampMs": 1920,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Si",
+    "startMs": 2640,
+    "endMs": 2800,
+    "timestampMs": 2720,
+    "confidence": null
+  },
+  {
+    "text": " Tol,",
+    "startMs": 2840,
+    "endMs": 3320,
+    "timestampMs": 3080,
+    "confidence": null
+  },
+  {
+    "text": " puro",
+    "startMs": 3520,
+    "endMs": 3760,
+    "timestampMs": 3640,
+    "confidence": null
+  },
+  {
+    "text": " yabang.",
+    "startMs": 3840,
+    "endMs": 4880,
+    "timestampMs": 4360,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

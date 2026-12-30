@@ -1,0 +1,67 @@
+[
+  {
+    "text": "Si",
+    "startMs": 0,
+    "endMs": 80,
+    "timestampMs": 40,
+    "confidence": null
+  },
+  {
+    "text": " Tonton,",
+    "startMs": 160,
+    "endMs": 1040,
+    "timestampMs": 600,
+    "confidence": null
+  },
+  {
+    "text": " isang",
+    "startMs": 1160,
+    "endMs": 1360,
+    "timestampMs": 1260,
+    "confidence": null
+  },
+  {
+    "text": " hanay",
+    "startMs": 1480,
+    "endMs": 1760,
+    "timestampMs": 1620,
+    "confidence": null
+  },
+  {
+    "text": " lang.",
+    "startMs": 1920,
+    "endMs": 2480,
+    "timestampMs": 2200,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Pero",
+    "startMs": 2520,
+    "endMs": 2800,
+    "timestampMs": 2660,
+    "confidence": null
+  },
+  {
+    "text": " tuwid",
+    "startMs": 2880,
+    "endMs": 3280,
+    "timestampMs": 3080,
+    "confidence": null
+  },
+  {
+    "text": " at",
+    "startMs": 3360,
+    "endMs": 3440,
+    "timestampMs": 3400,
+    "confidence": null
+  },
+  {
+    "text": " matibay.",
+    "startMs": 3560,
+    "endMs": 4640,
+    "timestampMs": 4100,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

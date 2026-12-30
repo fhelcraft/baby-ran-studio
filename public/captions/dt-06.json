@@ -1,0 +1,73 @@
+[
+  {
+    "text": "Ang",
+    "startMs": 0,
+    "endMs": 240,
+    "timestampMs": 120,
+    "confidence": null
+  },
+  {
+    "text": " bahay",
+    "startMs": 360,
+    "endMs": 560,
+    "timestampMs": 460,
+    "confidence": null
+  },
+  {
+    "text": " na",
+    "startMs": 640,
+    "endMs": 720,
+    "timestampMs": 680,
+    "confidence": null
+  },
+  {
+    "text": " pinapangarap",
+    "startMs": 800,
+    "endMs": 1440,
+    "timestampMs": 1120,
+    "confidence": null
+  },
+  {
+    "text": " mo,",
+    "startMs": 1520,
+    "endMs": 2080,
+    "timestampMs": 1800,
+    "confidence": null
+  },
+  {
+    "text": " ibang",
+    "startMs": 2160,
+    "endMs": 2480,
+    "timestampMs": 2320,
+    "confidence": null
+  },
+  {
+    "text": " pamilya",
+    "startMs": 2520,
+    "endMs": 2920,
+    "timestampMs": 2720,
+    "confidence": null
+  },
+  {
+    "text": " na",
+    "startMs": 2960,
+    "endMs": 3040,
+    "timestampMs": 3000,
+    "confidence": null
+  },
+  {
+    "text": " ang",
+    "startMs": 3120,
+    "endMs": 3200,
+    "timestampMs": 3160,
+    "confidence": null
+  },
+  {
+    "text": " titira.",
+    "startMs": 3320,
+    "endMs": 4240,
+    "timestampMs": 3780,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

@@ -1,0 +1,45 @@
+[
+  {
+    "text": "Wala",
+    "startMs": 0,
+    "endMs": 320,
+    "timestampMs": 160,
+    "confidence": null
+  },
+  {
+    "text": " nang",
+    "startMs": 360,
+    "endMs": 480,
+    "timestampMs": 420,
+    "confidence": null
+  },
+  {
+    "text": " makakarinig",
+    "startMs": 560,
+    "endMs": 1120,
+    "timestampMs": 840,
+    "confidence": null
+  },
+  {
+    "text": " sa",
+    "startMs": 1200,
+    "endMs": 1280,
+    "timestampMs": 1240,
+    "confidence": null
+  },
+  {
+    "text": " boses",
+    "startMs": 1360,
+    "endMs": 1760,
+    "timestampMs": 1560,
+    "confidence": null
+  },
+  {
+    "text": " mo.",
+    "startMs": 1880,
+    "endMs": 2560,
+    "timestampMs": 2220,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

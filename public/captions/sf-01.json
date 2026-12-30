@@ -1,0 +1,75 @@
+[
+  {
+    "text": "Ito",
+    "startMs": 0,
+    "endMs": 240,
+    "timestampMs": 120,
+    "confidence": null
+  },
+  {
+    "text": " ikaw.",
+    "startMs": 320,
+    "endMs": 800,
+    "timestampMs": 560,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Ito",
+    "startMs": 1200,
+    "endMs": 1440,
+    "timestampMs": 1320,
+    "confidence": null
+  },
+  {
+    "text": " si",
+    "startMs": 1520,
+    "endMs": 1600,
+    "timestampMs": 1560,
+    "confidence": null
+  },
+  {
+    "text": " Tonton.",
+    "startMs": 1640,
+    "endMs": 2400,
+    "timestampMs": 2020,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Parehong",
+    "startMs": 2640,
+    "endMs": 3040,
+    "timestampMs": 2840,
+    "confidence": null
+  },
+  {
+    "text": " lupa,",
+    "startMs": 3080,
+    "endMs": 3600,
+    "timestampMs": 3340,
+    "confidence": null
+  },
+  {
+    "text": " parehong",
+    "startMs": 3760,
+    "endMs": 4240,
+    "timestampMs": 4000,
+    "confidence": null
+  },
+  {
+    "text": " hollow",
+    "startMs": 4280,
+    "endMs": 4480,
+    "timestampMs": 4380,
+    "confidence": null
+  },
+  {
+    "text": " blocks.",
+    "startMs": 4560,
+    "endMs": 5200,
+    "timestampMs": 4880,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

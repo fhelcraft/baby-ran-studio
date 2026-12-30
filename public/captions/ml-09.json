@@ -1,0 +1,81 @@
+[
+  {
+    "text": "Sa",
+    "startMs": 0,
+    "endMs": 160,
+    "timestampMs": 80,
+    "confidence": null
+  },
+  {
+    "text": " Pinoy,",
+    "startMs": 280,
+    "endMs": 960,
+    "timestampMs": 620,
+    "confidence": null
+  },
+  {
+    "text": " papunta",
+    "startMs": 1013,
+    "endMs": 1360,
+    "timestampMs": 1187,
+    "confidence": null
+  },
+  {
+    "text": " na",
+    "startMs": 1480,
+    "endMs": 1600,
+    "timestampMs": 1540,
+    "confidence": null
+  },
+  {
+    "text": " ay",
+    "startMs": 1680,
+    "endMs": 1840,
+    "timestampMs": 1760,
+    "confidence": null
+  },
+  {
+    "text": " ibig",
+    "startMs": 1920,
+    "endMs": 2080,
+    "timestampMs": 2000,
+    "confidence": null
+  },
+  {
+    "text": " sabihin,",
+    "startMs": 2120,
+    "endMs": 2880,
+    "timestampMs": 2500,
+    "confidence": null
+  },
+  {
+    "text": " gigising",
+    "startMs": 2920,
+    "endMs": 3440,
+    "timestampMs": 3180,
+    "confidence": null
+  },
+  {
+    "text": " pa",
+    "startMs": 3520,
+    "endMs": 3600,
+    "timestampMs": 3560,
+    "confidence": null
+  },
+  {
+    "text": " lang.",
+    "startMs": 3760,
+    "endMs": 4320,
+    "timestampMs": 4040,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Sheesh.",
+    "startMs": 4400,
+    "endMs": 5280,
+    "timestampMs": 4840,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

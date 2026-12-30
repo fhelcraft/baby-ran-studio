@@ -1,0 +1,564 @@
+[
+  {
+    "id": "01",
+    "speaker": "N",
+    "text": "Apat na tao, isang hagdan. Sino ang aabot sa taas?",
+    "frames": 125,
+    "words": [
+      {
+        "text": "Apat",
+        "startMs": 0,
+        "endMs": 320,
+        "timestampMs": 160,
+        "confidence": null
+      },
+      {
+        "text": " na",
+        "startMs": 360,
+        "endMs": 400,
+        "timestampMs": 380,
+        "confidence": null
+      },
+      {
+        "text": " tao,",
+        "startMs": 480,
+        "endMs": 1080,
+        "timestampMs": 780,
+        "confidence": null
+      },
+      {
+        "text": " isang",
+        "startMs": 1280,
+        "endMs": 1520,
+        "timestampMs": 1400,
+        "confidence": null
+      },
+      {
+        "text": " hagdan.",
+        "startMs": 1560,
+        "endMs": 2360,
+        "timestampMs": 1960,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " Sino",
+        "startMs": 2640,
+        "endMs": 2880,
+        "timestampMs": 2760,
+        "confidence": null
+      },
+      {
+        "text": " ang",
+        "startMs": 2960,
+        "endMs": 3040,
+        "timestampMs": 3000,
+        "confidence": null
+      },
+      {
+        "text": " aabot",
+        "startMs": 3200,
+        "endMs": 3440,
+        "timestampMs": 3320,
+        "confidence": null
+      },
+      {
+        "text": " sa",
+        "startMs": 3480,
+        "endMs": 3520,
+        "timestampMs": 3500,
+        "confidence": null
+      },
+      {
+        "text": " taas?",
+        "startMs": 3600,
+        "endMs": 4160,
+        "timestampMs": 3880,
+        "confidence": null,
+        "pageBreakAfter": true
+      }
+    ]
+  },
+  {
+    "id": "02",
+    "speaker": "N",
+    "text": "Ikaw 'to, puno ng motivation. Si Tonton, disiplina lang.",
+    "frames": 152,
+    "words": [
+      {
+        "text": "Ikaw",
+        "startMs": 0,
+        "endMs": 400,
+        "timestampMs": 200,
+        "confidence": null
+      },
+      {
+        "text": " 'to,",
+        "startMs": 440,
+        "endMs": 960,
+        "timestampMs": 700,
+        "confidence": null
+      },
+      {
+        "text": " puno",
+        "startMs": 1000,
+        "endMs": 1280,
+        "timestampMs": 1140,
+        "confidence": null
+      },
+      {
+        "text": " ng",
+        "startMs": 1360,
+        "endMs": 1440,
+        "timestampMs": 1400,
+        "confidence": null
+      },
+      {
+        "text": " motivation.",
+        "startMs": 1560,
+        "endMs": 2720,
+        "timestampMs": 2140,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " Si",
+        "startMs": 2800,
+        "endMs": 2880,
+        "timestampMs": 2840,
+        "confidence": null
+      },
+      {
+        "text": " Tonton,",
+        "startMs": 2920,
+        "endMs": 3733,
+        "timestampMs": 3327,
+        "confidence": null
+      },
+      {
+        "text": " disiplina",
+        "startMs": 3787,
+        "endMs": 4240,
+        "timestampMs": 4014,
+        "confidence": null
+      },
+      {
+        "text": " lang.",
+        "startMs": 4320,
+        "endMs": 5040,
+        "timestampMs": 4680,
+        "confidence": null,
+        "pageBreakAfter": true
+      }
+    ]
+  },
+  {
+    "id": "03",
+    "speaker": "N",
+    "text": "Si Jepoy, may talento. Si Tol, puro yabang.",
+    "frames": 147,
+    "words": [
+      {
+        "text": "Si",
+        "startMs": 0,
+        "endMs": 160,
+        "timestampMs": 80,
+        "confidence": null
+      },
+      {
+        "text": " Jepoy,",
+        "startMs": 240,
+        "endMs": 1120,
+        "timestampMs": 680,
+        "confidence": null
+      },
+      {
+        "text": " may",
+        "startMs": 1240,
+        "endMs": 1360,
+        "timestampMs": 1300,
+        "confidence": null
+      },
+      {
+        "text": " talento.",
+        "startMs": 1480,
+        "endMs": 2360,
+        "timestampMs": 1920,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " Si",
+        "startMs": 2640,
+        "endMs": 2800,
+        "timestampMs": 2720,
+        "confidence": null
+      },
+      {
+        "text": " Tol,",
+        "startMs": 2840,
+        "endMs": 3320,
+        "timestampMs": 3080,
+        "confidence": null
+      },
+      {
+        "text": " puro",
+        "startMs": 3520,
+        "endMs": 3760,
+        "timestampMs": 3640,
+        "confidence": null
+      },
+      {
+        "text": " yabang.",
+        "startMs": 3840,
+        "endMs": 4880,
+        "timestampMs": 4360,
+        "confidence": null,
+        "pageBreakAfter": true
+      }
+    ]
+  },
+  {
+    "id": "04",
+    "speaker": "N",
+    "text": "Mabilis kang nagsimula. Kalahati pa lang, sabi mo, bukas na lang.",
+    "frames": 156,
+    "words": [
+      {
+        "text": "Mabilis",
+        "startMs": 0,
+        "endMs": 480,
+        "timestampMs": 240,
+        "confidence": null
+      },
+      {
+        "text": " kang",
+        "startMs": 533,
+        "endMs": 640,
+        "timestampMs": 587,
+        "confidence": null
+      },
+      {
+        "text": " nagsimula.",
+        "startMs": 720,
+        "endMs": 1760,
+        "timestampMs": 1240,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " Kalahati",
+        "startMs": 1840,
+        "endMs": 2320,
+        "timestampMs": 2080,
+        "confidence": null
+      },
+      {
+        "text": " pa",
+        "startMs": 2400,
+        "endMs": 2480,
+        "timestampMs": 2440,
+        "confidence": null
+      },
+      {
+        "text": " lang,",
+        "startMs": 2640,
+        "endMs": 3040,
+        "timestampMs": 2840,
+        "confidence": null
+      },
+      {
+        "text": " sabi",
+        "startMs": 3120,
+        "endMs": 3360,
+        "timestampMs": 3240,
+        "confidence": null
+      },
+      {
+        "text": " mo,",
+        "startMs": 3480,
+        "endMs": 3840,
+        "timestampMs": 3660,
+        "confidence": null
+      },
+      {
+        "text": " bukas",
+        "startMs": 3920,
+        "endMs": 4240,
+        "timestampMs": 4080,
+        "confidence": null
+      },
+      {
+        "text": " na",
+        "startMs": 4320,
+        "endMs": 4400,
+        "timestampMs": 4360,
+        "confidence": null
+      },
+      {
+        "text": " lang.",
+        "startMs": 4560,
+        "endMs": 5200,
+        "timestampMs": 4880,
+        "confidence": null,
+        "pageBreakAfter": true
+      }
+    ]
+  },
+  {
+    "id": "05",
+    "speaker": "N",
+    "text": "Si Jepoy, dalawang baitang bawat hakbang. Tapos, nainip.",
+    "frames": 166,
+    "words": [
+      {
+        "text": "Si",
+        "startMs": 0,
+        "endMs": 160,
+        "timestampMs": 80,
+        "confidence": null
+      },
+      {
+        "text": " Jepoy,",
+        "startMs": 240,
+        "endMs": 1120,
+        "timestampMs": 680,
+        "confidence": null
+      },
+      {
+        "text": " dalawang",
+        "startMs": 1200,
+        "endMs": 1600,
+        "timestampMs": 1400,
+        "confidence": null
+      },
+      {
+        "text": " baitang",
+        "startMs": 1680,
+        "endMs": 2160,
+        "timestampMs": 1920,
+        "confidence": null
+      },
+      {
+        "text": " bawat",
+        "startMs": 2320,
+        "endMs": 2640,
+        "timestampMs": 2480,
+        "confidence": null
+      },
+      {
+        "text": " hakbang.",
+        "startMs": 2720,
+        "endMs": 3680,
+        "timestampMs": 3200,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " Tapos,",
+        "startMs": 3760,
+        "endMs": 4480,
+        "timestampMs": 4120,
+        "confidence": null
+      },
+      {
+        "text": " nainip.",
+        "startMs": 4560,
+        "endMs": 5520,
+        "timestampMs": 5040,
+        "confidence": null,
+        "pageBreakAfter": true
+      }
+    ]
+  },
+  {
+    "id": "06",
+    "speaker": "N",
+    "text": "Si Tol, lumingon para magyabang. Nadulas.",
+    "frames": 116,
+    "words": [
+      {
+        "text": "Si",
+        "startMs": 0,
+        "endMs": 160,
+        "timestampMs": 80,
+        "confidence": null
+      },
+      {
+        "text": " Tol,",
+        "startMs": 240,
+        "endMs": 640,
+        "timestampMs": 440,
+        "confidence": null
+      },
+      {
+        "text": " lumingon",
+        "startMs": 1040,
+        "endMs": 1600,
+        "timestampMs": 1320,
+        "confidence": null
+      },
+      {
+        "text": " para",
+        "startMs": 1680,
+        "endMs": 1840,
+        "timestampMs": 1760,
+        "confidence": null
+      },
+      {
+        "text": " magyabang.",
+        "startMs": 1960,
+        "endMs": 2800,
+        "timestampMs": 2380,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " Nadulas.",
+        "startMs": 3040,
+        "endMs": 3840,
+        "timestampMs": 3440,
+        "confidence": null,
+        "pageBreakAfter": true
+      }
+    ]
+  },
+  {
+    "id": "07",
+    "speaker": "N",
+    "text": "Si Tonton, mabagal. Pero hindi tumigil.",
+    "frames": 128,
+    "words": [
+      {
+        "text": "Si",
+        "startMs": 0,
+        "endMs": 160,
+        "timestampMs": 80,
+        "confidence": null
+      },
+      {
+        "text": " Tonton,",
+        "startMs": 240,
+        "endMs": 1080,
+        "timestampMs": 660,
+        "confidence": null
+      },
+      {
+        "text": " mabagal.",
+        "startMs": 1280,
+        "endMs": 2560,
+        "timestampMs": 1920,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " Pero",
+        "startMs": 2600,
+        "endMs": 2800,
+        "timestampMs": 2700,
+        "confidence": null
+      },
+      {
+        "text": " hindi",
+        "startMs": 2840,
+        "endMs": 3120,
+        "timestampMs": 2980,
+        "confidence": null
+      },
+      {
+        "text": " tumigil.",
+        "startMs": 3160,
+        "endMs": 4240,
+        "timestampMs": 3700,
+        "confidence": null,
+        "pageBreakAfter": true
+      }
+    ]
+  },
+  {
+    "id": "08",
+    "speaker": "N",
+    "text": "Hindi ang mabilis ang umaabot sa taas, kundi ang hindi tumitigil.",
+    "frames": 144,
+    "words": [
+      {
+        "text": "Hindi",
+        "startMs": 0,
+        "endMs": 400,
+        "timestampMs": 200,
+        "confidence": null
+      },
+      {
+        "text": " ang",
+        "startMs": 480,
+        "endMs": 560,
+        "timestampMs": 520,
+        "confidence": null
+      },
+      {
+        "text": " mabilis",
+        "startMs": 667,
+        "endMs": 1040,
+        "timestampMs": 854,
+        "confidence": null
+      },
+      {
+        "text": " ang",
+        "startMs": 1120,
+        "endMs": 1200,
+        "timestampMs": 1160,
+        "confidence": null
+      },
+      {
+        "text": " umaabot",
+        "startMs": 1360,
+        "endMs": 1760,
+        "timestampMs": 1560,
+        "confidence": null
+      },
+      {
+        "text": " sa",
+        "startMs": 1840,
+        "endMs": 1920,
+        "timestampMs": 1880,
+        "confidence": null
+      },
+      {
+        "text": " taas,",
+        "startMs": 2000,
+        "endMs": 2800,
+        "timestampMs": 2400,
+        "confidence": null
+      },
+      {
+        "text": " kundi",
+        "startMs": 2840,
+        "endMs": 3200,
+        "timestampMs": 3020,
+        "confidence": null
+      },
+      {
+        "text": " ang",
+        "startMs": 3280,
+        "endMs": 3360,
+        "timestampMs": 3320,
+        "confidence": null
+      },
+      {
+        "text": " hindi",
+        "startMs": 3440,
+        "endMs": 3760,
+        "timestampMs": 3600,
+        "confidence": null
+      },
+      {
+        "text": " tumitigil.",
+        "startMs": 3800,
+        "endMs": 4880,
+        "timestampMs": 4340,
+        "confidence": null,
+        "pageBreakAfter": true
+      }
+    ]
+  }
+]

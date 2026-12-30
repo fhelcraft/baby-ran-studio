@@ -1,0 +1,80 @@
+[
+  {
+    "text": "Hindi",
+    "startMs": 0,
+    "endMs": 320,
+    "timestampMs": 160,
+    "confidence": null
+  },
+  {
+    "text": " mo",
+    "startMs": 400,
+    "endMs": 480,
+    "timestampMs": 440,
+    "confidence": null
+  },
+  {
+    "text": " kailangang",
+    "startMs": 560,
+    "endMs": 960,
+    "timestampMs": 760,
+    "confidence": null
+  },
+  {
+    "text": " maging",
+    "startMs": 1000,
+    "endMs": 1280,
+    "timestampMs": 1140,
+    "confidence": null
+  },
+  {
+    "text": " sikat",
+    "startMs": 1320,
+    "endMs": 1840,
+    "timestampMs": 1580,
+    "confidence": null
+  },
+  {
+    "text": " para",
+    "startMs": 1960,
+    "endMs": 2080,
+    "timestampMs": 2020,
+    "confidence": null
+  },
+  {
+    "text": " maging",
+    "startMs": 2120,
+    "endMs": 2400,
+    "timestampMs": 2260,
+    "confidence": null
+  },
+  {
+    "text": " makabuluhan",
+    "startMs": 2480,
+    "endMs": 3040,
+    "timestampMs": 2760,
+    "confidence": null
+  },
+  {
+    "text": " ang",
+    "startMs": 3120,
+    "endMs": 3200,
+    "timestampMs": 3160,
+    "confidence": null
+  },
+  {
+    "text": " buhay",
+    "startMs": 3253,
+    "endMs": 3520,
+    "timestampMs": 3387,
+    "confidence": null
+  },
+  {
+    "text": " mo.",
+    "startMs": 3640,
+    "endMs": 4320,
+    "timestampMs": 3980,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

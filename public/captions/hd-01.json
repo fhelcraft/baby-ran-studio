@@ -1,0 +1,74 @@
+[
+  {
+    "text": "Apat",
+    "startMs": 0,
+    "endMs": 320,
+    "timestampMs": 160,
+    "confidence": null
+  },
+  {
+    "text": " na",
+    "startMs": 360,
+    "endMs": 400,
+    "timestampMs": 380,
+    "confidence": null
+  },
+  {
+    "text": " tao,",
+    "startMs": 480,
+    "endMs": 1080,
+    "timestampMs": 780,
+    "confidence": null
+  },
+  {
+    "text": " isang",
+    "startMs": 1280,
+    "endMs": 1520,
+    "timestampMs": 1400,
+    "confidence": null
+  },
+  {
+    "text": " hagdan.",
+    "startMs": 1560,
+    "endMs": 2360,
+    "timestampMs": 1960,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Sino",
+    "startMs": 2640,
+    "endMs": 2880,
+    "timestampMs": 2760,
+    "confidence": null
+  },
+  {
+    "text": " ang",
+    "startMs": 2960,
+    "endMs": 3040,
+    "timestampMs": 3000,
+    "confidence": null
+  },
+  {
+    "text": " aabot",
+    "startMs": 3200,
+    "endMs": 3440,
+    "timestampMs": 3320,
+    "confidence": null
+  },
+  {
+    "text": " sa",
+    "startMs": 3480,
+    "endMs": 3520,
+    "timestampMs": 3500,
+    "confidence": null
+  },
+  {
+    "text": " taas?",
+    "startMs": 3600,
+    "endMs": 4160,
+    "timestampMs": 3880,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

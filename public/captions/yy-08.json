@@ -1,0 +1,59 @@
+[
+  {
+    "text": "1928,",
+    "startMs": 0,
+    "endMs": 1520,
+    "timestampMs": 760,
+    "confidence": null
+  },
+  {
+    "text": " nagtayo",
+    "startMs": 1560,
+    "endMs": 2000,
+    "timestampMs": 1780,
+    "confidence": null
+  },
+  {
+    "text": " siya",
+    "startMs": 2040,
+    "endMs": 2120,
+    "timestampMs": 2080,
+    "confidence": null
+  },
+  {
+    "text": " ng",
+    "startMs": 2160,
+    "endMs": 2240,
+    "timestampMs": 2200,
+    "confidence": null
+  },
+  {
+    "text": " sariling",
+    "startMs": 2320,
+    "endMs": 2720,
+    "timestampMs": 2520,
+    "confidence": null
+  },
+  {
+    "text": " kumpanya",
+    "startMs": 2773,
+    "endMs": 3173,
+    "timestampMs": 2973,
+    "confidence": null
+  },
+  {
+    "text": " ng",
+    "startMs": 3227,
+    "endMs": 3280,
+    "timestampMs": 3254,
+    "confidence": null
+  },
+  {
+    "text": " yo-yo.",
+    "startMs": 3360,
+    "endMs": 4240,
+    "timestampMs": 3800,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

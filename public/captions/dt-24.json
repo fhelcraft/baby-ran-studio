@@ -1,0 +1,87 @@
+[
+  {
+    "text": "Habang",
+    "startMs": 0,
+    "endMs": 400,
+    "timestampMs": 200,
+    "confidence": null
+  },
+  {
+    "text": " may",
+    "startMs": 480,
+    "endMs": 560,
+    "timestampMs": 520,
+    "confidence": null
+  },
+  {
+    "text": " araw",
+    "startMs": 640,
+    "endMs": 880,
+    "timestampMs": 760,
+    "confidence": null
+  },
+  {
+    "text": " ka",
+    "startMs": 960,
+    "endMs": 1040,
+    "timestampMs": 1000,
+    "confidence": null
+  },
+  {
+    "text": " pa,",
+    "startMs": 1160,
+    "endMs": 1680,
+    "timestampMs": 1420,
+    "confidence": null
+  },
+  {
+    "text": " huwag",
+    "startMs": 1760,
+    "endMs": 2000,
+    "timestampMs": 1880,
+    "confidence": null
+  },
+  {
+    "text": " mong",
+    "startMs": 2080,
+    "endMs": 2160,
+    "timestampMs": 2120,
+    "confidence": null
+  },
+  {
+    "text": " hintaying",
+    "startMs": 2280,
+    "endMs": 2640,
+    "timestampMs": 2460,
+    "confidence": null
+  },
+  {
+    "text": " huli",
+    "startMs": 2680,
+    "endMs": 2880,
+    "timestampMs": 2780,
+    "confidence": null
+  },
+  {
+    "text": " na",
+    "startMs": 2960,
+    "endMs": 3040,
+    "timestampMs": 3000,
+    "confidence": null
+  },
+  {
+    "text": " ang",
+    "startMs": 3080,
+    "endMs": 3120,
+    "timestampMs": 3100,
+    "confidence": null
+  },
+  {
+    "text": " lahat.",
+    "startMs": 3240,
+    "endMs": 4080,
+    "timestampMs": 3660,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

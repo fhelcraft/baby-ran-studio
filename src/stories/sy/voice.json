@@ -1,0 +1,659 @@
+[
+  {
+    "id": "01",
+    "speaker": "N",
+    "text": "Tatlong senyas ng Pinoy na hindi maintindihan ng foreigner.",
+    "frames": 113,
+    "words": [
+      {
+        "text": "Tatlong",
+        "startMs": 0,
+        "endMs": 400,
+        "timestampMs": 200,
+        "confidence": null
+      },
+      {
+        "text": " senyas",
+        "startMs": 480,
+        "endMs": 880,
+        "timestampMs": 680,
+        "confidence": null
+      },
+      {
+        "text": " ng",
+        "startMs": 960,
+        "endMs": 1040,
+        "timestampMs": 1000,
+        "confidence": null
+      },
+      {
+        "text": " Pinoy",
+        "startMs": 1120,
+        "endMs": 1520,
+        "timestampMs": 1320,
+        "confidence": null
+      },
+      {
+        "text": " na",
+        "startMs": 1600,
+        "endMs": 1680,
+        "timestampMs": 1640,
+        "confidence": null
+      },
+      {
+        "text": " hindi",
+        "startMs": 1720,
+        "endMs": 2080,
+        "timestampMs": 1900,
+        "confidence": null
+      },
+      {
+        "text": " maintindihan",
+        "startMs": 2240,
+        "endMs": 2720,
+        "timestampMs": 2480,
+        "confidence": null
+      },
+      {
+        "text": " ng",
+        "startMs": 2800,
+        "endMs": 2880,
+        "timestampMs": 2840,
+        "confidence": null
+      },
+      {
+        "text": " foreigner.",
+        "startMs": 2960,
+        "endMs": 3760,
+        "timestampMs": 3360,
+        "confidence": null,
+        "pageBreakAfter": true
+      }
+    ]
+  },
+  {
+    "id": "02",
+    "speaker": "N",
+    "text": "Una. Ang nguso. Hindi 'yan kiss. Turo 'yan.",
+    "frames": 137,
+    "words": [
+      {
+        "text": "Una.",
+        "startMs": 0,
+        "endMs": 880,
+        "timestampMs": 440,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " Ang",
+        "startMs": 1000,
+        "endMs": 1120,
+        "timestampMs": 1060,
+        "confidence": null
+      },
+      {
+        "text": " nguso.",
+        "startMs": 1160,
+        "endMs": 2000,
+        "timestampMs": 1580,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " Hindi",
+        "startMs": 2040,
+        "endMs": 2320,
+        "timestampMs": 2180,
+        "confidence": null
+      },
+      {
+        "text": " 'yan",
+        "startMs": 2400,
+        "endMs": 2560,
+        "timestampMs": 2480,
+        "confidence": null
+      },
+      {
+        "text": " kiss.",
+        "startMs": 2640,
+        "endMs": 3320,
+        "timestampMs": 2980,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " Turo",
+        "startMs": 3360,
+        "endMs": 3680,
+        "timestampMs": 3520,
+        "confidence": null
+      },
+      {
+        "text": " 'yan.",
+        "startMs": 3720,
+        "endMs": 4560,
+        "timestampMs": 4140,
+        "confidence": null,
+        "pageBreakAfter": true
+      }
+    ]
+  },
+  {
+    "id": "03",
+    "speaker": "N",
+    "text": "Kasi para sa marami, bastos daw ang magturo gamit ang daliri.",
+    "frames": 137,
+    "words": [
+      {
+        "text": "Kasi",
+        "startMs": 0,
+        "endMs": 320,
+        "timestampMs": 160,
+        "confidence": null
+      },
+      {
+        "text": " para",
+        "startMs": 480,
+        "endMs": 720,
+        "timestampMs": 600,
+        "confidence": null
+      },
+      {
+        "text": " sa",
+        "startMs": 800,
+        "endMs": 880,
+        "timestampMs": 840,
+        "confidence": null
+      },
+      {
+        "text": " marami,",
+        "startMs": 1013,
+        "endMs": 1680,
+        "timestampMs": 1347,
+        "confidence": null
+      },
+      {
+        "text": " bastos",
+        "startMs": 1760,
+        "endMs": 2160,
+        "timestampMs": 1960,
+        "confidence": null
+      },
+      {
+        "text": " daw",
+        "startMs": 2240,
+        "endMs": 2400,
+        "timestampMs": 2320,
+        "confidence": null
+      },
+      {
+        "text": " ang",
+        "startMs": 2440,
+        "endMs": 2480,
+        "timestampMs": 2460,
+        "confidence": null
+      },
+      {
+        "text": " magturo",
+        "startMs": 2600,
+        "endMs": 3040,
+        "timestampMs": 2820,
+        "confidence": null
+      },
+      {
+        "text": " gamit",
+        "startMs": 3160,
+        "endMs": 3360,
+        "timestampMs": 3260,
+        "confidence": null
+      },
+      {
+        "text": " ang",
+        "startMs": 3440,
+        "endMs": 3520,
+        "timestampMs": 3480,
+        "confidence": null
+      },
+      {
+        "text": " daliri.",
+        "startMs": 3640,
+        "endMs": 4560,
+        "timestampMs": 4100,
+        "confidence": null,
+        "pageBreakAfter": true
+      }
+    ]
+  },
+  {
+    "id": "04",
+    "speaker": "N",
+    "text": "Pangalawa. Ang taas-kilay. Walang salita, pero ibig sabihin, oo.",
+    "frames": 176,
+    "words": [
+      {
+        "text": "Pangalawa.",
+        "startMs": 0,
+        "endMs": 1120,
+        "timestampMs": 560,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " Ang",
+        "startMs": 1200,
+        "endMs": 1280,
+        "timestampMs": 1240,
+        "confidence": null
+      },
+      {
+        "text": " taas-kilay.",
+        "startMs": 1360,
+        "endMs": 2640,
+        "timestampMs": 2000,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " Walang",
+        "startMs": 2720,
+        "endMs": 2880,
+        "timestampMs": 2800,
+        "confidence": null
+      },
+      {
+        "text": " salita,",
+        "startMs": 2960,
+        "endMs": 3600,
+        "timestampMs": 3280,
+        "confidence": null
+      },
+      {
+        "text": " pero",
+        "startMs": 3720,
+        "endMs": 4080,
+        "timestampMs": 3900,
+        "confidence": null
+      },
+      {
+        "text": " ibig",
+        "startMs": 4160,
+        "endMs": 4320,
+        "timestampMs": 4240,
+        "confidence": null
+      },
+      {
+        "text": " sabihin,",
+        "startMs": 4400,
+        "endMs": 5120,
+        "timestampMs": 4760,
+        "confidence": null
+      },
+      {
+        "text": " oo.",
+        "startMs": 5200,
+        "endMs": 5920,
+        "timestampMs": 5560,
+        "confidence": null,
+        "pageBreakAfter": true
+      }
+    ]
+  },
+  {
+    "id": "05",
+    "speaker": "N",
+    "text": "Pwede rin 'yang \"Uy, kumusta!\" kapag may nakasalubong ka.",
+    "frames": 113,
+    "words": [
+      {
+        "text": "Pwede",
+        "startMs": 0,
+        "endMs": 240,
+        "timestampMs": 120,
+        "confidence": null
+      },
+      {
+        "text": " rin",
+        "startMs": 320,
+        "endMs": 400,
+        "timestampMs": 360,
+        "confidence": null
+      },
+      {
+        "text": " 'yang",
+        "startMs": 440,
+        "endMs": 720,
+        "timestampMs": 580,
+        "confidence": null
+      },
+      {
+        "text": " \"Uy,",
+        "startMs": 960,
+        "endMs": 1360,
+        "timestampMs": 1160,
+        "confidence": null
+      },
+      {
+        "text": " kumusta!\"",
+        "startMs": 1413,
+        "endMs": 2240,
+        "timestampMs": 1827,
+        "confidence": null
+      },
+      {
+        "text": " kapag",
+        "startMs": 2320,
+        "endMs": 2480,
+        "timestampMs": 2400,
+        "confidence": null
+      },
+      {
+        "text": " may",
+        "startMs": 2560,
+        "endMs": 2640,
+        "timestampMs": 2600,
+        "confidence": null
+      },
+      {
+        "text": " nakasalubong",
+        "startMs": 2720,
+        "endMs": 3280,
+        "timestampMs": 3000,
+        "confidence": null
+      },
+      {
+        "text": " ka.",
+        "startMs": 3400,
+        "endMs": 3760,
+        "timestampMs": 3580,
+        "confidence": null,
+        "pageBreakAfter": true
+      }
+    ]
+  },
+  {
+    "id": "06",
+    "speaker": "N",
+    "text": "Pangatlo. Ang \"psst\". Sutsot ang tawag diyan.",
+    "frames": 123,
+    "words": [
+      {
+        "text": "Pangatlo.",
+        "startMs": 0,
+        "endMs": 640,
+        "timestampMs": 320,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " Ang",
+        "startMs": 1040,
+        "endMs": 1280,
+        "timestampMs": 1160,
+        "confidence": null
+      },
+      {
+        "text": " \"psst\".",
+        "startMs": 1520,
+        "endMs": 2000,
+        "timestampMs": 1760,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " Sutsot",
+        "startMs": 2480,
+        "endMs": 3040,
+        "timestampMs": 2760,
+        "confidence": null
+      },
+      {
+        "text": " ang",
+        "startMs": 3120,
+        "endMs": 3200,
+        "timestampMs": 3160,
+        "confidence": null
+      },
+      {
+        "text": " tawag",
+        "startMs": 3240,
+        "endMs": 3520,
+        "timestampMs": 3380,
+        "confidence": null
+      },
+      {
+        "text": " diyan.",
+        "startMs": 3560,
+        "endMs": 4080,
+        "timestampMs": 3820,
+        "confidence": null,
+        "pageBreakAfter": true
+      }
+    ]
+  },
+  {
+    "id": "07",
+    "speaker": "N",
+    "text": "Isang \"psst\" lang, lilingon ang buong kalye.",
+    "frames": 108,
+    "words": [
+      {
+        "text": "Isang",
+        "startMs": 0,
+        "endMs": 320,
+        "timestampMs": 160,
+        "confidence": null
+      },
+      {
+        "text": " \"psst\"",
+        "startMs": 480,
+        "endMs": 760,
+        "timestampMs": 620,
+        "confidence": null
+      },
+      {
+        "text": " lang,",
+        "startMs": 800,
+        "endMs": 1520,
+        "timestampMs": 1160,
+        "confidence": null
+      },
+      {
+        "text": " lilingon",
+        "startMs": 1600,
+        "endMs": 2080,
+        "timestampMs": 1840,
+        "confidence": null
+      },
+      {
+        "text": " ang",
+        "startMs": 2160,
+        "endMs": 2240,
+        "timestampMs": 2200,
+        "confidence": null
+      },
+      {
+        "text": " buong",
+        "startMs": 2320,
+        "endMs": 2560,
+        "timestampMs": 2440,
+        "confidence": null
+      },
+      {
+        "text": " kalye.",
+        "startMs": 2600,
+        "endMs": 3600,
+        "timestampMs": 3100,
+        "confidence": null,
+        "pageBreakAfter": true
+      }
+    ]
+  },
+  {
+    "id": "08",
+    "speaker": "N",
+    "text": "Pero hindi lang tayo. May nguso-turo rin sa South America at Africa.",
+    "frames": 149,
+    "words": [
+      {
+        "text": "Pero",
+        "startMs": 0,
+        "endMs": 240,
+        "timestampMs": 120,
+        "confidence": null
+      },
+      {
+        "text": " hindi",
+        "startMs": 280,
+        "endMs": 560,
+        "timestampMs": 420,
+        "confidence": null
+      },
+      {
+        "text": " lang",
+        "startMs": 640,
+        "endMs": 720,
+        "timestampMs": 680,
+        "confidence": null
+      },
+      {
+        "text": " tayo.",
+        "startMs": 800,
+        "endMs": 1600,
+        "timestampMs": 1200,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " May",
+        "startMs": 1680,
+        "endMs": 1840,
+        "timestampMs": 1760,
+        "confidence": null
+      },
+      {
+        "text": " nguso-turo",
+        "startMs": 1880,
+        "endMs": 2480,
+        "timestampMs": 2180,
+        "confidence": null
+      },
+      {
+        "text": " rin",
+        "startMs": 2560,
+        "endMs": 2720,
+        "timestampMs": 2640,
+        "confidence": null
+      },
+      {
+        "text": " sa",
+        "startMs": 2800,
+        "endMs": 2880,
+        "timestampMs": 2840,
+        "confidence": null
+      },
+      {
+        "text": " South",
+        "startMs": 2960,
+        "endMs": 3120,
+        "timestampMs": 3040,
+        "confidence": null
+      },
+      {
+        "text": " America",
+        "startMs": 3200,
+        "endMs": 3680,
+        "timestampMs": 3440,
+        "confidence": null
+      },
+      {
+        "text": " at",
+        "startMs": 3760,
+        "endMs": 3920,
+        "timestampMs": 3840,
+        "confidence": null
+      },
+      {
+        "text": " Africa.",
+        "startMs": 4000,
+        "endMs": 4960,
+        "timestampMs": 4480,
+        "confidence": null,
+        "pageBreakAfter": true
+      }
+    ]
+  },
+  {
+    "id": "09",
+    "speaker": "N",
+    "text": "Ikaw, anong senyas ang Pinoy na Pinoy? I-comment mo.",
+    "frames": 118,
+    "words": [
+      {
+        "text": "Ikaw,",
+        "startMs": 0,
+        "endMs": 720,
+        "timestampMs": 360,
+        "confidence": null
+      },
+      {
+        "text": " anong",
+        "startMs": 800,
+        "endMs": 960,
+        "timestampMs": 880,
+        "confidence": null
+      },
+      {
+        "text": " senyas",
+        "startMs": 1040,
+        "endMs": 1440,
+        "timestampMs": 1240,
+        "confidence": null
+      },
+      {
+        "text": " ang",
+        "startMs": 1560,
+        "endMs": 1680,
+        "timestampMs": 1620,
+        "confidence": null
+      },
+      {
+        "text": " Pinoy",
+        "startMs": 1800,
+        "endMs": 2080,
+        "timestampMs": 1940,
+        "confidence": null
+      },
+      {
+        "text": " na",
+        "startMs": 2160,
+        "endMs": 2240,
+        "timestampMs": 2200,
+        "confidence": null
+      },
+      {
+        "text": " Pinoy?",
+        "startMs": 2320,
+        "endMs": 2960,
+        "timestampMs": 2640,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " I-comment",
+        "startMs": 3000,
+        "endMs": 3440,
+        "timestampMs": 3220,
+        "confidence": null
+      },
+      {
+        "text": " mo.",
+        "startMs": 3560,
+        "endMs": 4000,
+        "timestampMs": 3780,
+        "confidence": null,
+        "pageBreakAfter": true
+      }
+    ]
+  }
+]

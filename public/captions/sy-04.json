@@ -1,0 +1,68 @@
+[
+  {
+    "text": "Pangalawa.",
+    "startMs": 0,
+    "endMs": 1120,
+    "timestampMs": 560,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Ang",
+    "startMs": 1200,
+    "endMs": 1280,
+    "timestampMs": 1240,
+    "confidence": null
+  },
+  {
+    "text": " taas-kilay.",
+    "startMs": 1360,
+    "endMs": 2640,
+    "timestampMs": 2000,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Walang",
+    "startMs": 2720,
+    "endMs": 2880,
+    "timestampMs": 2800,
+    "confidence": null
+  },
+  {
+    "text": " salita,",
+    "startMs": 2960,
+    "endMs": 3600,
+    "timestampMs": 3280,
+    "confidence": null
+  },
+  {
+    "text": " pero",
+    "startMs": 3720,
+    "endMs": 4080,
+    "timestampMs": 3900,
+    "confidence": null
+  },
+  {
+    "text": " ibig",
+    "startMs": 4160,
+    "endMs": 4320,
+    "timestampMs": 4240,
+    "confidence": null
+  },
+  {
+    "text": " sabihin,",
+    "startMs": 4400,
+    "endMs": 5120,
+    "timestampMs": 4760,
+    "confidence": null
+  },
+  {
+    "text": " oo.",
+    "startMs": 5200,
+    "endMs": 5920,
+    "timestampMs": 5560,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

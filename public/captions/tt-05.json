@@ -1,0 +1,66 @@
+[
+  {
+    "text": "Lagnat,",
+    "startMs": 0,
+    "endMs": 960,
+    "timestampMs": 480,
+    "confidence": null
+  },
+  {
+    "text": " sakit",
+    "startMs": 1040,
+    "endMs": 1280,
+    "timestampMs": 1160,
+    "confidence": null
+  },
+  {
+    "text": " ng",
+    "startMs": 1360,
+    "endMs": 1440,
+    "timestampMs": 1400,
+    "confidence": null
+  },
+  {
+    "text": " katawan,",
+    "startMs": 1480,
+    "endMs": 2320,
+    "timestampMs": 1900,
+    "confidence": null
+  },
+  {
+    "text": " at",
+    "startMs": 2400,
+    "endMs": 2480,
+    "timestampMs": 2440,
+    "confidence": null
+  },
+  {
+    "text": " pamamaga",
+    "startMs": 2520,
+    "endMs": 3040,
+    "timestampMs": 2780,
+    "confidence": null
+  },
+  {
+    "text": " raw",
+    "startMs": 3120,
+    "endMs": 3280,
+    "timestampMs": 3200,
+    "confidence": null
+  },
+  {
+    "text": " ang",
+    "startMs": 3360,
+    "endMs": 3440,
+    "timestampMs": 3400,
+    "confidence": null
+  },
+  {
+    "text": " parusa.",
+    "startMs": 3520,
+    "endMs": 4480,
+    "timestampMs": 4000,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

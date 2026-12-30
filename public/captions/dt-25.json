@@ -1,0 +1,87 @@
+[
+  {
+    "text": "Dahil",
+    "startMs": 0,
+    "endMs": 400,
+    "timestampMs": 200,
+    "confidence": null
+  },
+  {
+    "text": " balang",
+    "startMs": 480,
+    "endMs": 800,
+    "timestampMs": 640,
+    "confidence": null
+  },
+  {
+    "text": " araw,",
+    "startMs": 880,
+    "endMs": 1627,
+    "timestampMs": 1254,
+    "confidence": null
+  },
+  {
+    "text": " hindi",
+    "startMs": 1653,
+    "endMs": 1920,
+    "timestampMs": 1787,
+    "confidence": null
+  },
+  {
+    "text": " na",
+    "startMs": 2000,
+    "endMs": 2080,
+    "timestampMs": 2040,
+    "confidence": null
+  },
+  {
+    "text": " mahalaga",
+    "startMs": 2160,
+    "endMs": 2640,
+    "timestampMs": 2400,
+    "confidence": null
+  },
+  {
+    "text": " kung",
+    "startMs": 2680,
+    "endMs": 2880,
+    "timestampMs": 2780,
+    "confidence": null
+  },
+  {
+    "text": " ilan",
+    "startMs": 3000,
+    "endMs": 3120,
+    "timestampMs": 3060,
+    "confidence": null
+  },
+  {
+    "text": " ang",
+    "startMs": 3200,
+    "endMs": 3280,
+    "timestampMs": 3240,
+    "confidence": null
+  },
+  {
+    "text": " pumalakpak",
+    "startMs": 3333,
+    "endMs": 3840,
+    "timestampMs": 3587,
+    "confidence": null
+  },
+  {
+    "text": " sa",
+    "startMs": 3920,
+    "endMs": 4000,
+    "timestampMs": 3960,
+    "confidence": null
+  },
+  {
+    "text": " 'yo.",
+    "startMs": 4040,
+    "endMs": 4800,
+    "timestampMs": 4420,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

@@ -1,0 +1,66 @@
+[
+  {
+    "text": "Pero",
+    "startMs": 0,
+    "endMs": 320,
+    "timestampMs": 160,
+    "confidence": null
+  },
+  {
+    "text": " ang",
+    "startMs": 400,
+    "endMs": 560,
+    "timestampMs": 480,
+    "confidence": null
+  },
+  {
+    "text": " tropa",
+    "startMs": 600,
+    "endMs": 880,
+    "timestampMs": 740,
+    "confidence": null
+  },
+  {
+    "text": " niyang",
+    "startMs": 920,
+    "endMs": 1040,
+    "timestampMs": 980,
+    "confidence": null
+  },
+  {
+    "text": " si",
+    "startMs": 1120,
+    "endMs": 1200,
+    "timestampMs": 1160,
+    "confidence": null
+  },
+  {
+    "text": " Paeng,",
+    "startMs": 1280,
+    "endMs": 1920,
+    "timestampMs": 1600,
+    "confidence": null
+  },
+  {
+    "text": " naka-NMAX",
+    "startMs": 1960,
+    "endMs": 2907,
+    "timestampMs": 2434,
+    "confidence": null
+  },
+  {
+    "text": " 155",
+    "startMs": 2907,
+    "endMs": 3853,
+    "timestampMs": 3380,
+    "confidence": null
+  },
+  {
+    "text": " V3.",
+    "startMs": 3853,
+    "endMs": 4800,
+    "timestampMs": 4327,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

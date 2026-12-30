@@ -1,0 +1,642 @@
+[
+  {
+    "id": "01",
+    "speaker": "N",
+    "text": "Bakit tayo tumatalon tuwing Bagong Taon?",
+    "frames": 72,
+    "words": [
+      {
+        "text": "Bakit",
+        "startMs": 0,
+        "endMs": 320,
+        "timestampMs": 160,
+        "confidence": null
+      },
+      {
+        "text": " tayo",
+        "startMs": 360,
+        "endMs": 560,
+        "timestampMs": 460,
+        "confidence": null
+      },
+      {
+        "text": " tumatalon",
+        "startMs": 613,
+        "endMs": 1120,
+        "timestampMs": 867,
+        "confidence": null
+      },
+      {
+        "text": " tuwing",
+        "startMs": 1160,
+        "endMs": 1360,
+        "timestampMs": 1260,
+        "confidence": null
+      },
+      {
+        "text": " Bagong",
+        "startMs": 1480,
+        "endMs": 1680,
+        "timestampMs": 1580,
+        "confidence": null
+      },
+      {
+        "text": " Taon?",
+        "startMs": 1760,
+        "endMs": 2400,
+        "timestampMs": 2080,
+        "confidence": null,
+        "pageBreakAfter": true
+      }
+    ]
+  },
+  {
+    "id": "02",
+    "speaker": "N",
+    "text": "At bakit kailangan ng labindalawang bilog na prutas sa mesa?",
+    "frames": 120,
+    "words": [
+      {
+        "text": "At",
+        "startMs": 0,
+        "endMs": 160,
+        "timestampMs": 80,
+        "confidence": null
+      },
+      {
+        "text": " bakit",
+        "startMs": 240,
+        "endMs": 560,
+        "timestampMs": 400,
+        "confidence": null
+      },
+      {
+        "text": " kailangan",
+        "startMs": 640,
+        "endMs": 1040,
+        "timestampMs": 840,
+        "confidence": null
+      },
+      {
+        "text": " ng",
+        "startMs": 1120,
+        "endMs": 1200,
+        "timestampMs": 1160,
+        "confidence": null
+      },
+      {
+        "text": " labindalawang",
+        "startMs": 1320,
+        "endMs": 1920,
+        "timestampMs": 1620,
+        "confidence": null
+      },
+      {
+        "text": " bilog",
+        "startMs": 2000,
+        "endMs": 2240,
+        "timestampMs": 2120,
+        "confidence": null
+      },
+      {
+        "text": " na",
+        "startMs": 2320,
+        "endMs": 2400,
+        "timestampMs": 2360,
+        "confidence": null
+      },
+      {
+        "text": " prutas",
+        "startMs": 2440,
+        "endMs": 2800,
+        "timestampMs": 2620,
+        "confidence": null
+      },
+      {
+        "text": " sa",
+        "startMs": 2840,
+        "endMs": 2880,
+        "timestampMs": 2860,
+        "confidence": null
+      },
+      {
+        "text": " mesa?",
+        "startMs": 2960,
+        "endMs": 4000,
+        "timestampMs": 3480,
+        "confidence": null,
+        "pageBreakAfter": true
+      }
+    ]
+  },
+  {
+    "id": "03",
+    "speaker": "N",
+    "text": "Una. Ang bilog ay hugis ng barya. Ibig sabihin, pera.",
+    "frames": 154,
+    "words": [
+      {
+        "text": "Una.",
+        "startMs": 0,
+        "endMs": 880,
+        "timestampMs": 440,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " Ang",
+        "startMs": 960,
+        "endMs": 1040,
+        "timestampMs": 1000,
+        "confidence": null
+      },
+      {
+        "text": " bilog",
+        "startMs": 1160,
+        "endMs": 1520,
+        "timestampMs": 1340,
+        "confidence": null
+      },
+      {
+        "text": " ay",
+        "startMs": 1600,
+        "endMs": 1680,
+        "timestampMs": 1640,
+        "confidence": null
+      },
+      {
+        "text": " hugis",
+        "startMs": 1760,
+        "endMs": 2160,
+        "timestampMs": 1960,
+        "confidence": null
+      },
+      {
+        "text": " ng",
+        "startMs": 2240,
+        "endMs": 2320,
+        "timestampMs": 2280,
+        "confidence": null
+      },
+      {
+        "text": " barya.",
+        "startMs": 2360,
+        "endMs": 3200,
+        "timestampMs": 2780,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " Ibig",
+        "startMs": 3240,
+        "endMs": 3440,
+        "timestampMs": 3340,
+        "confidence": null
+      },
+      {
+        "text": " sabihin,",
+        "startMs": 3493,
+        "endMs": 4240,
+        "timestampMs": 3867,
+        "confidence": null
+      },
+      {
+        "text": " pera.",
+        "startMs": 4360,
+        "endMs": 5120,
+        "timestampMs": 4740,
+        "confidence": null,
+        "pageBreakAfter": true
+      }
+    ]
+  },
+  {
+    "id": "04",
+    "speaker": "N",
+    "text": "Labindalawa, para sa labindalawang buwan ng taon.",
+    "frames": 120,
+    "words": [
+      {
+        "text": "Labindalawa,",
+        "startMs": 0,
+        "endMs": 1360,
+        "timestampMs": 680,
+        "confidence": null
+      },
+      {
+        "text": " para",
+        "startMs": 1520,
+        "endMs": 1680,
+        "timestampMs": 1600,
+        "confidence": null
+      },
+      {
+        "text": " sa",
+        "startMs": 1760,
+        "endMs": 1840,
+        "timestampMs": 1800,
+        "confidence": null
+      },
+      {
+        "text": " labindalawang",
+        "startMs": 1960,
+        "endMs": 2560,
+        "timestampMs": 2260,
+        "confidence": null
+      },
+      {
+        "text": " buwan",
+        "startMs": 2640,
+        "endMs": 2800,
+        "timestampMs": 2720,
+        "confidence": null
+      },
+      {
+        "text": " ng",
+        "startMs": 2880,
+        "endMs": 3040,
+        "timestampMs": 2960,
+        "confidence": null
+      },
+      {
+        "text": " taon.",
+        "startMs": 3120,
+        "endMs": 4000,
+        "timestampMs": 3560,
+        "confidence": null,
+        "pageBreakAfter": true
+      }
+    ]
+  },
+  {
+    "id": "05",
+    "speaker": "N",
+    "text": "Pangalawa. Ang ingay ng torotot at kaldero, panakot daw sa malas.",
+    "frames": 161,
+    "words": [
+      {
+        "text": "Pangalawa.",
+        "startMs": 0,
+        "endMs": 1120,
+        "timestampMs": 560,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " Ang",
+        "startMs": 1200,
+        "endMs": 1360,
+        "timestampMs": 1280,
+        "confidence": null
+      },
+      {
+        "text": " ingay",
+        "startMs": 1440,
+        "endMs": 1760,
+        "timestampMs": 1600,
+        "confidence": null
+      },
+      {
+        "text": " ng",
+        "startMs": 1840,
+        "endMs": 1920,
+        "timestampMs": 1880,
+        "confidence": null
+      },
+      {
+        "text": " torotot",
+        "startMs": 2040,
+        "endMs": 2400,
+        "timestampMs": 2220,
+        "confidence": null
+      },
+      {
+        "text": " at",
+        "startMs": 2480,
+        "endMs": 2560,
+        "timestampMs": 2520,
+        "confidence": null
+      },
+      {
+        "text": " kaldero,",
+        "startMs": 2680,
+        "endMs": 3600,
+        "timestampMs": 3140,
+        "confidence": null
+      },
+      {
+        "text": " panakot",
+        "startMs": 3680,
+        "endMs": 4000,
+        "timestampMs": 3840,
+        "confidence": null
+      },
+      {
+        "text": " daw",
+        "startMs": 4080,
+        "endMs": 4160,
+        "timestampMs": 4120,
+        "confidence": null
+      },
+      {
+        "text": " sa",
+        "startMs": 4240,
+        "endMs": 4320,
+        "timestampMs": 4280,
+        "confidence": null
+      },
+      {
+        "text": " malas.",
+        "startMs": 4400,
+        "endMs": 5440,
+        "timestampMs": 4920,
+        "confidence": null,
+        "pageBreakAfter": true
+      }
+    ]
+  },
+  {
+    "id": "06",
+    "speaker": "N",
+    "text": "Sinasabing impluwensya ito ng mga Tsino, daan-daang taon na.",
+    "frames": 123,
+    "words": [
+      {
+        "text": "Sinasabing",
+        "startMs": 0,
+        "endMs": 640,
+        "timestampMs": 320,
+        "confidence": null
+      },
+      {
+        "text": " impluwensya",
+        "startMs": 760,
+        "endMs": 1200,
+        "timestampMs": 980,
+        "confidence": null
+      },
+      {
+        "text": " ito",
+        "startMs": 1280,
+        "endMs": 1520,
+        "timestampMs": 1400,
+        "confidence": null
+      },
+      {
+        "text": " ng",
+        "startMs": 1600,
+        "endMs": 1680,
+        "timestampMs": 1640,
+        "confidence": null
+      },
+      {
+        "text": " mga",
+        "startMs": 1720,
+        "endMs": 1920,
+        "timestampMs": 1820,
+        "confidence": null
+      },
+      {
+        "text": " Tsino,",
+        "startMs": 2000,
+        "endMs": 2640,
+        "timestampMs": 2320,
+        "confidence": null
+      },
+      {
+        "text": " daan-daang",
+        "startMs": 2720,
+        "endMs": 3360,
+        "timestampMs": 3040,
+        "confidence": null
+      },
+      {
+        "text": " taon",
+        "startMs": 3440,
+        "endMs": 3600,
+        "timestampMs": 3520,
+        "confidence": null
+      },
+      {
+        "text": " na.",
+        "startMs": 3680,
+        "endMs": 4080,
+        "timestampMs": 3880,
+        "confidence": null,
+        "pageBreakAfter": true
+      }
+    ]
+  },
+  {
+    "id": "07",
+    "speaker": "N",
+    "text": "Pangatlo. Tumalon ka sa hatinggabi, para tumangkad ka raw.",
+    "frames": 130,
+    "words": [
+      {
+        "text": "Pangatlo.",
+        "startMs": 0,
+        "endMs": 1120,
+        "timestampMs": 560,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " Tumalon",
+        "startMs": 1173,
+        "endMs": 1520,
+        "timestampMs": 1347,
+        "confidence": null
+      },
+      {
+        "text": " ka",
+        "startMs": 1560,
+        "endMs": 1600,
+        "timestampMs": 1580,
+        "confidence": null
+      },
+      {
+        "text": " sa",
+        "startMs": 1680,
+        "endMs": 1760,
+        "timestampMs": 1720,
+        "confidence": null
+      },
+      {
+        "text": " hatinggabi,",
+        "startMs": 1867,
+        "endMs": 2640,
+        "timestampMs": 2254,
+        "confidence": null
+      },
+      {
+        "text": " para",
+        "startMs": 2760,
+        "endMs": 2880,
+        "timestampMs": 2820,
+        "confidence": null
+      },
+      {
+        "text": " tumangkad",
+        "startMs": 2920,
+        "endMs": 3360,
+        "timestampMs": 3140,
+        "confidence": null
+      },
+      {
+        "text": " ka",
+        "startMs": 3400,
+        "endMs": 3440,
+        "timestampMs": 3420,
+        "confidence": null
+      },
+      {
+        "text": " raw.",
+        "startMs": 3600,
+        "endMs": 4320,
+        "timestampMs": 3960,
+        "confidence": null,
+        "pageBreakAfter": true
+      }
+    ]
+  },
+  {
+    "id": "08",
+    "speaker": "N",
+    "text": "Walang patunay ang siyensya. Pero tumatalon pa rin tayo.",
+    "frames": 123,
+    "words": [
+      {
+        "text": "Walang",
+        "startMs": 0,
+        "endMs": 320,
+        "timestampMs": 160,
+        "confidence": null
+      },
+      {
+        "text": " patunay",
+        "startMs": 400,
+        "endMs": 800,
+        "timestampMs": 600,
+        "confidence": null
+      },
+      {
+        "text": " ang",
+        "startMs": 880,
+        "endMs": 960,
+        "timestampMs": 920,
+        "confidence": null
+      },
+      {
+        "text": " siyensya.",
+        "startMs": 1040,
+        "endMs": 2000,
+        "timestampMs": 1520,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " Pero",
+        "startMs": 2080,
+        "endMs": 2240,
+        "timestampMs": 2160,
+        "confidence": null
+      },
+      {
+        "text": " tumatalon",
+        "startMs": 2280,
+        "endMs": 2800,
+        "timestampMs": 2540,
+        "confidence": null
+      },
+      {
+        "text": " pa",
+        "startMs": 2840,
+        "endMs": 2880,
+        "timestampMs": 2860,
+        "confidence": null
+      },
+      {
+        "text": " rin",
+        "startMs": 2960,
+        "endMs": 3040,
+        "timestampMs": 3000,
+        "confidence": null
+      },
+      {
+        "text": " tayo.",
+        "startMs": 3120,
+        "endMs": 4080,
+        "timestampMs": 3600,
+        "confidence": null,
+        "pageBreakAfter": true
+      }
+    ]
+  },
+  {
+    "id": "09",
+    "speaker": "N",
+    "text": "Ikaw, anong pamahiin ang ginagawa ninyo? I-comment mo.",
+    "frames": 116,
+    "words": [
+      {
+        "text": "Ikaw,",
+        "startMs": 0,
+        "endMs": 720,
+        "timestampMs": 360,
+        "confidence": null
+      },
+      {
+        "text": " anong",
+        "startMs": 800,
+        "endMs": 960,
+        "timestampMs": 880,
+        "confidence": null
+      },
+      {
+        "text": " pamahiin",
+        "startMs": 1040,
+        "endMs": 1600,
+        "timestampMs": 1320,
+        "confidence": null
+      },
+      {
+        "text": " ang",
+        "startMs": 1640,
+        "endMs": 1680,
+        "timestampMs": 1660,
+        "confidence": null
+      },
+      {
+        "text": " ginagawa",
+        "startMs": 1760,
+        "endMs": 2240,
+        "timestampMs": 2000,
+        "confidence": null
+      },
+      {
+        "text": " ninyo?",
+        "startMs": 2280,
+        "endMs": 2960,
+        "timestampMs": 2620,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " I-comment",
+        "startMs": 3000,
+        "endMs": 3360,
+        "timestampMs": 3180,
+        "confidence": null
+      },
+      {
+        "text": " mo.",
+        "startMs": 3440,
+        "endMs": 3920,
+        "timestampMs": 3680,
+        "confidence": null,
+        "pageBreakAfter": true
+      }
+    ]
+  }
+]

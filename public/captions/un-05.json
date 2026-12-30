@@ -1,0 +1,88 @@
+[
+  {
+    "text": "Kaya",
+    "startMs": 0,
+    "endMs": 240,
+    "timestampMs": 120,
+    "confidence": null
+  },
+  {
+    "text": " umiikot",
+    "startMs": 360,
+    "endMs": 800,
+    "timestampMs": 580,
+    "confidence": null
+  },
+  {
+    "text": " na",
+    "startMs": 840,
+    "endMs": 880,
+    "timestampMs": 860,
+    "confidence": null
+  },
+  {
+    "text": " siya",
+    "startMs": 920,
+    "endMs": 1040,
+    "timestampMs": 980,
+    "confidence": null
+  },
+  {
+    "text": " sa",
+    "startMs": 1080,
+    "endMs": 1120,
+    "timestampMs": 1100,
+    "confidence": null
+  },
+  {
+    "text": " kabilang",
+    "startMs": 1160,
+    "endMs": 1520,
+    "timestampMs": 1340,
+    "confidence": null
+  },
+  {
+    "text": " kanto.",
+    "startMs": 1560,
+    "endMs": 2560,
+    "timestampMs": 2060,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Dagdag",
+    "startMs": 2600,
+    "endMs": 2960,
+    "timestampMs": 2780,
+    "confidence": null
+  },
+  {
+    "text": " sampung",
+    "startMs": 3080,
+    "endMs": 3280,
+    "timestampMs": 3180,
+    "confidence": null
+  },
+  {
+    "text": " minuto,",
+    "startMs": 3360,
+    "endMs": 4080,
+    "timestampMs": 3720,
+    "confidence": null
+  },
+  {
+    "text": " bawas",
+    "startMs": 4160,
+    "endMs": 4560,
+    "timestampMs": 4360,
+    "confidence": null
+  },
+  {
+    "text": " hiya.",
+    "startMs": 4640,
+    "endMs": 5440,
+    "timestampMs": 5040,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

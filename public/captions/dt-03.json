@@ -1,0 +1,59 @@
+[
+  {
+    "text": "malamang,",
+    "startMs": 0,
+    "endMs": 1040,
+    "timestampMs": 520,
+    "confidence": null
+  },
+  {
+    "text": " wala",
+    "startMs": 1120,
+    "endMs": 1440,
+    "timestampMs": 1280,
+    "confidence": null
+  },
+  {
+    "text": " nang",
+    "startMs": 1480,
+    "endMs": 1600,
+    "timestampMs": 1540,
+    "confidence": null
+  },
+  {
+    "text": " makakaalam",
+    "startMs": 1680,
+    "endMs": 2400,
+    "timestampMs": 2040,
+    "confidence": null
+  },
+  {
+    "text": " na",
+    "startMs": 2480,
+    "endMs": 2560,
+    "timestampMs": 2520,
+    "confidence": null
+  },
+  {
+    "text": " minsan",
+    "startMs": 2680,
+    "endMs": 2960,
+    "timestampMs": 2820,
+    "confidence": null
+  },
+  {
+    "text": " kang",
+    "startMs": 3000,
+    "endMs": 3120,
+    "timestampMs": 3060,
+    "confidence": null
+  },
+  {
+    "text": " nabuhay.",
+    "startMs": 3200,
+    "endMs": 4400,
+    "timestampMs": 3800,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

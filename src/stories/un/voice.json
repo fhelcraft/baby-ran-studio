@@ -1,0 +1,945 @@
+[
+  {
+    "id": "01",
+    "speaker": "N",
+    "text": "Ito si Jepoy. Tatlong buwan nang may utang kay Aling Nena.",
+    "frames": 118,
+    "words": [
+      {
+        "text": "Ito",
+        "startMs": 0,
+        "endMs": 320,
+        "timestampMs": 160,
+        "confidence": null
+      },
+      {
+        "text": " si",
+        "startMs": 400,
+        "endMs": 480,
+        "timestampMs": 440,
+        "confidence": null
+      },
+      {
+        "text": " Jepoy.",
+        "startMs": 520,
+        "endMs": 1120,
+        "timestampMs": 820,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " Tatlong",
+        "startMs": 1600,
+        "endMs": 1920,
+        "timestampMs": 1760,
+        "confidence": null
+      },
+      {
+        "text": " buwan",
+        "startMs": 2000,
+        "endMs": 2160,
+        "timestampMs": 2080,
+        "confidence": null
+      },
+      {
+        "text": " nang",
+        "startMs": 2200,
+        "endMs": 2320,
+        "timestampMs": 2260,
+        "confidence": null
+      },
+      {
+        "text": " may",
+        "startMs": 2400,
+        "endMs": 2480,
+        "timestampMs": 2440,
+        "confidence": null
+      },
+      {
+        "text": " utang",
+        "startMs": 2560,
+        "endMs": 2800,
+        "timestampMs": 2680,
+        "confidence": null
+      },
+      {
+        "text": " kay",
+        "startMs": 2840,
+        "endMs": 2960,
+        "timestampMs": 2900,
+        "confidence": null
+      },
+      {
+        "text": " Aling",
+        "startMs": 3040,
+        "endMs": 3280,
+        "timestampMs": 3160,
+        "confidence": null
+      },
+      {
+        "text": " Nena.",
+        "startMs": 3320,
+        "endMs": 3920,
+        "timestampMs": 3620,
+        "confidence": null,
+        "pageBreakAfter": true
+      }
+    ]
+  },
+  {
+    "id": "02",
+    "speaker": "N",
+    "text": "Kape. Pancit canton. Load. Paisa-isa lang, hanggang naging ₱2,450.",
+    "frames": 228,
+    "words": [
+      {
+        "text": "Kape.",
+        "startMs": 0,
+        "endMs": 800,
+        "timestampMs": 400,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " Pancit",
+        "startMs": 840,
+        "endMs": 1120,
+        "timestampMs": 980,
+        "confidence": null
+      },
+      {
+        "text": " canton.",
+        "startMs": 1160,
+        "endMs": 2160,
+        "timestampMs": 1660,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " Load.",
+        "startMs": 2240,
+        "endMs": 3200,
+        "timestampMs": 2720,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " Paisa-isa",
+        "startMs": 3240,
+        "endMs": 3760,
+        "timestampMs": 3500,
+        "confidence": null
+      },
+      {
+        "text": " lang,",
+        "startMs": 3920,
+        "endMs": 4320,
+        "timestampMs": 4120,
+        "confidence": null
+      },
+      {
+        "text": " hanggang",
+        "startMs": 4440,
+        "endMs": 4640,
+        "timestampMs": 4540,
+        "confidence": null
+      },
+      {
+        "text": " naging",
+        "startMs": 4720,
+        "endMs": 4960,
+        "timestampMs": 4840,
+        "confidence": null
+      },
+      {
+        "text": " ₱2,450.",
+        "startMs": 5040,
+        "endMs": 7680,
+        "timestampMs": 6360,
+        "confidence": null,
+        "pageBreakAfter": true
+      }
+    ]
+  },
+  {
+    "id": "03",
+    "speaker": "J",
+    "text": "Aling Nena, bukas na lang po ha. Promise!",
+    "frames": 99,
+    "words": [
+      {
+        "text": "Aling",
+        "startMs": 0,
+        "endMs": 320,
+        "timestampMs": 160,
+        "confidence": null
+      },
+      {
+        "text": " Nena,",
+        "startMs": 360,
+        "endMs": 1040,
+        "timestampMs": 700,
+        "confidence": null
+      },
+      {
+        "text": " bukas",
+        "startMs": 1120,
+        "endMs": 1440,
+        "timestampMs": 1280,
+        "confidence": null
+      },
+      {
+        "text": " na",
+        "startMs": 1480,
+        "endMs": 1520,
+        "timestampMs": 1500,
+        "confidence": null
+      },
+      {
+        "text": " lang",
+        "startMs": 1600,
+        "endMs": 1680,
+        "timestampMs": 1640,
+        "confidence": null
+      },
+      {
+        "text": " po",
+        "startMs": 1760,
+        "endMs": 1840,
+        "timestampMs": 1800,
+        "confidence": null
+      },
+      {
+        "text": " ha.",
+        "startMs": 1920,
+        "endMs": 2320,
+        "timestampMs": 2120,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " Promise!",
+        "startMs": 2480,
+        "endMs": 3360,
+        "timestampMs": 2920,
+        "confidence": null,
+        "pageBreakAfter": true
+      }
+    ]
+  },
+  {
+    "id": "04",
+    "speaker": "N",
+    "text": "'Yung bukas niya, tatlong buwan nang hindi dumarating.",
+    "frames": 92,
+    "words": [
+      {
+        "text": "'Yung",
+        "startMs": 0,
+        "endMs": 160,
+        "timestampMs": 80,
+        "confidence": null
+      },
+      {
+        "text": " bukas",
+        "startMs": 240,
+        "endMs": 560,
+        "timestampMs": 400,
+        "confidence": null
+      },
+      {
+        "text": " niya,",
+        "startMs": 640,
+        "endMs": 960,
+        "timestampMs": 800,
+        "confidence": null
+      },
+      {
+        "text": " tatlong",
+        "startMs": 1200,
+        "endMs": 1520,
+        "timestampMs": 1360,
+        "confidence": null
+      },
+      {
+        "text": " buwan",
+        "startMs": 1560,
+        "endMs": 1680,
+        "timestampMs": 1620,
+        "confidence": null
+      },
+      {
+        "text": " nang",
+        "startMs": 1760,
+        "endMs": 1840,
+        "timestampMs": 1800,
+        "confidence": null
+      },
+      {
+        "text": " hindi",
+        "startMs": 1880,
+        "endMs": 2080,
+        "timestampMs": 1980,
+        "confidence": null
+      },
+      {
+        "text": " dumarating.",
+        "startMs": 2160,
+        "endMs": 3040,
+        "timestampMs": 2600,
+        "confidence": null,
+        "pageBreakAfter": true
+      }
+    ]
+  },
+  {
+    "id": "05",
+    "speaker": "N",
+    "text": "Kaya umiikot na siya sa kabilang kanto. Dagdag sampung minuto, bawas hiya.",
+    "frames": 164,
+    "words": [
+      {
+        "text": "Kaya",
+        "startMs": 0,
+        "endMs": 240,
+        "timestampMs": 120,
+        "confidence": null
+      },
+      {
+        "text": " umiikot",
+        "startMs": 360,
+        "endMs": 800,
+        "timestampMs": 580,
+        "confidence": null
+      },
+      {
+        "text": " na",
+        "startMs": 840,
+        "endMs": 880,
+        "timestampMs": 860,
+        "confidence": null
+      },
+      {
+        "text": " siya",
+        "startMs": 920,
+        "endMs": 1040,
+        "timestampMs": 980,
+        "confidence": null
+      },
+      {
+        "text": " sa",
+        "startMs": 1080,
+        "endMs": 1120,
+        "timestampMs": 1100,
+        "confidence": null
+      },
+      {
+        "text": " kabilang",
+        "startMs": 1160,
+        "endMs": 1520,
+        "timestampMs": 1340,
+        "confidence": null
+      },
+      {
+        "text": " kanto.",
+        "startMs": 1560,
+        "endMs": 2560,
+        "timestampMs": 2060,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " Dagdag",
+        "startMs": 2600,
+        "endMs": 2960,
+        "timestampMs": 2780,
+        "confidence": null
+      },
+      {
+        "text": " sampung",
+        "startMs": 3080,
+        "endMs": 3280,
+        "timestampMs": 3180,
+        "confidence": null
+      },
+      {
+        "text": " minuto,",
+        "startMs": 3360,
+        "endMs": 4080,
+        "timestampMs": 3720,
+        "confidence": null
+      },
+      {
+        "text": " bawas",
+        "startMs": 4160,
+        "endMs": 4560,
+        "timestampMs": 4360,
+        "confidence": null
+      },
+      {
+        "text": " hiya.",
+        "startMs": 4640,
+        "endMs": 5440,
+        "timestampMs": 5040,
+        "confidence": null,
+        "pageBreakAfter": true
+      }
+    ]
+  },
+  {
+    "id": "06",
+    "speaker": "N",
+    "text": "Minsan naka-hoodie at shades. Tanghaling tapat. Pawis na pawis, leche.",
+    "frames": 180,
+    "words": [
+      {
+        "text": "Minsan",
+        "startMs": 0,
+        "endMs": 480,
+        "timestampMs": 240,
+        "confidence": null
+      },
+      {
+        "text": " naka-hoodie",
+        "startMs": 520,
+        "endMs": 1080,
+        "timestampMs": 800,
+        "confidence": null
+      },
+      {
+        "text": " at",
+        "startMs": 1120,
+        "endMs": 1280,
+        "timestampMs": 1200,
+        "confidence": null
+      },
+      {
+        "text": " shades.",
+        "startMs": 1360,
+        "endMs": 2160,
+        "timestampMs": 1760,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " Tanghaling",
+        "startMs": 2200,
+        "endMs": 2720,
+        "timestampMs": 2460,
+        "confidence": null
+      },
+      {
+        "text": " tapat.",
+        "startMs": 2760,
+        "endMs": 3600,
+        "timestampMs": 3180,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " Pawis",
+        "startMs": 3680,
+        "endMs": 4000,
+        "timestampMs": 3840,
+        "confidence": null
+      },
+      {
+        "text": " na",
+        "startMs": 4040,
+        "endMs": 4080,
+        "timestampMs": 4060,
+        "confidence": null
+      },
+      {
+        "text": " pawis,",
+        "startMs": 4160,
+        "endMs": 4880,
+        "timestampMs": 4520,
+        "confidence": null
+      },
+      {
+        "text": " leche.",
+        "startMs": 4960,
+        "endMs": 6000,
+        "timestampMs": 5480,
+        "confidence": null,
+        "pageBreakAfter": true
+      }
+    ]
+  },
+  {
+    "id": "07",
+    "speaker": "N",
+    "text": "Minsan gumagapang. Parang ninja na walang pambayad.",
+    "frames": 118,
+    "words": [
+      {
+        "text": "Minsan",
+        "startMs": 0,
+        "endMs": 480,
+        "timestampMs": 240,
+        "confidence": null
+      },
+      {
+        "text": " gumagapang.",
+        "startMs": 520,
+        "endMs": 1840,
+        "timestampMs": 1180,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " Parang",
+        "startMs": 1960,
+        "endMs": 2160,
+        "timestampMs": 2060,
+        "confidence": null
+      },
+      {
+        "text": " ninja",
+        "startMs": 2240,
+        "endMs": 2640,
+        "timestampMs": 2440,
+        "confidence": null
+      },
+      {
+        "text": " na",
+        "startMs": 2680,
+        "endMs": 2720,
+        "timestampMs": 2700,
+        "confidence": null
+      },
+      {
+        "text": " walang",
+        "startMs": 2800,
+        "endMs": 2960,
+        "timestampMs": 2880,
+        "confidence": null
+      },
+      {
+        "text": " pambayad.",
+        "startMs": 3040,
+        "endMs": 4000,
+        "timestampMs": 3520,
+        "confidence": null,
+        "pageBreakAfter": true
+      }
+    ]
+  },
+  {
+    "id": "08",
+    "speaker": "J",
+    "text": "Ngayong gabi, tol, dadaan ako. Hindi na 'ko mahuhuli niyan.",
+    "frames": 137,
+    "words": [
+      {
+        "text": "Ngayong",
+        "startMs": 0,
+        "endMs": 320,
+        "timestampMs": 160,
+        "confidence": null
+      },
+      {
+        "text": " gabi,",
+        "startMs": 427,
+        "endMs": 960,
+        "timestampMs": 694,
+        "confidence": null
+      },
+      {
+        "text": " tol,",
+        "startMs": 1120,
+        "endMs": 1600,
+        "timestampMs": 1360,
+        "confidence": null
+      },
+      {
+        "text": " dadaan",
+        "startMs": 1640,
+        "endMs": 2000,
+        "timestampMs": 1820,
+        "confidence": null
+      },
+      {
+        "text": " ako.",
+        "startMs": 2160,
+        "endMs": 2400,
+        "timestampMs": 2280,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " Hindi",
+        "startMs": 2800,
+        "endMs": 3120,
+        "timestampMs": 2960,
+        "confidence": null
+      },
+      {
+        "text": " na",
+        "startMs": 3200,
+        "endMs": 3280,
+        "timestampMs": 3240,
+        "confidence": null
+      },
+      {
+        "text": " 'ko",
+        "startMs": 3333,
+        "endMs": 3440,
+        "timestampMs": 3387,
+        "confidence": null
+      },
+      {
+        "text": " mahuhuli",
+        "startMs": 3560,
+        "endMs": 3920,
+        "timestampMs": 3740,
+        "confidence": null
+      },
+      {
+        "text": " niyan.",
+        "startMs": 4000,
+        "endMs": 4640,
+        "timestampMs": 4320,
+        "confidence": null,
+        "pageBreakAfter": true
+      }
+    ]
+  },
+  {
+    "id": "09",
+    "speaker": "N",
+    "text": "Dahan-dahan. Patay ang ilaw sa tindahan. Walang Aling Nena.",
+    "frames": 147,
+    "words": [
+      {
+        "text": "Dahan-dahan.",
+        "startMs": 0,
+        "endMs": 1120,
+        "timestampMs": 560,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " Patay",
+        "startMs": 1680,
+        "endMs": 1920,
+        "timestampMs": 1800,
+        "confidence": null
+      },
+      {
+        "text": " ang",
+        "startMs": 2000,
+        "endMs": 2080,
+        "timestampMs": 2040,
+        "confidence": null
+      },
+      {
+        "text": " ilaw",
+        "startMs": 2160,
+        "endMs": 2400,
+        "timestampMs": 2280,
+        "confidence": null
+      },
+      {
+        "text": " sa",
+        "startMs": 2440,
+        "endMs": 2480,
+        "timestampMs": 2460,
+        "confidence": null
+      },
+      {
+        "text": " tindahan.",
+        "startMs": 2560,
+        "endMs": 3280,
+        "timestampMs": 2920,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " Walang",
+        "startMs": 3680,
+        "endMs": 3920,
+        "timestampMs": 3800,
+        "confidence": null
+      },
+      {
+        "text": " Aling",
+        "startMs": 4000,
+        "endMs": 4240,
+        "timestampMs": 4120,
+        "confidence": null
+      },
+      {
+        "text": " Nena.",
+        "startMs": 4280,
+        "endMs": 4880,
+        "timestampMs": 4580,
+        "confidence": null,
+        "pageBreakAfter": true
+      }
+    ]
+  },
+  {
+    "id": "10",
+    "speaker": "N",
+    "text": "Nakalampas! Ngumiti si Jepoy. Tapos tumingala siya.",
+    "frames": 132,
+    "words": [
+      {
+        "text": "Nakalampas!",
+        "startMs": 0,
+        "endMs": 1280,
+        "timestampMs": 640,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " Ngumiti",
+        "startMs": 1320,
+        "endMs": 1760,
+        "timestampMs": 1540,
+        "confidence": null
+      },
+      {
+        "text": " si",
+        "startMs": 1800,
+        "endMs": 1840,
+        "timestampMs": 1820,
+        "confidence": null
+      },
+      {
+        "text": " Jepoy.",
+        "startMs": 1920,
+        "endMs": 2800,
+        "timestampMs": 2360,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " Tapos",
+        "startMs": 2920,
+        "endMs": 3200,
+        "timestampMs": 3060,
+        "confidence": null
+      },
+      {
+        "text": " tumingala",
+        "startMs": 3240,
+        "endMs": 3680,
+        "timestampMs": 3460,
+        "confidence": null
+      },
+      {
+        "text": " siya.",
+        "startMs": 3720,
+        "endMs": 4400,
+        "timestampMs": 4060,
+        "confidence": null,
+        "pageBreakAfter": true
+      }
+    ]
+  },
+  {
+    "id": "11",
+    "speaker": "N",
+    "text": "May tarpaulin. Mukha niya. At ang nakasulat... WANTED.",
+    "frames": 144,
+    "words": [
+      {
+        "text": "May",
+        "startMs": 0,
+        "endMs": 160,
+        "timestampMs": 80,
+        "confidence": null
+      },
+      {
+        "text": " tarpaulin.",
+        "startMs": 240,
+        "endMs": 1280,
+        "timestampMs": 760,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " Mukha",
+        "startMs": 1320,
+        "endMs": 1600,
+        "timestampMs": 1460,
+        "confidence": null
+      },
+      {
+        "text": " niya.",
+        "startMs": 1680,
+        "endMs": 2480,
+        "timestampMs": 2080,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " At",
+        "startMs": 2560,
+        "endMs": 2640,
+        "timestampMs": 2600,
+        "confidence": null
+      },
+      {
+        "text": " ang",
+        "startMs": 2680,
+        "endMs": 2720,
+        "timestampMs": 2700,
+        "confidence": null
+      },
+      {
+        "text": " nakasulat...",
+        "startMs": 2800,
+        "endMs": 4000,
+        "timestampMs": 3400,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " WANTED.",
+        "startMs": 4080,
+        "endMs": 4880,
+        "timestampMs": 4480,
+        "confidence": null,
+        "pageBreakAfter": true
+      }
+    ]
+  },
+  {
+    "id": "12",
+    "speaker": "J",
+    "text": "Pucha.",
+    "frames": 27,
+    "words": [
+      {
+        "text": "Pucha.",
+        "startMs": 0,
+        "endMs": 880,
+        "timestampMs": 440,
+        "confidence": null,
+        "pageBreakAfter": true
+      }
+    ]
+  },
+  {
+    "id": "13",
+    "speaker": "A",
+    "text": "Jepoy. May interes na 'yan.",
+    "frames": 75,
+    "words": [
+      {
+        "text": "Jepoy.",
+        "startMs": 0,
+        "endMs": 720,
+        "timestampMs": 360,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " May",
+        "startMs": 1200,
+        "endMs": 1360,
+        "timestampMs": 1280,
+        "confidence": null
+      },
+      {
+        "text": " interes",
+        "startMs": 1480,
+        "endMs": 1760,
+        "timestampMs": 1620,
+        "confidence": null
+      },
+      {
+        "text": " na",
+        "startMs": 1840,
+        "endMs": 1920,
+        "timestampMs": 1880,
+        "confidence": null
+      },
+      {
+        "text": " 'yan.",
+        "startMs": 2027,
+        "endMs": 2560,
+        "timestampMs": 2294,
+        "confidence": null,
+        "pageBreakAfter": true
+      }
+    ]
+  },
+  {
+    "id": "14",
+    "speaker": "N",
+    "text": "Ikaw, sino sa tropa mo ang ganito? I-tag mo.",
+    "frames": 99,
+    "words": [
+      {
+        "text": "Ikaw,",
+        "startMs": 0,
+        "endMs": 640,
+        "timestampMs": 320,
+        "confidence": null
+      },
+      {
+        "text": " sino",
+        "startMs": 720,
+        "endMs": 960,
+        "timestampMs": 840,
+        "confidence": null
+      },
+      {
+        "text": " sa",
+        "startMs": 1000,
+        "endMs": 1040,
+        "timestampMs": 1020,
+        "confidence": null
+      },
+      {
+        "text": " tropa",
+        "startMs": 1120,
+        "endMs": 1440,
+        "timestampMs": 1280,
+        "confidence": null
+      },
+      {
+        "text": " mo",
+        "startMs": 1480,
+        "endMs": 1520,
+        "timestampMs": 1500,
+        "confidence": null
+      },
+      {
+        "text": " ang",
+        "startMs": 1560,
+        "endMs": 1600,
+        "timestampMs": 1580,
+        "confidence": null
+      },
+      {
+        "text": " ganito?",
+        "startMs": 1680,
+        "endMs": 2400,
+        "timestampMs": 2040,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " I-tag",
+        "startMs": 2480,
+        "endMs": 2800,
+        "timestampMs": 2640,
+        "confidence": null
+      },
+      {
+        "text": " mo.",
+        "startMs": 2920,
+        "endMs": 3360,
+        "timestampMs": 3140,
+        "confidence": null,
+        "pageBreakAfter": true
+      }
+    ]
+  }
+]

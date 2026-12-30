@@ -1,0 +1,80 @@
+[
+  {
+    "text": "Kasi",
+    "startMs": 0,
+    "endMs": 240,
+    "timestampMs": 120,
+    "confidence": null
+  },
+  {
+    "text": " sa",
+    "startMs": 320,
+    "endMs": 400,
+    "timestampMs": 360,
+    "confidence": null
+  },
+  {
+    "text": " Pinoy,",
+    "startMs": 520,
+    "endMs": 1040,
+    "timestampMs": 780,
+    "confidence": null
+  },
+  {
+    "text": " malapit",
+    "startMs": 1120,
+    "endMs": 1520,
+    "timestampMs": 1320,
+    "confidence": null
+  },
+  {
+    "text": " ang",
+    "startMs": 1600,
+    "endMs": 1680,
+    "timestampMs": 1640,
+    "confidence": null
+  },
+  {
+    "text": " lahat,",
+    "startMs": 1800,
+    "endMs": 2400,
+    "timestampMs": 2100,
+    "confidence": null
+  },
+  {
+    "text": " basta",
+    "startMs": 2507,
+    "endMs": 2720,
+    "timestampMs": 2614,
+    "confidence": null
+  },
+  {
+    "text": " hindi",
+    "startMs": 2760,
+    "endMs": 3120,
+    "timestampMs": 2940,
+    "confidence": null
+  },
+  {
+    "text": " siya",
+    "startMs": 3160,
+    "endMs": 3227,
+    "timestampMs": 3194,
+    "confidence": null
+  },
+  {
+    "text": " ang",
+    "startMs": 3253,
+    "endMs": 3280,
+    "timestampMs": 3267,
+    "confidence": null
+  },
+  {
+    "text": " maglalakad.",
+    "startMs": 3360,
+    "endMs": 4720,
+    "timestampMs": 4040,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

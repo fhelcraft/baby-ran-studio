@@ -1,0 +1,54 @@
+[
+  {
+    "text": "Nakalampas!",
+    "startMs": 0,
+    "endMs": 1280,
+    "timestampMs": 640,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Ngumiti",
+    "startMs": 1320,
+    "endMs": 1760,
+    "timestampMs": 1540,
+    "confidence": null
+  },
+  {
+    "text": " si",
+    "startMs": 1800,
+    "endMs": 1840,
+    "timestampMs": 1820,
+    "confidence": null
+  },
+  {
+    "text": " Jepoy.",
+    "startMs": 1920,
+    "endMs": 2800,
+    "timestampMs": 2360,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Tapos",
+    "startMs": 2920,
+    "endMs": 3200,
+    "timestampMs": 3060,
+    "confidence": null
+  },
+  {
+    "text": " tumingala",
+    "startMs": 3240,
+    "endMs": 3680,
+    "timestampMs": 3460,
+    "confidence": null
+  },
+  {
+    "text": " siya.",
+    "startMs": 3720,
+    "endMs": 4400,
+    "timestampMs": 4060,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

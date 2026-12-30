@@ -1,0 +1,74 @@
+[
+  {
+    "text": "Araw",
+    "startMs": 0,
+    "endMs": 320,
+    "timestampMs": 160,
+    "confidence": null
+  },
+  {
+    "text": " 10,",
+    "startMs": 480,
+    "endMs": 1120,
+    "timestampMs": 800,
+    "confidence": null
+  },
+  {
+    "text": " nagsawa",
+    "startMs": 1200,
+    "endMs": 1840,
+    "timestampMs": 1520,
+    "confidence": null
+  },
+  {
+    "text": " ka.",
+    "startMs": 1920,
+    "endMs": 2560,
+    "timestampMs": 2240,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Nagsimula",
+    "startMs": 2640,
+    "endMs": 3200,
+    "timestampMs": 2920,
+    "confidence": null
+  },
+  {
+    "text": " ka",
+    "startMs": 3240,
+    "endMs": 3280,
+    "timestampMs": 3260,
+    "confidence": null
+  },
+  {
+    "text": " ng",
+    "startMs": 3360,
+    "endMs": 3520,
+    "timestampMs": 3440,
+    "confidence": null
+  },
+  {
+    "text": " bago",
+    "startMs": 3560,
+    "endMs": 3840,
+    "timestampMs": 3700,
+    "confidence": null
+  },
+  {
+    "text": " sa",
+    "startMs": 3880,
+    "endMs": 3920,
+    "timestampMs": 3900,
+    "confidence": null
+  },
+  {
+    "text": " tabi.",
+    "startMs": 4000,
+    "endMs": 4800,
+    "timestampMs": 4400,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

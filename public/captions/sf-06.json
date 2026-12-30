@@ -1,0 +1,67 @@
+[
+  {
+    "text": "Si",
+    "startMs": 0,
+    "endMs": 160,
+    "timestampMs": 80,
+    "confidence": null
+  },
+  {
+    "text": " Tonton,",
+    "startMs": 240,
+    "endMs": 1040,
+    "timestampMs": 640,
+    "confidence": null
+  },
+  {
+    "text": " isa",
+    "startMs": 1160,
+    "endMs": 1280,
+    "timestampMs": 1220,
+    "confidence": null
+  },
+  {
+    "text": " pa",
+    "startMs": 1360,
+    "endMs": 1440,
+    "timestampMs": 1400,
+    "confidence": null
+  },
+  {
+    "text": " rin.",
+    "startMs": 1600,
+    "endMs": 2240,
+    "timestampMs": 1920,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Pero",
+    "startMs": 2280,
+    "endMs": 2480,
+    "timestampMs": 2380,
+    "confidence": null
+  },
+  {
+    "text": " hanggang",
+    "startMs": 2600,
+    "endMs": 2800,
+    "timestampMs": 2700,
+    "confidence": null
+  },
+  {
+    "text": " balikat",
+    "startMs": 2880,
+    "endMs": 3360,
+    "timestampMs": 3120,
+    "confidence": null
+  },
+  {
+    "text": " na.",
+    "startMs": 3480,
+    "endMs": 3760,
+    "timestampMs": 3620,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

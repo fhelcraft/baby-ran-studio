@@ -1,0 +1,80 @@
+[
+  {
+    "text": "kung",
+    "startMs": 0,
+    "endMs": 160,
+    "timestampMs": 80,
+    "confidence": null
+  },
+  {
+    "text": " ilang",
+    "startMs": 240,
+    "endMs": 400,
+    "timestampMs": 320,
+    "confidence": null
+  },
+  {
+    "text": " beses",
+    "startMs": 480,
+    "endMs": 800,
+    "timestampMs": 640,
+    "confidence": null
+  },
+  {
+    "text": " kang",
+    "startMs": 880,
+    "endMs": 1040,
+    "timestampMs": 960,
+    "confidence": null
+  },
+  {
+    "text": " nabigo,",
+    "startMs": 1093,
+    "endMs": 1920,
+    "timestampMs": 1507,
+    "confidence": null
+  },
+  {
+    "text": " o",
+    "startMs": 2000,
+    "endMs": 2080,
+    "timestampMs": 2040,
+    "confidence": null
+  },
+  {
+    "text": " ilang",
+    "startMs": 2160,
+    "endMs": 2400,
+    "timestampMs": 2280,
+    "confidence": null
+  },
+  {
+    "text": " sakit",
+    "startMs": 2440,
+    "endMs": 2800,
+    "timestampMs": 2620,
+    "confidence": null
+  },
+  {
+    "text": " ang",
+    "startMs": 2880,
+    "endMs": 2960,
+    "timestampMs": 2920,
+    "confidence": null
+  },
+  {
+    "text": " kinimkim",
+    "startMs": 3040,
+    "endMs": 3440,
+    "timestampMs": 3240,
+    "confidence": null
+  },
+  {
+    "text": " mo.",
+    "startMs": 3560,
+    "endMs": 4320,
+    "timestampMs": 3940,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

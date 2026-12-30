@@ -1,0 +1,67 @@
+[
+  {
+    "text": "Ikaw,",
+    "startMs": 0,
+    "endMs": 720,
+    "timestampMs": 360,
+    "confidence": null
+  },
+  {
+    "text": " sumugod",
+    "startMs": 800,
+    "endMs": 1360,
+    "timestampMs": 1080,
+    "confidence": null
+  },
+  {
+    "text": " agad.",
+    "startMs": 1440,
+    "endMs": 2240,
+    "timestampMs": 1840,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Sa",
+    "startMs": 2320,
+    "endMs": 2400,
+    "timestampMs": 2360,
+    "confidence": null
+  },
+  {
+    "text": " gitna,",
+    "startMs": 2560,
+    "endMs": 3200,
+    "timestampMs": 2880,
+    "confidence": null
+  },
+  {
+    "text": " tinangay",
+    "startMs": 3280,
+    "endMs": 3680,
+    "timestampMs": 3480,
+    "confidence": null
+  },
+  {
+    "text": " ka",
+    "startMs": 3760,
+    "endMs": 3840,
+    "timestampMs": 3800,
+    "confidence": null
+  },
+  {
+    "text": " ng",
+    "startMs": 3920,
+    "endMs": 4000,
+    "timestampMs": 3960,
+    "confidence": null
+  },
+  {
+    "text": " agos.",
+    "startMs": 4280,
+    "endMs": 5040,
+    "timestampMs": 4660,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

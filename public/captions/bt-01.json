@@ -1,0 +1,45 @@
+[
+  {
+    "text": "Bakit",
+    "startMs": 0,
+    "endMs": 320,
+    "timestampMs": 160,
+    "confidence": null
+  },
+  {
+    "text": " tayo",
+    "startMs": 360,
+    "endMs": 560,
+    "timestampMs": 460,
+    "confidence": null
+  },
+  {
+    "text": " tumatalon",
+    "startMs": 613,
+    "endMs": 1120,
+    "timestampMs": 867,
+    "confidence": null
+  },
+  {
+    "text": " tuwing",
+    "startMs": 1160,
+    "endMs": 1360,
+    "timestampMs": 1260,
+    "confidence": null
+  },
+  {
+    "text": " Bagong",
+    "startMs": 1480,
+    "endMs": 1680,
+    "timestampMs": 1580,
+    "confidence": null
+  },
+  {
+    "text": " Taon?",
+    "startMs": 1760,
+    "endMs": 2400,
+    "timestampMs": 2080,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

@@ -1,0 +1,73 @@
+[
+  {
+    "text": "Ilang",
+    "startMs": 0,
+    "endMs": 320,
+    "timestampMs": 160,
+    "confidence": null
+  },
+  {
+    "text": " daang",
+    "startMs": 360,
+    "endMs": 560,
+    "timestampMs": 460,
+    "confidence": null
+  },
+  {
+    "text": " taon",
+    "startMs": 640,
+    "endMs": 880,
+    "timestampMs": 760,
+    "confidence": null
+  },
+  {
+    "text": " pa,",
+    "startMs": 960,
+    "endMs": 1600,
+    "timestampMs": 1280,
+    "confidence": null
+  },
+  {
+    "text": " wala",
+    "startMs": 1680,
+    "endMs": 2000,
+    "timestampMs": 1840,
+    "confidence": null
+  },
+  {
+    "text": " nang",
+    "startMs": 2040,
+    "endMs": 2160,
+    "timestampMs": 2100,
+    "confidence": null
+  },
+  {
+    "text": " makakakilala",
+    "startMs": 2240,
+    "endMs": 2960,
+    "timestampMs": 2600,
+    "confidence": null
+  },
+  {
+    "text": " sa",
+    "startMs": 3000,
+    "endMs": 3040,
+    "timestampMs": 3020,
+    "confidence": null
+  },
+  {
+    "text": " mukha",
+    "startMs": 3120,
+    "endMs": 3440,
+    "timestampMs": 3280,
+    "confidence": null
+  },
+  {
+    "text": " mo.",
+    "startMs": 3560,
+    "endMs": 4160,
+    "timestampMs": 3860,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

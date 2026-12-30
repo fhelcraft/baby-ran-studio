@@ -1,0 +1,66 @@
+[
+  {
+    "text": "Maniwala",
+    "startMs": 0,
+    "endMs": 560,
+    "timestampMs": 280,
+    "confidence": null
+  },
+  {
+    "text": " ka",
+    "startMs": 640,
+    "endMs": 720,
+    "timestampMs": 680,
+    "confidence": null
+  },
+  {
+    "text": " man",
+    "startMs": 800,
+    "endMs": 880,
+    "timestampMs": 840,
+    "confidence": null
+  },
+  {
+    "text": " o",
+    "startMs": 920,
+    "endMs": 960,
+    "timestampMs": 940,
+    "confidence": null
+  },
+  {
+    "text": " hindi,",
+    "startMs": 1040,
+    "endMs": 1840,
+    "timestampMs": 1440,
+    "confidence": null
+  },
+  {
+    "text": " libre",
+    "startMs": 1920,
+    "endMs": 2240,
+    "timestampMs": 2080,
+    "confidence": null
+  },
+  {
+    "text": " naman",
+    "startMs": 2320,
+    "endMs": 2480,
+    "timestampMs": 2400,
+    "confidence": null
+  },
+  {
+    "text": " ang",
+    "startMs": 2520,
+    "endMs": 2560,
+    "timestampMs": 2540,
+    "confidence": null
+  },
+  {
+    "text": " magpaalam.",
+    "startMs": 2680,
+    "endMs": 3680,
+    "timestampMs": 3180,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

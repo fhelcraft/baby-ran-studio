@@ -1,0 +1,67 @@
+[
+  {
+    "text": "Araw",
+    "startMs": 0,
+    "endMs": 320,
+    "timestampMs": 160,
+    "confidence": null
+  },
+  {
+    "text": " 1,",
+    "startMs": 520,
+    "endMs": 1040,
+    "timestampMs": 780,
+    "confidence": null
+  },
+  {
+    "text": " ikaw",
+    "startMs": 1160,
+    "endMs": 1360,
+    "timestampMs": 1260,
+    "confidence": null
+  },
+  {
+    "text": " ang",
+    "startMs": 1440,
+    "endMs": 1520,
+    "timestampMs": 1480,
+    "confidence": null
+  },
+  {
+    "text": " mas",
+    "startMs": 1600,
+    "endMs": 1680,
+    "timestampMs": 1640,
+    "confidence": null
+  },
+  {
+    "text": " mabilis.",
+    "startMs": 1720,
+    "endMs": 2720,
+    "timestampMs": 2220,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Dalawang",
+    "startMs": 2800,
+    "endMs": 3200,
+    "timestampMs": 3000,
+    "confidence": null
+  },
+  {
+    "text": " hanay",
+    "startMs": 3320,
+    "endMs": 3520,
+    "timestampMs": 3420,
+    "confidence": null
+  },
+  {
+    "text": " agad.",
+    "startMs": 3600,
+    "endMs": 4400,
+    "timestampMs": 4000,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

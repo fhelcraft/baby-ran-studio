@@ -1,0 +1,69 @@
+[
+  {
+    "text": "Kape.",
+    "startMs": 0,
+    "endMs": 800,
+    "timestampMs": 400,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Pancit",
+    "startMs": 840,
+    "endMs": 1120,
+    "timestampMs": 980,
+    "confidence": null
+  },
+  {
+    "text": " canton.",
+    "startMs": 1160,
+    "endMs": 2160,
+    "timestampMs": 1660,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Load.",
+    "startMs": 2240,
+    "endMs": 3200,
+    "timestampMs": 2720,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Paisa-isa",
+    "startMs": 3240,
+    "endMs": 3760,
+    "timestampMs": 3500,
+    "confidence": null
+  },
+  {
+    "text": " lang,",
+    "startMs": 3920,
+    "endMs": 4320,
+    "timestampMs": 4120,
+    "confidence": null
+  },
+  {
+    "text": " hanggang",
+    "startMs": 4440,
+    "endMs": 4640,
+    "timestampMs": 4540,
+    "confidence": null
+  },
+  {
+    "text": " naging",
+    "startMs": 4720,
+    "endMs": 4960,
+    "timestampMs": 4840,
+    "confidence": null
+  },
+  {
+    "text": " ₱2,450.",
+    "startMs": 5040,
+    "endMs": 7680,
+    "timestampMs": 6360,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

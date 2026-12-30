@@ -1,0 +1,81 @@
+[
+  {
+    "text": "Ang",
+    "startMs": 0,
+    "endMs": 160,
+    "timestampMs": 80,
+    "confidence": null
+  },
+  {
+    "text": " takot,",
+    "startMs": 240,
+    "endMs": 1040,
+    "timestampMs": 640,
+    "confidence": null
+  },
+  {
+    "text": " hindi",
+    "startMs": 1080,
+    "endMs": 1440,
+    "timestampMs": 1260,
+    "confidence": null
+  },
+  {
+    "text": " umaalis",
+    "startMs": 1600,
+    "endMs": 2000,
+    "timestampMs": 1800,
+    "confidence": null
+  },
+  {
+    "text": " sa",
+    "startMs": 2040,
+    "endMs": 2080,
+    "timestampMs": 2060,
+    "confidence": null
+  },
+  {
+    "text": " pampang.",
+    "startMs": 2120,
+    "endMs": 3120,
+    "timestampMs": 2620,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Ang",
+    "startMs": 3240,
+    "endMs": 3360,
+    "timestampMs": 3300,
+    "confidence": null
+  },
+  {
+    "text": " puro",
+    "startMs": 3400,
+    "endMs": 3680,
+    "timestampMs": 3540,
+    "confidence": null
+  },
+  {
+    "text": " plano,",
+    "startMs": 3760,
+    "endMs": 4480,
+    "timestampMs": 4120,
+    "confidence": null
+  },
+  {
+    "text": " hindi",
+    "startMs": 4560,
+    "endMs": 4880,
+    "timestampMs": 4720,
+    "confidence": null
+  },
+  {
+    "text": " rin.",
+    "startMs": 5040,
+    "endMs": 5680,
+    "timestampMs": 5360,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

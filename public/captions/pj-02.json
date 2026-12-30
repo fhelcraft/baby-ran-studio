@@ -1,0 +1,53 @@
+[
+  {
+    "text": "Spanish",
+    "startMs": 0,
+    "endMs": 400,
+    "timestampMs": 200,
+    "confidence": null
+  },
+  {
+    "text": " pala",
+    "startMs": 480,
+    "endMs": 720,
+    "timestampMs": 600,
+    "confidence": null
+  },
+  {
+    "text": " 'yan.",
+    "startMs": 760,
+    "endMs": 1520,
+    "timestampMs": 1140,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " \"Parar\",",
+    "startMs": 1600,
+    "endMs": 2320,
+    "timestampMs": 1960,
+    "confidence": null
+  },
+  {
+    "text": " ibig",
+    "startMs": 2400,
+    "endMs": 2560,
+    "timestampMs": 2480,
+    "confidence": null
+  },
+  {
+    "text": " sabihin,",
+    "startMs": 2640,
+    "endMs": 3360,
+    "timestampMs": 3000,
+    "confidence": null
+  },
+  {
+    "text": " huminto.",
+    "startMs": 3440,
+    "endMs": 4400,
+    "timestampMs": 3920,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

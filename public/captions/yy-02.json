@@ -1,0 +1,45 @@
+[
+  {
+    "text": "Si",
+    "startMs": 0,
+    "endMs": 160,
+    "timestampMs": 80,
+    "confidence": null
+  },
+  {
+    "text": " Pedro",
+    "startMs": 240,
+    "endMs": 480,
+    "timestampMs": 360,
+    "confidence": null
+  },
+  {
+    "text": " Flores,",
+    "startMs": 560,
+    "endMs": 1360,
+    "timestampMs": 960,
+    "confidence": null
+  },
+  {
+    "text": " taga-Vintar,",
+    "startMs": 1440,
+    "endMs": 2240,
+    "timestampMs": 1840,
+    "confidence": null
+  },
+  {
+    "text": " Ilocos",
+    "startMs": 2280,
+    "endMs": 2640,
+    "timestampMs": 2460,
+    "confidence": null
+  },
+  {
+    "text": " Norte.",
+    "startMs": 2720,
+    "endMs": 3600,
+    "timestampMs": 3160,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

@@ -1,0 +1,81 @@
+[
+  {
+    "text": "Tuwing",
+    "startMs": 0,
+    "endMs": 240,
+    "timestampMs": 120,
+    "confidence": null
+  },
+  {
+    "text": " lunch",
+    "startMs": 320,
+    "endMs": 560,
+    "timestampMs": 440,
+    "confidence": null
+  },
+  {
+    "text": " break,",
+    "startMs": 640,
+    "endMs": 1120,
+    "timestampMs": 880,
+    "confidence": null
+  },
+  {
+    "text": " naglalaro",
+    "startMs": 1160,
+    "endMs": 1760,
+    "timestampMs": 1460,
+    "confidence": null
+  },
+  {
+    "text": " siya",
+    "startMs": 1800,
+    "endMs": 1880,
+    "timestampMs": 1840,
+    "confidence": null
+  },
+  {
+    "text": " ng",
+    "startMs": 1920,
+    "endMs": 2080,
+    "timestampMs": 2000,
+    "confidence": null
+  },
+  {
+    "text": " yo-yo.",
+    "startMs": 2160,
+    "endMs": 3040,
+    "timestampMs": 2600,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Nakanganga",
+    "startMs": 3080,
+    "endMs": 3760,
+    "timestampMs": 3420,
+    "confidence": null
+  },
+  {
+    "text": " ang",
+    "startMs": 3800,
+    "endMs": 3840,
+    "timestampMs": 3820,
+    "confidence": null
+  },
+  {
+    "text": " mga",
+    "startMs": 3920,
+    "endMs": 4160,
+    "timestampMs": 4040,
+    "confidence": null
+  },
+  {
+    "text": " guest.",
+    "startMs": 4400,
+    "endMs": 5120,
+    "timestampMs": 4760,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

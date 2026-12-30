@@ -1,0 +1,73 @@
+[
+  {
+    "text": "Ang",
+    "startMs": 0,
+    "endMs": 160,
+    "timestampMs": 80,
+    "confidence": null
+  },
+  {
+    "text": " problemang",
+    "startMs": 400,
+    "endMs": 720,
+    "timestampMs": 560,
+    "confidence": null
+  },
+  {
+    "text": " ilang",
+    "startMs": 800,
+    "endMs": 1040,
+    "timestampMs": 920,
+    "confidence": null
+  },
+  {
+    "text": " gabi",
+    "startMs": 1120,
+    "endMs": 1280,
+    "timestampMs": 1200,
+    "confidence": null
+  },
+  {
+    "text": " mong",
+    "startMs": 1360,
+    "endMs": 1440,
+    "timestampMs": 1400,
+    "confidence": null
+  },
+  {
+    "text": " iniisip,",
+    "startMs": 1560,
+    "endMs": 2560,
+    "timestampMs": 2060,
+    "confidence": null
+  },
+  {
+    "text": " wala",
+    "startMs": 2600,
+    "endMs": 2880,
+    "timestampMs": 2740,
+    "confidence": null
+  },
+  {
+    "text": " nang",
+    "startMs": 2920,
+    "endMs": 3040,
+    "timestampMs": 2980,
+    "confidence": null
+  },
+  {
+    "text": " halaga",
+    "startMs": 3120,
+    "endMs": 3360,
+    "timestampMs": 3240,
+    "confidence": null
+  },
+  {
+    "text": " noon.",
+    "startMs": 3600,
+    "endMs": 4400,
+    "timestampMs": 4000,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

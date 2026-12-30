@@ -1,0 +1,55 @@
+[
+  {
+    "text": "Tapos...",
+    "startMs": 0,
+    "endMs": 1040,
+    "timestampMs": 520,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " may",
+    "startMs": 1120,
+    "endMs": 1200,
+    "timestampMs": 1160,
+    "confidence": null
+  },
+  {
+    "text": " dumating",
+    "startMs": 1240,
+    "endMs": 1600,
+    "timestampMs": 1420,
+    "confidence": null
+  },
+  {
+    "text": " na",
+    "startMs": 1640,
+    "endMs": 1680,
+    "timestampMs": 1660,
+    "confidence": null
+  },
+  {
+    "text": " ilaw.",
+    "startMs": 1760,
+    "endMs": 2560,
+    "timestampMs": 2160,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Malaki.",
+    "startMs": 2680,
+    "endMs": 3520,
+    "timestampMs": 3100,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Dalawa.",
+    "startMs": 3600,
+    "endMs": 4400,
+    "timestampMs": 4000,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

@@ -1,0 +1,75 @@
+[
+  {
+    "text": "Tatlong",
+    "startMs": 0,
+    "endMs": 400,
+    "timestampMs": 200,
+    "confidence": null
+  },
+  {
+    "text": " buwan.",
+    "startMs": 480,
+    "endMs": 1280,
+    "timestampMs": 880,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Ubos",
+    "startMs": 1400,
+    "endMs": 1680,
+    "timestampMs": 1540,
+    "confidence": null
+  },
+  {
+    "text": " ang",
+    "startMs": 1760,
+    "endMs": 1840,
+    "timestampMs": 1800,
+    "confidence": null
+  },
+  {
+    "text": " sweldo.",
+    "startMs": 1920,
+    "endMs": 2880,
+    "timestampMs": 2400,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Puro",
+    "startMs": 2960,
+    "endMs": 3200,
+    "timestampMs": 3080,
+    "confidence": null
+  },
+  {
+    "text": " pancit",
+    "startMs": 3320,
+    "endMs": 3600,
+    "timestampMs": 3460,
+    "confidence": null
+  },
+  {
+    "text": " canton",
+    "startMs": 3640,
+    "endMs": 4000,
+    "timestampMs": 3820,
+    "confidence": null
+  },
+  {
+    "text": " ang",
+    "startMs": 4040,
+    "endMs": 4080,
+    "timestampMs": 4060,
+    "confidence": null
+  },
+  {
+    "text": " ulam.",
+    "startMs": 4160,
+    "endMs": 5120,
+    "timestampMs": 4640,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

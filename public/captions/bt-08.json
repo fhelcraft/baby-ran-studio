@@ -1,0 +1,67 @@
+[
+  {
+    "text": "Walang",
+    "startMs": 0,
+    "endMs": 320,
+    "timestampMs": 160,
+    "confidence": null
+  },
+  {
+    "text": " patunay",
+    "startMs": 400,
+    "endMs": 800,
+    "timestampMs": 600,
+    "confidence": null
+  },
+  {
+    "text": " ang",
+    "startMs": 880,
+    "endMs": 960,
+    "timestampMs": 920,
+    "confidence": null
+  },
+  {
+    "text": " siyensya.",
+    "startMs": 1040,
+    "endMs": 2000,
+    "timestampMs": 1520,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Pero",
+    "startMs": 2080,
+    "endMs": 2240,
+    "timestampMs": 2160,
+    "confidence": null
+  },
+  {
+    "text": " tumatalon",
+    "startMs": 2280,
+    "endMs": 2800,
+    "timestampMs": 2540,
+    "confidence": null
+  },
+  {
+    "text": " pa",
+    "startMs": 2840,
+    "endMs": 2880,
+    "timestampMs": 2860,
+    "confidence": null
+  },
+  {
+    "text": " rin",
+    "startMs": 2960,
+    "endMs": 3040,
+    "timestampMs": 3000,
+    "confidence": null
+  },
+  {
+    "text": " tayo.",
+    "startMs": 3120,
+    "endMs": 4080,
+    "timestampMs": 3600,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "text": "Isang",
+    "startMs": 0,
+    "endMs": 320,
+    "timestampMs": 160,
+    "confidence": null
+  },
+  {
+    "text": " \"psst\"",
+    "startMs": 480,
+    "endMs": 760,
+    "timestampMs": 620,
+    "confidence": null
+  },
+  {
+    "text": " lang,",
+    "startMs": 800,
+    "endMs": 1520,
+    "timestampMs": 1160,
+    "confidence": null
+  },
+  {
+    "text": " lilingon",
+    "startMs": 1600,
+    "endMs": 2080,
+    "timestampMs": 1840,
+    "confidence": null
+  },
+  {
+    "text": " ang",
+    "startMs": 2160,
+    "endMs": 2240,
+    "timestampMs": 2200,
+    "confidence": null
+  },
+  {
+    "text": " buong",
+    "startMs": 2320,
+    "endMs": 2560,
+    "timestampMs": 2440,
+    "confidence": null
+  },
+  {
+    "text": " kalye.",
+    "startMs": 2600,
+    "endMs": 3600,
+    "timestampMs": 3100,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

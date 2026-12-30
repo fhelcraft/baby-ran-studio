@@ -1,0 +1,60 @@
+[
+  {
+    "text": "Ikaw,",
+    "startMs": 0,
+    "endMs": 720,
+    "timestampMs": 360,
+    "confidence": null
+  },
+  {
+    "text": " anong",
+    "startMs": 800,
+    "endMs": 960,
+    "timestampMs": 880,
+    "confidence": null
+  },
+  {
+    "text": " pamahiin",
+    "startMs": 1040,
+    "endMs": 1600,
+    "timestampMs": 1320,
+    "confidence": null
+  },
+  {
+    "text": " ang",
+    "startMs": 1640,
+    "endMs": 1680,
+    "timestampMs": 1660,
+    "confidence": null
+  },
+  {
+    "text": " ginagawa",
+    "startMs": 1760,
+    "endMs": 2240,
+    "timestampMs": 2000,
+    "confidence": null
+  },
+  {
+    "text": " ninyo?",
+    "startMs": 2280,
+    "endMs": 2960,
+    "timestampMs": 2620,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " I-comment",
+    "startMs": 3000,
+    "endMs": 3360,
+    "timestampMs": 3180,
+    "confidence": null
+  },
+  {
+    "text": " mo.",
+    "startMs": 3440,
+    "endMs": 3920,
+    "timestampMs": 3680,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

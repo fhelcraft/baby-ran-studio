@@ -1,0 +1,37 @@
+[
+  {
+    "text": "Pagkalipas",
+    "startMs": 0,
+    "endMs": 640,
+    "timestampMs": 320,
+    "confidence": null
+  },
+  {
+    "text": " ng",
+    "startMs": 720,
+    "endMs": 800,
+    "timestampMs": 760,
+    "confidence": null
+  },
+  {
+    "text": " isang",
+    "startMs": 880,
+    "endMs": 1120,
+    "timestampMs": 1000,
+    "confidence": null
+  },
+  {
+    "text": " daang",
+    "startMs": 1200,
+    "endMs": 1440,
+    "timestampMs": 1320,
+    "confidence": null
+  },
+  {
+    "text": " taon,",
+    "startMs": 1520,
+    "endMs": 2320,
+    "timestampMs": 1920,
+    "confidence": null
+  }
+]

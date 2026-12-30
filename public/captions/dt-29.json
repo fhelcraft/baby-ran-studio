@@ -1,0 +1,80 @@
+[
+  {
+    "text": "Ang",
+    "startMs": 0,
+    "endMs": 240,
+    "timestampMs": 120,
+    "confidence": null
+  },
+  {
+    "text": " buhay",
+    "startMs": 280,
+    "endMs": 720,
+    "timestampMs": 500,
+    "confidence": null
+  },
+  {
+    "text": " ay",
+    "startMs": 800,
+    "endMs": 880,
+    "timestampMs": 840,
+    "confidence": null
+  },
+  {
+    "text": " hindi",
+    "startMs": 920,
+    "endMs": 1280,
+    "timestampMs": 1100,
+    "confidence": null
+  },
+  {
+    "text": " paligsahan",
+    "startMs": 1360,
+    "endMs": 2080,
+    "timestampMs": 1720,
+    "confidence": null
+  },
+  {
+    "text": " kung",
+    "startMs": 2160,
+    "endMs": 2400,
+    "timestampMs": 2280,
+    "confidence": null
+  },
+  {
+    "text": " sino",
+    "startMs": 2440,
+    "endMs": 2720,
+    "timestampMs": 2580,
+    "confidence": null
+  },
+  {
+    "text": " ang",
+    "startMs": 2840,
+    "endMs": 2960,
+    "timestampMs": 2900,
+    "confidence": null
+  },
+  {
+    "text": " pinakamatagal",
+    "startMs": 3080,
+    "endMs": 3760,
+    "timestampMs": 3420,
+    "confidence": null
+  },
+  {
+    "text": " na",
+    "startMs": 3800,
+    "endMs": 3840,
+    "timestampMs": 3820,
+    "confidence": null
+  },
+  {
+    "text": " maaalala.",
+    "startMs": 3920,
+    "endMs": 5200,
+    "timestampMs": 4560,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

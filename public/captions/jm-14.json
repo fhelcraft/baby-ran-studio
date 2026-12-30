@@ -1,0 +1,83 @@
+[
+  {
+    "text": "Umuwi",
+    "startMs": 0,
+    "endMs": 400,
+    "timestampMs": 200,
+    "confidence": null
+  },
+  {
+    "text": " si",
+    "startMs": 480,
+    "endMs": 560,
+    "timestampMs": 520,
+    "confidence": null
+  },
+  {
+    "text": " Jomar.",
+    "startMs": 640,
+    "endMs": 1360,
+    "timestampMs": 1000,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Mainit.",
+    "startMs": 1600,
+    "endMs": 2480,
+    "timestampMs": 2040,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Pawis.",
+    "startMs": 2640,
+    "endMs": 3280,
+    "timestampMs": 2960,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " At",
+    "startMs": 3680,
+    "endMs": 3760,
+    "timestampMs": 3720,
+    "confidence": null
+  },
+  {
+    "text": " may",
+    "startMs": 3840,
+    "endMs": 3920,
+    "timestampMs": 3880,
+    "confidence": null
+  },
+  {
+    "text": " utang",
+    "startMs": 4000,
+    "endMs": 4240,
+    "timestampMs": 4120,
+    "confidence": null
+  },
+  {
+    "text": " pa",
+    "startMs": 4280,
+    "endMs": 4320,
+    "timestampMs": 4300,
+    "confidence": null
+  },
+  {
+    "text": " sa",
+    "startMs": 4400,
+    "endMs": 4480,
+    "timestampMs": 4440,
+    "confidence": null
+  },
+  {
+    "text": " pyesa.",
+    "startMs": 4560,
+    "endMs": 5200,
+    "timestampMs": 4880,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

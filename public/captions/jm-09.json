@@ -1,0 +1,68 @@
+[
+  {
+    "text": "Pucha,",
+    "startMs": 0,
+    "endMs": 560,
+    "timestampMs": 280,
+    "confidence": null
+  },
+  {
+    "text": " Paeng!",
+    "startMs": 640,
+    "endMs": 1120,
+    "timestampMs": 880,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Humanda",
+    "startMs": 1360,
+    "endMs": 1760,
+    "timestampMs": 1560,
+    "confidence": null
+  },
+  {
+    "text": " ka!",
+    "startMs": 1920,
+    "endMs": 2280,
+    "timestampMs": 2100,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Ngayong",
+    "startMs": 2480,
+    "endMs": 2720,
+    "timestampMs": 2600,
+    "confidence": null
+  },
+  {
+    "text": " gabi,",
+    "startMs": 2800,
+    "endMs": 3360,
+    "timestampMs": 3080,
+    "confidence": null
+  },
+  {
+    "text": " karera",
+    "startMs": 3440,
+    "endMs": 3760,
+    "timestampMs": 3600,
+    "confidence": null
+  },
+  {
+    "text": " na",
+    "startMs": 3840,
+    "endMs": 3920,
+    "timestampMs": 3880,
+    "confidence": null
+  },
+  {
+    "text": " tayo!",
+    "startMs": 3960,
+    "endMs": 4720,
+    "timestampMs": 4340,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

@@ -1,0 +1,88 @@
+[
+  {
+    "text": "Pero",
+    "startMs": 0,
+    "endMs": 240,
+    "timestampMs": 120,
+    "confidence": null
+  },
+  {
+    "text": " hindi",
+    "startMs": 280,
+    "endMs": 560,
+    "timestampMs": 420,
+    "confidence": null
+  },
+  {
+    "text": " lang",
+    "startMs": 640,
+    "endMs": 720,
+    "timestampMs": 680,
+    "confidence": null
+  },
+  {
+    "text": " tayo.",
+    "startMs": 800,
+    "endMs": 1600,
+    "timestampMs": 1200,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " May",
+    "startMs": 1680,
+    "endMs": 1840,
+    "timestampMs": 1760,
+    "confidence": null
+  },
+  {
+    "text": " nguso-turo",
+    "startMs": 1880,
+    "endMs": 2480,
+    "timestampMs": 2180,
+    "confidence": null
+  },
+  {
+    "text": " rin",
+    "startMs": 2560,
+    "endMs": 2720,
+    "timestampMs": 2640,
+    "confidence": null
+  },
+  {
+    "text": " sa",
+    "startMs": 2800,
+    "endMs": 2880,
+    "timestampMs": 2840,
+    "confidence": null
+  },
+  {
+    "text": " South",
+    "startMs": 2960,
+    "endMs": 3120,
+    "timestampMs": 3040,
+    "confidence": null
+  },
+  {
+    "text": " America",
+    "startMs": 3200,
+    "endMs": 3680,
+    "timestampMs": 3440,
+    "confidence": null
+  },
+  {
+    "text": " at",
+    "startMs": 3760,
+    "endMs": 3920,
+    "timestampMs": 3840,
+    "confidence": null
+  },
+  {
+    "text": " Africa.",
+    "startMs": 4000,
+    "endMs": 4960,
+    "timestampMs": 4480,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

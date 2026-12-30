@@ -1,0 +1,110 @@
+[
+  {
+    "text": "Ito",
+    "startMs": 0,
+    "endMs": 240,
+    "timestampMs": 120,
+    "confidence": null
+  },
+  {
+    "text": " si",
+    "startMs": 320,
+    "endMs": 400,
+    "timestampMs": 360,
+    "confidence": null
+  },
+  {
+    "text": " Jomar.",
+    "startMs": 440,
+    "endMs": 960,
+    "timestampMs": 700,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Bagong",
+    "startMs": 1360,
+    "endMs": 1680,
+    "timestampMs": 1520,
+    "confidence": null
+  },
+  {
+    "text": " bili",
+    "startMs": 1733,
+    "endMs": 1840,
+    "timestampMs": 1787,
+    "confidence": null
+  },
+  {
+    "text": " ng",
+    "startMs": 1920,
+    "endMs": 2000,
+    "timestampMs": 1960,
+    "confidence": null
+  },
+  {
+    "text": " Click.",
+    "startMs": 2080,
+    "endMs": 2480,
+    "timestampMs": 2280,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Feeling",
+    "startMs": 2880,
+    "endMs": 3200,
+    "timestampMs": 3040,
+    "confidence": null
+  },
+  {
+    "text": " niya,",
+    "startMs": 3240,
+    "endMs": 3680,
+    "timestampMs": 3460,
+    "confidence": null
+  },
+  {
+    "text": " siya",
+    "startMs": 3720,
+    "endMs": 3840,
+    "timestampMs": 3780,
+    "confidence": null
+  },
+  {
+    "text": " na",
+    "startMs": 3920,
+    "endMs": 4000,
+    "timestampMs": 3960,
+    "confidence": null
+  },
+  {
+    "text": " ang",
+    "startMs": 4080,
+    "endMs": 4160,
+    "timestampMs": 4120,
+    "confidence": null
+  },
+  {
+    "text": " hari",
+    "startMs": 4240,
+    "endMs": 4560,
+    "timestampMs": 4400,
+    "confidence": null
+  },
+  {
+    "text": " ng",
+    "startMs": 4640,
+    "endMs": 4720,
+    "timestampMs": 4680,
+    "confidence": null
+  },
+  {
+    "text": " kalsada.",
+    "startMs": 4760,
+    "endMs": 5680,
+    "timestampMs": 5220,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

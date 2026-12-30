@@ -1,0 +1,87 @@
+[
+  {
+    "text": "Darating",
+    "startMs": 0,
+    "endMs": 480,
+    "timestampMs": 240,
+    "confidence": null
+  },
+  {
+    "text": " ang",
+    "startMs": 560,
+    "endMs": 640,
+    "timestampMs": 600,
+    "confidence": null
+  },
+  {
+    "text": " araw,",
+    "startMs": 720,
+    "endMs": 1440,
+    "timestampMs": 1080,
+    "confidence": null
+  },
+  {
+    "text": " pati",
+    "startMs": 1520,
+    "endMs": 1760,
+    "timestampMs": 1640,
+    "confidence": null
+  },
+  {
+    "text": " ang",
+    "startMs": 1800,
+    "endMs": 1840,
+    "timestampMs": 1820,
+    "confidence": null
+  },
+  {
+    "text": " mga",
+    "startMs": 1880,
+    "endMs": 2080,
+    "timestampMs": 1980,
+    "confidence": null
+  },
+  {
+    "text": " kwento",
+    "startMs": 2160,
+    "endMs": 2480,
+    "timestampMs": 2320,
+    "confidence": null
+  },
+  {
+    "text": " tungkol",
+    "startMs": 2520,
+    "endMs": 2800,
+    "timestampMs": 2660,
+    "confidence": null
+  },
+  {
+    "text": " sa",
+    "startMs": 2880,
+    "endMs": 2960,
+    "timestampMs": 2920,
+    "confidence": null
+  },
+  {
+    "text": " 'yo,",
+    "startMs": 3000,
+    "endMs": 3520,
+    "timestampMs": 3260,
+    "confidence": null
+  },
+  {
+    "text": " mawawala",
+    "startMs": 3600,
+    "endMs": 4160,
+    "timestampMs": 3880,
+    "confidence": null
+  },
+  {
+    "text": " rin.",
+    "startMs": 4320,
+    "endMs": 4960,
+    "timestampMs": 4640,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

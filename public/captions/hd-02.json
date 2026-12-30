@@ -1,0 +1,67 @@
+[
+  {
+    "text": "Ikaw",
+    "startMs": 0,
+    "endMs": 400,
+    "timestampMs": 200,
+    "confidence": null
+  },
+  {
+    "text": " 'to,",
+    "startMs": 440,
+    "endMs": 960,
+    "timestampMs": 700,
+    "confidence": null
+  },
+  {
+    "text": " puno",
+    "startMs": 1000,
+    "endMs": 1280,
+    "timestampMs": 1140,
+    "confidence": null
+  },
+  {
+    "text": " ng",
+    "startMs": 1360,
+    "endMs": 1440,
+    "timestampMs": 1400,
+    "confidence": null
+  },
+  {
+    "text": " motivation.",
+    "startMs": 1560,
+    "endMs": 2720,
+    "timestampMs": 2140,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Si",
+    "startMs": 2800,
+    "endMs": 2880,
+    "timestampMs": 2840,
+    "confidence": null
+  },
+  {
+    "text": " Tonton,",
+    "startMs": 2920,
+    "endMs": 3733,
+    "timestampMs": 3327,
+    "confidence": null
+  },
+  {
+    "text": " disiplina",
+    "startMs": 3787,
+    "endMs": 4240,
+    "timestampMs": 4014,
+    "confidence": null
+  },
+  {
+    "text": " lang.",
+    "startMs": 4320,
+    "endMs": 5040,
+    "timestampMs": 4680,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

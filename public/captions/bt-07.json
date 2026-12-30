@@ -1,0 +1,67 @@
+[
+  {
+    "text": "Pangatlo.",
+    "startMs": 0,
+    "endMs": 1120,
+    "timestampMs": 560,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Tumalon",
+    "startMs": 1173,
+    "endMs": 1520,
+    "timestampMs": 1347,
+    "confidence": null
+  },
+  {
+    "text": " ka",
+    "startMs": 1560,
+    "endMs": 1600,
+    "timestampMs": 1580,
+    "confidence": null
+  },
+  {
+    "text": " sa",
+    "startMs": 1680,
+    "endMs": 1760,
+    "timestampMs": 1720,
+    "confidence": null
+  },
+  {
+    "text": " hatinggabi,",
+    "startMs": 1867,
+    "endMs": 2640,
+    "timestampMs": 2254,
+    "confidence": null
+  },
+  {
+    "text": " para",
+    "startMs": 2760,
+    "endMs": 2880,
+    "timestampMs": 2820,
+    "confidence": null
+  },
+  {
+    "text": " tumangkad",
+    "startMs": 2920,
+    "endMs": 3360,
+    "timestampMs": 3140,
+    "confidence": null
+  },
+  {
+    "text": " ka",
+    "startMs": 3400,
+    "endMs": 3440,
+    "timestampMs": 3420,
+    "confidence": null
+  },
+  {
+    "text": " raw.",
+    "startMs": 3600,
+    "endMs": 4320,
+    "timestampMs": 3960,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

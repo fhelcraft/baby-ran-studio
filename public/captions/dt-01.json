@@ -1,0 +1,73 @@
+[
+  {
+    "text": "Alam",
+    "startMs": 0,
+    "endMs": 320,
+    "timestampMs": 160,
+    "confidence": null
+  },
+  {
+    "text": " mo",
+    "startMs": 360,
+    "endMs": 400,
+    "timestampMs": 380,
+    "confidence": null
+  },
+  {
+    "text": " ba",
+    "startMs": 480,
+    "endMs": 560,
+    "timestampMs": 520,
+    "confidence": null
+  },
+  {
+    "text": " ang",
+    "startMs": 640,
+    "endMs": 720,
+    "timestampMs": 680,
+    "confidence": null
+  },
+  {
+    "text": " pinakamalungkot,",
+    "startMs": 880,
+    "endMs": 2240,
+    "timestampMs": 1560,
+    "confidence": null
+  },
+  {
+    "text": " pero",
+    "startMs": 2360,
+    "endMs": 2560,
+    "timestampMs": 2460,
+    "confidence": null
+  },
+  {
+    "text": " pinakamahalagang",
+    "startMs": 2640,
+    "endMs": 3520,
+    "timestampMs": 3080,
+    "confidence": null
+  },
+  {
+    "text": " katotohanan",
+    "startMs": 3600,
+    "endMs": 4240,
+    "timestampMs": 3920,
+    "confidence": null
+  },
+  {
+    "text": " sa",
+    "startMs": 4280,
+    "endMs": 4320,
+    "timestampMs": 4300,
+    "confidence": null
+  },
+  {
+    "text": " buhay?",
+    "startMs": 4400,
+    "endMs": 5040,
+    "timestampMs": 4720,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

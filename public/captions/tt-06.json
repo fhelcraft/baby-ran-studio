@@ -1,0 +1,53 @@
+[
+  {
+    "text": "Kaya",
+    "startMs": 0,
+    "endMs": 240,
+    "timestampMs": 120,
+    "confidence": null
+  },
+  {
+    "text": " ang",
+    "startMs": 320,
+    "endMs": 400,
+    "timestampMs": 360,
+    "confidence": null
+  },
+  {
+    "text": " tinatakbuhan",
+    "startMs": 480,
+    "endMs": 1120,
+    "timestampMs": 800,
+    "confidence": null
+  },
+  {
+    "text": " nila,",
+    "startMs": 1240,
+    "endMs": 1760,
+    "timestampMs": 1500,
+    "confidence": null
+  },
+  {
+    "text": " hindi",
+    "startMs": 1800,
+    "endMs": 2080,
+    "timestampMs": 1940,
+    "confidence": null
+  },
+  {
+    "text": " doktor.",
+    "startMs": 2120,
+    "endMs": 3200,
+    "timestampMs": 2660,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Albularyo.",
+    "startMs": 3320,
+    "endMs": 4320,
+    "timestampMs": 3820,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

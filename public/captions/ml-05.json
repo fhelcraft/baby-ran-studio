@@ -1,0 +1,95 @@
+[
+  {
+    "text": "Ang",
+    "startMs": 0,
+    "endMs": 160,
+    "timestampMs": 80,
+    "confidence": null
+  },
+  {
+    "text": " tamang",
+    "startMs": 240,
+    "endMs": 480,
+    "timestampMs": 360,
+    "confidence": null
+  },
+  {
+    "text": " sagot,",
+    "startMs": 560,
+    "endMs": 1280,
+    "timestampMs": 920,
+    "confidence": null
+  },
+  {
+    "text": " salamat",
+    "startMs": 1360,
+    "endMs": 1760,
+    "timestampMs": 1560,
+    "confidence": null
+  },
+  {
+    "text": " po,",
+    "startMs": 1840,
+    "endMs": 2320,
+    "timestampMs": 2080,
+    "confidence": null
+  },
+  {
+    "text": " busog",
+    "startMs": 2400,
+    "endMs": 2720,
+    "timestampMs": 2560,
+    "confidence": null
+  },
+  {
+    "text": " na.",
+    "startMs": 2880,
+    "endMs": 3520,
+    "timestampMs": 3200,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Kahit",
+    "startMs": 3560,
+    "endMs": 3840,
+    "timestampMs": 3700,
+    "confidence": null
+  },
+  {
+    "text": " kumakalam",
+    "startMs": 3880,
+    "endMs": 4480,
+    "timestampMs": 4180,
+    "confidence": null
+  },
+  {
+    "text": " na",
+    "startMs": 4520,
+    "endMs": 4560,
+    "timestampMs": 4540,
+    "confidence": null
+  },
+  {
+    "text": " ang",
+    "startMs": 4600,
+    "endMs": 4640,
+    "timestampMs": 4620,
+    "confidence": null
+  },
+  {
+    "text": " tiyan",
+    "startMs": 4720,
+    "endMs": 4880,
+    "timestampMs": 4800,
+    "confidence": null
+  },
+  {
+    "text": " mo.",
+    "startMs": 4960,
+    "endMs": 5680,
+    "timestampMs": 5320,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

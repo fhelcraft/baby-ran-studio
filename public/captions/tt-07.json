@@ -1,0 +1,66 @@
+[
+  {
+    "text": "Magtatawas",
+    "startMs": 0,
+    "endMs": 720,
+    "timestampMs": 360,
+    "confidence": null
+  },
+  {
+    "text": " daw",
+    "startMs": 760,
+    "endMs": 960,
+    "timestampMs": 860,
+    "confidence": null
+  },
+  {
+    "text": " siya,",
+    "startMs": 1000,
+    "endMs": 1600,
+    "timestampMs": 1300,
+    "confidence": null
+  },
+  {
+    "text": " para",
+    "startMs": 1680,
+    "endMs": 1840,
+    "timestampMs": 1760,
+    "confidence": null
+  },
+  {
+    "text": " malaman",
+    "startMs": 1920,
+    "endMs": 2480,
+    "timestampMs": 2200,
+    "confidence": null
+  },
+  {
+    "text": " kung",
+    "startMs": 2520,
+    "endMs": 2720,
+    "timestampMs": 2620,
+    "confidence": null
+  },
+  {
+    "text": " sino",
+    "startMs": 2800,
+    "endMs": 3040,
+    "timestampMs": 2920,
+    "confidence": null
+  },
+  {
+    "text": " ang",
+    "startMs": 3120,
+    "endMs": 3200,
+    "timestampMs": 3160,
+    "confidence": null
+  },
+  {
+    "text": " nagalit.",
+    "startMs": 3240,
+    "endMs": 4320,
+    "timestampMs": 3780,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

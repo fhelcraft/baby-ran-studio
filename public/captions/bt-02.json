@@ -1,0 +1,73 @@
+[
+  {
+    "text": "At",
+    "startMs": 0,
+    "endMs": 160,
+    "timestampMs": 80,
+    "confidence": null
+  },
+  {
+    "text": " bakit",
+    "startMs": 240,
+    "endMs": 560,
+    "timestampMs": 400,
+    "confidence": null
+  },
+  {
+    "text": " kailangan",
+    "startMs": 640,
+    "endMs": 1040,
+    "timestampMs": 840,
+    "confidence": null
+  },
+  {
+    "text": " ng",
+    "startMs": 1120,
+    "endMs": 1200,
+    "timestampMs": 1160,
+    "confidence": null
+  },
+  {
+    "text": " labindalawang",
+    "startMs": 1320,
+    "endMs": 1920,
+    "timestampMs": 1620,
+    "confidence": null
+  },
+  {
+    "text": " bilog",
+    "startMs": 2000,
+    "endMs": 2240,
+    "timestampMs": 2120,
+    "confidence": null
+  },
+  {
+    "text": " na",
+    "startMs": 2320,
+    "endMs": 2400,
+    "timestampMs": 2360,
+    "confidence": null
+  },
+  {
+    "text": " prutas",
+    "startMs": 2440,
+    "endMs": 2800,
+    "timestampMs": 2620,
+    "confidence": null
+  },
+  {
+    "text": " sa",
+    "startMs": 2840,
+    "endMs": 2880,
+    "timestampMs": 2860,
+    "confidence": null
+  },
+  {
+    "text": " mesa?",
+    "startMs": 2960,
+    "endMs": 4000,
+    "timestampMs": 3480,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

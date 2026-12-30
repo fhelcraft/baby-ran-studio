@@ -1,0 +1,66 @@
+[
+  {
+    "text": "Mas",
+    "startMs": 0,
+    "endMs": 240,
+    "timestampMs": 120,
+    "confidence": null
+  },
+  {
+    "text": " mahalaga",
+    "startMs": 320,
+    "endMs": 800,
+    "timestampMs": 560,
+    "confidence": null
+  },
+  {
+    "text": " ang",
+    "startMs": 880,
+    "endMs": 960,
+    "timestampMs": 920,
+    "confidence": null
+  },
+  {
+    "text": " isang",
+    "startMs": 1040,
+    "endMs": 1280,
+    "timestampMs": 1160,
+    "confidence": null
+  },
+  {
+    "text": " tinapos",
+    "startMs": 1360,
+    "endMs": 2000,
+    "timestampMs": 1680,
+    "confidence": null
+  },
+  {
+    "text": " kaysa",
+    "startMs": 2160,
+    "endMs": 2480,
+    "timestampMs": 2320,
+    "confidence": null
+  },
+  {
+    "text": " sa",
+    "startMs": 2560,
+    "endMs": 2640,
+    "timestampMs": 2600,
+    "confidence": null
+  },
+  {
+    "text": " limang",
+    "startMs": 2720,
+    "endMs": 2960,
+    "timestampMs": 2840,
+    "confidence": null
+  },
+  {
+    "text": " sinimulan.",
+    "startMs": 3040,
+    "endMs": 3920,
+    "timestampMs": 3480,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

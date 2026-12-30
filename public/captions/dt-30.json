@@ -1,0 +1,52 @@
+[
+  {
+    "text": "Isang",
+    "startMs": 0,
+    "endMs": 320,
+    "timestampMs": 160,
+    "confidence": null
+  },
+  {
+    "text": " pagkakataon",
+    "startMs": 400,
+    "endMs": 1040,
+    "timestampMs": 720,
+    "confidence": null
+  },
+  {
+    "text": " itong",
+    "startMs": 1120,
+    "endMs": 1600,
+    "timestampMs": 1360,
+    "confidence": null
+  },
+  {
+    "text": " minsan",
+    "startMs": 1680,
+    "endMs": 2080,
+    "timestampMs": 1880,
+    "confidence": null
+  },
+  {
+    "text": " mo",
+    "startMs": 2120,
+    "endMs": 2160,
+    "timestampMs": 2140,
+    "confidence": null
+  },
+  {
+    "text": " lang",
+    "startMs": 2240,
+    "endMs": 2400,
+    "timestampMs": 2320,
+    "confidence": null
+  },
+  {
+    "text": " mahahawakan.",
+    "startMs": 2520,
+    "endMs": 3840,
+    "timestampMs": 3180,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

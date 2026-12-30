@@ -1,0 +1,83 @@
+[
+  {
+    "text": "Aray",
+    "startMs": 0,
+    "endMs": 240,
+    "timestampMs": 120,
+    "confidence": null
+  },
+  {
+    "text": " ko",
+    "startMs": 320,
+    "endMs": 400,
+    "timestampMs": 360,
+    "confidence": null
+  },
+  {
+    "text": " po.",
+    "startMs": 560,
+    "endMs": 1120,
+    "timestampMs": 840,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Pangatlo.",
+    "startMs": 1160,
+    "endMs": 2080,
+    "timestampMs": 1620,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Papunta",
+    "startMs": 2133,
+    "endMs": 2400,
+    "timestampMs": 2267,
+    "confidence": null
+  },
+  {
+    "text": " na",
+    "startMs": 2480,
+    "endMs": 2560,
+    "timestampMs": 2520,
+    "confidence": null
+  },
+  {
+    "text": " ako.",
+    "startMs": 2640,
+    "endMs": 3360,
+    "timestampMs": 3000,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Nasa",
+    "startMs": 3400,
+    "endMs": 3680,
+    "timestampMs": 3540,
+    "confidence": null
+  },
+  {
+    "text": " kama",
+    "startMs": 3720,
+    "endMs": 4000,
+    "timestampMs": 3860,
+    "confidence": null
+  },
+  {
+    "text": " pa,",
+    "startMs": 4120,
+    "endMs": 4400,
+    "timestampMs": 4260,
+    "confidence": null
+  },
+  {
+    "text": " naka-kumot.",
+    "startMs": 4440,
+    "endMs": 5600,
+    "timestampMs": 5020,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

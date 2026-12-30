@@ -1,0 +1,60 @@
+[
+  {
+    "text": "Matandang",
+    "startMs": 0,
+    "endMs": 560,
+    "timestampMs": 280,
+    "confidence": null
+  },
+  {
+    "text": " espiritu",
+    "startMs": 680,
+    "endMs": 1200,
+    "timestampMs": 940,
+    "confidence": null
+  },
+  {
+    "text": " daw",
+    "startMs": 1240,
+    "endMs": 1360,
+    "timestampMs": 1300,
+    "confidence": null
+  },
+  {
+    "text": " ito.",
+    "startMs": 1440,
+    "endMs": 2320,
+    "timestampMs": 1880,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Nuno,",
+    "startMs": 2400,
+    "endMs": 3200,
+    "timestampMs": 2800,
+    "confidence": null
+  },
+  {
+    "text": " ibig",
+    "startMs": 3280,
+    "endMs": 3440,
+    "timestampMs": 3360,
+    "confidence": null
+  },
+  {
+    "text": " sabihin,",
+    "startMs": 3480,
+    "endMs": 4320,
+    "timestampMs": 3900,
+    "confidence": null
+  },
+  {
+    "text": " ninuno.",
+    "startMs": 4440,
+    "endMs": 5360,
+    "timestampMs": 4900,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

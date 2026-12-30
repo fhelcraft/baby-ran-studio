@@ -1,0 +1,81 @@
+[
+  {
+    "text": "Ikaw,",
+    "startMs": 0,
+    "endMs": 720,
+    "timestampMs": 360,
+    "confidence": null
+  },
+  {
+    "text": " naligaw",
+    "startMs": 800,
+    "endMs": 1120,
+    "timestampMs": 960,
+    "confidence": null
+  },
+  {
+    "text": " na",
+    "startMs": 1200,
+    "endMs": 1280,
+    "timestampMs": 1240,
+    "confidence": null
+  },
+  {
+    "text": " ba",
+    "startMs": 1320,
+    "endMs": 1360,
+    "timestampMs": 1340,
+    "confidence": null
+  },
+  {
+    "text": " ang",
+    "startMs": 1400,
+    "endMs": 1440,
+    "timestampMs": 1420,
+    "confidence": null
+  },
+  {
+    "text": " sukli",
+    "startMs": 1520,
+    "endMs": 1760,
+    "timestampMs": 1640,
+    "confidence": null
+  },
+  {
+    "text": " mo",
+    "startMs": 1840,
+    "endMs": 1920,
+    "timestampMs": 1880,
+    "confidence": null
+  },
+  {
+    "text": " sa",
+    "startMs": 2000,
+    "endMs": 2080,
+    "timestampMs": 2040,
+    "confidence": null
+  },
+  {
+    "text": " jeep?",
+    "startMs": 2120,
+    "endMs": 2720,
+    "timestampMs": 2420,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " I-comment",
+    "startMs": 2760,
+    "endMs": 3200,
+    "timestampMs": 2980,
+    "confidence": null
+  },
+  {
+    "text": " mo.",
+    "startMs": 3320,
+    "endMs": 3760,
+    "timestampMs": 3540,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

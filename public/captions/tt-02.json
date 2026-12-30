@@ -1,0 +1,59 @@
+[
+  {
+    "text": "Sinasabing",
+    "startMs": 0,
+    "endMs": 720,
+    "timestampMs": 360,
+    "confidence": null
+  },
+  {
+    "text": " may",
+    "startMs": 800,
+    "endMs": 880,
+    "timestampMs": 840,
+    "confidence": null
+  },
+  {
+    "text": " nakatira",
+    "startMs": 960,
+    "endMs": 1280,
+    "timestampMs": 1120,
+    "confidence": null
+  },
+  {
+    "text": " doon:",
+    "startMs": 1360,
+    "endMs": 2200,
+    "timestampMs": 1780,
+    "confidence": null
+  },
+  {
+    "text": " ang",
+    "startMs": 2240,
+    "endMs": 2400,
+    "timestampMs": 2320,
+    "confidence": null
+  },
+  {
+    "text": " nuno",
+    "startMs": 2480,
+    "endMs": 2800,
+    "timestampMs": 2640,
+    "confidence": null
+  },
+  {
+    "text": " sa",
+    "startMs": 2880,
+    "endMs": 2960,
+    "timestampMs": 2920,
+    "confidence": null
+  },
+  {
+    "text": " punso.",
+    "startMs": 3040,
+    "endMs": 4000,
+    "timestampMs": 3520,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

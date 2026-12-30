@@ -1,0 +1,87 @@
+[
+  {
+    "text": "Ginugugol",
+    "startMs": 0,
+    "endMs": 720,
+    "timestampMs": 360,
+    "confidence": null
+  },
+  {
+    "text": " natin",
+    "startMs": 760,
+    "endMs": 1040,
+    "timestampMs": 900,
+    "confidence": null
+  },
+  {
+    "text": " ang",
+    "startMs": 1080,
+    "endMs": 1120,
+    "timestampMs": 1100,
+    "confidence": null
+  },
+  {
+    "text": " mga",
+    "startMs": 1160,
+    "endMs": 1360,
+    "timestampMs": 1260,
+    "confidence": null
+  },
+  {
+    "text": " araw",
+    "startMs": 1440,
+    "endMs": 1920,
+    "timestampMs": 1680,
+    "confidence": null
+  },
+  {
+    "text": " para",
+    "startMs": 2040,
+    "endMs": 2160,
+    "timestampMs": 2100,
+    "confidence": null
+  },
+  {
+    "text": " mapahanga",
+    "startMs": 2280,
+    "endMs": 2800,
+    "timestampMs": 2540,
+    "confidence": null
+  },
+  {
+    "text": " ang",
+    "startMs": 2840,
+    "endMs": 2880,
+    "timestampMs": 2860,
+    "confidence": null
+  },
+  {
+    "text": " mga",
+    "startMs": 2960,
+    "endMs": 3120,
+    "timestampMs": 3040,
+    "confidence": null
+  },
+  {
+    "text": " taong",
+    "startMs": 3200,
+    "endMs": 3520,
+    "timestampMs": 3360,
+    "confidence": null
+  },
+  {
+    "text": " hindi",
+    "startMs": 3560,
+    "endMs": 3920,
+    "timestampMs": 3740,
+    "confidence": null
+  },
+  {
+    "text": " mananatili.",
+    "startMs": 4000,
+    "endMs": 5360,
+    "timestampMs": 4680,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

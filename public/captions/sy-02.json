@@ -1,0 +1,62 @@
+[
+  {
+    "text": "Una.",
+    "startMs": 0,
+    "endMs": 880,
+    "timestampMs": 440,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Ang",
+    "startMs": 1000,
+    "endMs": 1120,
+    "timestampMs": 1060,
+    "confidence": null
+  },
+  {
+    "text": " nguso.",
+    "startMs": 1160,
+    "endMs": 2000,
+    "timestampMs": 1580,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Hindi",
+    "startMs": 2040,
+    "endMs": 2320,
+    "timestampMs": 2180,
+    "confidence": null
+  },
+  {
+    "text": " 'yan",
+    "startMs": 2400,
+    "endMs": 2560,
+    "timestampMs": 2480,
+    "confidence": null
+  },
+  {
+    "text": " kiss.",
+    "startMs": 2640,
+    "endMs": 3320,
+    "timestampMs": 2980,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Turo",
+    "startMs": 3360,
+    "endMs": 3680,
+    "timestampMs": 3520,
+    "confidence": null
+  },
+  {
+    "text": " 'yan.",
+    "startMs": 3720,
+    "endMs": 4560,
+    "timestampMs": 4140,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

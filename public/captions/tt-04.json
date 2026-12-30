@@ -1,0 +1,66 @@
+[
+  {
+    "text": "Kapag",
+    "startMs": 0,
+    "endMs": 320,
+    "timestampMs": 160,
+    "confidence": null
+  },
+  {
+    "text": " naapakan",
+    "startMs": 400,
+    "endMs": 880,
+    "timestampMs": 640,
+    "confidence": null
+  },
+  {
+    "text": " mo",
+    "startMs": 960,
+    "endMs": 1040,
+    "timestampMs": 1000,
+    "confidence": null
+  },
+  {
+    "text": " ang",
+    "startMs": 1120,
+    "endMs": 1200,
+    "timestampMs": 1160,
+    "confidence": null
+  },
+  {
+    "text": " punso",
+    "startMs": 1320,
+    "endMs": 1600,
+    "timestampMs": 1460,
+    "confidence": null
+  },
+  {
+    "text": " niya,",
+    "startMs": 1640,
+    "endMs": 2160,
+    "timestampMs": 1900,
+    "confidence": null
+  },
+  {
+    "text": " magagalit",
+    "startMs": 2240,
+    "endMs": 2880,
+    "timestampMs": 2560,
+    "confidence": null
+  },
+  {
+    "text": " daw",
+    "startMs": 2920,
+    "endMs": 3120,
+    "timestampMs": 3020,
+    "confidence": null
+  },
+  {
+    "text": " siya.",
+    "startMs": 3160,
+    "endMs": 3680,
+    "timestampMs": 3420,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

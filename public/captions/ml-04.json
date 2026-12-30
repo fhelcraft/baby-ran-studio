@@ -1,0 +1,69 @@
+[
+  {
+    "text": "Pangalawa.",
+    "startMs": 0,
+    "endMs": 960,
+    "timestampMs": 480,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Kain",
+    "startMs": 1040,
+    "endMs": 1280,
+    "timestampMs": 1160,
+    "confidence": null
+  },
+  {
+    "text": " tayo!",
+    "startMs": 1320,
+    "endMs": 2040,
+    "timestampMs": 1680,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Hindi",
+    "startMs": 2080,
+    "endMs": 2320,
+    "timestampMs": 2200,
+    "confidence": null
+  },
+  {
+    "text": " 'yan",
+    "startMs": 2347,
+    "endMs": 2400,
+    "timestampMs": 2374,
+    "confidence": null
+  },
+  {
+    "text": " imbitasyon.",
+    "startMs": 2480,
+    "endMs": 3400,
+    "timestampMs": 2940,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Pagbati",
+    "startMs": 3440,
+    "endMs": 3840,
+    "timestampMs": 3640,
+    "confidence": null
+  },
+  {
+    "text": " lang",
+    "startMs": 3920,
+    "endMs": 4080,
+    "timestampMs": 4000,
+    "confidence": null
+  },
+  {
+    "text": " 'yan.",
+    "startMs": 4320,
+    "endMs": 4880,
+    "timestampMs": 4600,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

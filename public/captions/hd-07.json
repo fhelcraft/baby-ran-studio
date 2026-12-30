@@ -1,0 +1,46 @@
+[
+  {
+    "text": "Si",
+    "startMs": 0,
+    "endMs": 160,
+    "timestampMs": 80,
+    "confidence": null
+  },
+  {
+    "text": " Tonton,",
+    "startMs": 240,
+    "endMs": 1080,
+    "timestampMs": 660,
+    "confidence": null
+  },
+  {
+    "text": " mabagal.",
+    "startMs": 1280,
+    "endMs": 2560,
+    "timestampMs": 1920,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Pero",
+    "startMs": 2600,
+    "endMs": 2800,
+    "timestampMs": 2700,
+    "confidence": null
+  },
+  {
+    "text": " hindi",
+    "startMs": 2840,
+    "endMs": 3120,
+    "timestampMs": 2980,
+    "confidence": null
+  },
+  {
+    "text": " tumigil.",
+    "startMs": 3160,
+    "endMs": 4240,
+    "timestampMs": 3700,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

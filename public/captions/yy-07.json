@@ -1,0 +1,67 @@
+[
+  {
+    "text": "Kaya",
+    "startMs": 0,
+    "endMs": 240,
+    "timestampMs": 120,
+    "confidence": null
+  },
+  {
+    "text": " natutulog",
+    "startMs": 360,
+    "endMs": 880,
+    "timestampMs": 620,
+    "confidence": null
+  },
+  {
+    "text": " ang",
+    "startMs": 960,
+    "endMs": 1040,
+    "timestampMs": 1000,
+    "confidence": null
+  },
+  {
+    "text": " yo-yo.",
+    "startMs": 1120,
+    "endMs": 2000,
+    "timestampMs": 1560,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Umiikot",
+    "startMs": 2040,
+    "endMs": 2560,
+    "timestampMs": 2300,
+    "confidence": null
+  },
+  {
+    "text": " lang,",
+    "startMs": 2720,
+    "endMs": 3120,
+    "timestampMs": 2920,
+    "confidence": null
+  },
+  {
+    "text": " hindi",
+    "startMs": 3160,
+    "endMs": 3440,
+    "timestampMs": 3300,
+    "confidence": null
+  },
+  {
+    "text": " bumabalik",
+    "startMs": 3520,
+    "endMs": 3920,
+    "timestampMs": 3720,
+    "confidence": null
+  },
+  {
+    "text": " agad.",
+    "startMs": 4000,
+    "endMs": 5040,
+    "timestampMs": 4520,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

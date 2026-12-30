@@ -1,0 +1,73 @@
+[
+  {
+    "text": "May",
+    "startMs": 0,
+    "endMs": 240,
+    "timestampMs": 120,
+    "confidence": null
+  },
+  {
+    "text": " mga",
+    "startMs": 280,
+    "endMs": 480,
+    "timestampMs": 380,
+    "confidence": null
+  },
+  {
+    "text": " batang",
+    "startMs": 640,
+    "endMs": 880,
+    "timestampMs": 760,
+    "confidence": null
+  },
+  {
+    "text": " isisilang",
+    "startMs": 1080,
+    "endMs": 1680,
+    "timestampMs": 1380,
+    "confidence": null
+  },
+  {
+    "text": " na",
+    "startMs": 1760,
+    "endMs": 1840,
+    "timestampMs": 1800,
+    "confidence": null
+  },
+  {
+    "text": " hindi",
+    "startMs": 1880,
+    "endMs": 2240,
+    "timestampMs": 2060,
+    "confidence": null
+  },
+  {
+    "text": " malalaman",
+    "startMs": 2360,
+    "endMs": 2880,
+    "timestampMs": 2620,
+    "confidence": null
+  },
+  {
+    "text": " ang",
+    "startMs": 2960,
+    "endMs": 3040,
+    "timestampMs": 3000,
+    "confidence": null
+  },
+  {
+    "text": " pangalan",
+    "startMs": 3093,
+    "endMs": 3440,
+    "timestampMs": 3267,
+    "confidence": null
+  },
+  {
+    "text": " mo.",
+    "startMs": 3560,
+    "endMs": 4240,
+    "timestampMs": 3900,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

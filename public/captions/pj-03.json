@@ -1,0 +1,73 @@
+[
+  {
+    "text": "Pero",
+    "startMs": 0,
+    "endMs": 320,
+    "timestampMs": 160,
+    "confidence": null
+  },
+  {
+    "text": " utos",
+    "startMs": 520,
+    "endMs": 720,
+    "timestampMs": 620,
+    "confidence": null
+  },
+  {
+    "text": " 'yan",
+    "startMs": 747,
+    "endMs": 800,
+    "timestampMs": 774,
+    "confidence": null
+  },
+  {
+    "text": " sa",
+    "startMs": 880,
+    "endMs": 920,
+    "timestampMs": 900,
+    "confidence": null
+  },
+  {
+    "text": " kaibigan,",
+    "startMs": 960,
+    "endMs": 1920,
+    "timestampMs": 1440,
+    "confidence": null
+  },
+  {
+    "text": " kaya",
+    "startMs": 2000,
+    "endMs": 2160,
+    "timestampMs": 2080,
+    "confidence": null
+  },
+  {
+    "text": " dinadagdagan",
+    "startMs": 2320,
+    "endMs": 2960,
+    "timestampMs": 2640,
+    "confidence": null
+  },
+  {
+    "text": " natin",
+    "startMs": 3000,
+    "endMs": 3280,
+    "timestampMs": 3140,
+    "confidence": null
+  },
+  {
+    "text": " ng",
+    "startMs": 3400,
+    "endMs": 3520,
+    "timestampMs": 3460,
+    "confidence": null
+  },
+  {
+    "text": " po.",
+    "startMs": 3640,
+    "endMs": 4320,
+    "timestampMs": 3980,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

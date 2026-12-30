@@ -1,0 +1,75 @@
+[
+  {
+    "text": "Una.",
+    "startMs": 0,
+    "endMs": 880,
+    "timestampMs": 440,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Ang",
+    "startMs": 960,
+    "endMs": 1040,
+    "timestampMs": 1000,
+    "confidence": null
+  },
+  {
+    "text": " bilog",
+    "startMs": 1160,
+    "endMs": 1520,
+    "timestampMs": 1340,
+    "confidence": null
+  },
+  {
+    "text": " ay",
+    "startMs": 1600,
+    "endMs": 1680,
+    "timestampMs": 1640,
+    "confidence": null
+  },
+  {
+    "text": " hugis",
+    "startMs": 1760,
+    "endMs": 2160,
+    "timestampMs": 1960,
+    "confidence": null
+  },
+  {
+    "text": " ng",
+    "startMs": 2240,
+    "endMs": 2320,
+    "timestampMs": 2280,
+    "confidence": null
+  },
+  {
+    "text": " barya.",
+    "startMs": 2360,
+    "endMs": 3200,
+    "timestampMs": 2780,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Ibig",
+    "startMs": 3240,
+    "endMs": 3440,
+    "timestampMs": 3340,
+    "confidence": null
+  },
+  {
+    "text": " sabihin,",
+    "startMs": 3493,
+    "endMs": 4240,
+    "timestampMs": 3867,
+    "confidence": null
+  },
+  {
+    "text": " pera.",
+    "startMs": 4360,
+    "endMs": 5120,
+    "timestampMs": 4740,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

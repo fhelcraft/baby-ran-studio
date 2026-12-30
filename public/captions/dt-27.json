@@ -1,0 +1,87 @@
+[
+  {
+    "text": "O",
+    "startMs": 0,
+    "endMs": 160,
+    "timestampMs": 80,
+    "confidence": null
+  },
+  {
+    "text": " ginugol",
+    "startMs": 280,
+    "endMs": 640,
+    "timestampMs": 460,
+    "confidence": null
+  },
+  {
+    "text": " mo",
+    "startMs": 720,
+    "endMs": 800,
+    "timestampMs": 760,
+    "confidence": null
+  },
+  {
+    "text": " ang",
+    "startMs": 880,
+    "endMs": 960,
+    "timestampMs": 920,
+    "confidence": null
+  },
+  {
+    "text": " buhay",
+    "startMs": 1000,
+    "endMs": 1360,
+    "timestampMs": 1180,
+    "confidence": null
+  },
+  {
+    "text": " mo",
+    "startMs": 1520,
+    "endMs": 1680,
+    "timestampMs": 1600,
+    "confidence": null
+  },
+  {
+    "text": " para",
+    "startMs": 1800,
+    "endMs": 1920,
+    "timestampMs": 1860,
+    "confidence": null
+  },
+  {
+    "text": " maging",
+    "startMs": 2027,
+    "endMs": 2240,
+    "timestampMs": 2134,
+    "confidence": null
+  },
+  {
+    "text": " taong",
+    "startMs": 2320,
+    "endMs": 2560,
+    "timestampMs": 2440,
+    "confidence": null
+  },
+  {
+    "text": " gusto",
+    "startMs": 2640,
+    "endMs": 2800,
+    "timestampMs": 2720,
+    "confidence": null
+  },
+  {
+    "text": " ng",
+    "startMs": 2880,
+    "endMs": 2960,
+    "timestampMs": 2920,
+    "confidence": null
+  },
+  {
+    "text": " iba?",
+    "startMs": 3400,
+    "endMs": 3920,
+    "timestampMs": 3660,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

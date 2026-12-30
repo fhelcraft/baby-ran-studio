@@ -1,0 +1,46 @@
+[
+  {
+    "text": "Ikaw",
+    "startMs": 0,
+    "endMs": 320,
+    "timestampMs": 160,
+    "confidence": null
+  },
+  {
+    "text": " 'to,",
+    "startMs": 360,
+    "endMs": 800,
+    "timestampMs": 580,
+    "confidence": null
+  },
+  {
+    "text": " matapang.",
+    "startMs": 960,
+    "endMs": 2000,
+    "timestampMs": 1480,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Si",
+    "startMs": 2080,
+    "endMs": 2240,
+    "timestampMs": 2160,
+    "confidence": null
+  },
+  {
+    "text": " Tonton,",
+    "startMs": 2280,
+    "endMs": 3040,
+    "timestampMs": 2660,
+    "confidence": null
+  },
+  {
+    "text": " matiyaga.",
+    "startMs": 3160,
+    "endMs": 4160,
+    "timestampMs": 3660,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

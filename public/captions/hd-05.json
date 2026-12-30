@@ -1,0 +1,60 @@
+[
+  {
+    "text": "Si",
+    "startMs": 0,
+    "endMs": 160,
+    "timestampMs": 80,
+    "confidence": null
+  },
+  {
+    "text": " Jepoy,",
+    "startMs": 240,
+    "endMs": 1120,
+    "timestampMs": 680,
+    "confidence": null
+  },
+  {
+    "text": " dalawang",
+    "startMs": 1200,
+    "endMs": 1600,
+    "timestampMs": 1400,
+    "confidence": null
+  },
+  {
+    "text": " baitang",
+    "startMs": 1680,
+    "endMs": 2160,
+    "timestampMs": 1920,
+    "confidence": null
+  },
+  {
+    "text": " bawat",
+    "startMs": 2320,
+    "endMs": 2640,
+    "timestampMs": 2480,
+    "confidence": null
+  },
+  {
+    "text": " hakbang.",
+    "startMs": 2720,
+    "endMs": 3680,
+    "timestampMs": 3200,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Tapos,",
+    "startMs": 3760,
+    "endMs": 4480,
+    "timestampMs": 4120,
+    "confidence": null
+  },
+  {
+    "text": " nainip.",
+    "startMs": 4560,
+    "endMs": 5520,
+    "timestampMs": 5040,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

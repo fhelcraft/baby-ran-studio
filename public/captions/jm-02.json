@@ -1,0 +1,54 @@
+[
+  {
+    "text": "Pre,",
+    "startMs": 0,
+    "endMs": 560,
+    "timestampMs": 280,
+    "confidence": null
+  },
+  {
+    "text": " tingnan",
+    "startMs": 640,
+    "endMs": 960,
+    "timestampMs": 800,
+    "confidence": null
+  },
+  {
+    "text": " mo!",
+    "startMs": 1080,
+    "endMs": 1520,
+    "timestampMs": 1300,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Bagong-bago!",
+    "startMs": 1600,
+    "endMs": 2880,
+    "timestampMs": 2240,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Walang",
+    "startMs": 2960,
+    "endMs": 3360,
+    "timestampMs": 3160,
+    "confidence": null
+  },
+  {
+    "text": " makakahabol",
+    "startMs": 3480,
+    "endMs": 4080,
+    "timestampMs": 3780,
+    "confidence": null
+  },
+  {
+    "text": " dito!",
+    "startMs": 4160,
+    "endMs": 4960,
+    "timestampMs": 4560,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

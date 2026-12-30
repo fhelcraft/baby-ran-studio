@@ -1,0 +1,66 @@
+[
+  {
+    "text": "Habang",
+    "startMs": 0,
+    "endMs": 320,
+    "timestampMs": 160,
+    "confidence": null
+  },
+  {
+    "text": " may",
+    "startMs": 400,
+    "endMs": 480,
+    "timestampMs": 440,
+    "confidence": null
+  },
+  {
+    "text": " pangarap",
+    "startMs": 560,
+    "endMs": 960,
+    "timestampMs": 760,
+    "confidence": null
+  },
+  {
+    "text": " ka",
+    "startMs": 1040,
+    "endMs": 1120,
+    "timestampMs": 1080,
+    "confidence": null
+  },
+  {
+    "text": " pang",
+    "startMs": 1173,
+    "endMs": 1280,
+    "timestampMs": 1227,
+    "confidence": null
+  },
+  {
+    "text": " gustong",
+    "startMs": 1320,
+    "endMs": 1600,
+    "timestampMs": 1460,
+    "confidence": null
+  },
+  {
+    "text": " abutin,",
+    "startMs": 1680,
+    "endMs": 2640,
+    "timestampMs": 2160,
+    "confidence": null
+  },
+  {
+    "text": " subukan",
+    "startMs": 2720,
+    "endMs": 3200,
+    "timestampMs": 2960,
+    "confidence": null
+  },
+  {
+    "text": " mo.",
+    "startMs": 3360,
+    "endMs": 4000,
+    "timestampMs": 3680,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

@@ -1,0 +1,59 @@
+[
+  {
+    "text": "Hindi",
+    "startMs": 0,
+    "endMs": 320,
+    "timestampMs": 160,
+    "confidence": null
+  },
+  {
+    "text": " habambuhay",
+    "startMs": 440,
+    "endMs": 1040,
+    "timestampMs": 740,
+    "confidence": null
+  },
+  {
+    "text": " nandito",
+    "startMs": 1120,
+    "endMs": 1680,
+    "timestampMs": 1400,
+    "confidence": null
+  },
+  {
+    "text": " ang",
+    "startMs": 1720,
+    "endMs": 1760,
+    "timestampMs": 1740,
+    "confidence": null
+  },
+  {
+    "text": " mga",
+    "startMs": 1840,
+    "endMs": 2000,
+    "timestampMs": 1920,
+    "confidence": null
+  },
+  {
+    "text": " taong",
+    "startMs": 2120,
+    "endMs": 2400,
+    "timestampMs": 2260,
+    "confidence": null
+  },
+  {
+    "text": " mahal",
+    "startMs": 2480,
+    "endMs": 2640,
+    "timestampMs": 2560,
+    "confidence": null
+  },
+  {
+    "text": " mo.",
+    "startMs": 2720,
+    "endMs": 3440,
+    "timestampMs": 3080,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

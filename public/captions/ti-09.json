@@ -1,0 +1,95 @@
+[
+  {
+    "text": "Ganyan",
+    "startMs": 0,
+    "endMs": 400,
+    "timestampMs": 200,
+    "confidence": null
+  },
+  {
+    "text": " din",
+    "startMs": 480,
+    "endMs": 640,
+    "timestampMs": 560,
+    "confidence": null
+  },
+  {
+    "text": " sa",
+    "startMs": 720,
+    "endMs": 800,
+    "timestampMs": 760,
+    "confidence": null
+  },
+  {
+    "text": " tunay",
+    "startMs": 840,
+    "endMs": 1080,
+    "timestampMs": 960,
+    "confidence": null
+  },
+  {
+    "text": " na",
+    "startMs": 1120,
+    "endMs": 1200,
+    "timestampMs": 1160,
+    "confidence": null
+  },
+  {
+    "text": " buhay.",
+    "startMs": 1240,
+    "endMs": 2160,
+    "timestampMs": 1700,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Sa",
+    "startMs": 2200,
+    "endMs": 2240,
+    "timestampMs": 2220,
+    "confidence": null
+  },
+  {
+    "text": " negosyo,",
+    "startMs": 2320,
+    "endMs": 3200,
+    "timestampMs": 2760,
+    "confidence": null
+  },
+  {
+    "text": " sa",
+    "startMs": 3280,
+    "endMs": 3360,
+    "timestampMs": 3320,
+    "confidence": null
+  },
+  {
+    "text": " pag-aaral,",
+    "startMs": 3440,
+    "endMs": 4480,
+    "timestampMs": 3960,
+    "confidence": null
+  },
+  {
+    "text": " sa",
+    "startMs": 4560,
+    "endMs": 4640,
+    "timestampMs": 4600,
+    "confidence": null
+  },
+  {
+    "text": " pangarap",
+    "startMs": 4720,
+    "endMs": 5120,
+    "timestampMs": 4920,
+    "confidence": null
+  },
+  {
+    "text": " mo.",
+    "startMs": 5240,
+    "endMs": 5840,
+    "timestampMs": 5540,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

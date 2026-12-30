@@ -1,0 +1,46 @@
+[
+  {
+    "text": "Minsan,",
+    "startMs": 0,
+    "endMs": 800,
+    "timestampMs": 400,
+    "confidence": null
+  },
+  {
+    "text": " may",
+    "startMs": 920,
+    "endMs": 1040,
+    "timestampMs": 980,
+    "confidence": null
+  },
+  {
+    "text": " alay",
+    "startMs": 1160,
+    "endMs": 1360,
+    "timestampMs": 1260,
+    "confidence": null
+  },
+  {
+    "text": " pa.",
+    "startMs": 1440,
+    "endMs": 2240,
+    "timestampMs": 1840,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Puting",
+    "startMs": 2280,
+    "endMs": 2560,
+    "timestampMs": 2420,
+    "confidence": null
+  },
+  {
+    "text": " manok.",
+    "startMs": 2680,
+    "endMs": 3600,
+    "timestampMs": 3140,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

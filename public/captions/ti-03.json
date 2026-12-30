@@ -1,0 +1,53 @@
+[
+  {
+    "text": "Si",
+    "startMs": 0,
+    "endMs": 80,
+    "timestampMs": 40,
+    "confidence": null
+  },
+  {
+    "text": " Jepoy,",
+    "startMs": 240,
+    "endMs": 1040,
+    "timestampMs": 640,
+    "confidence": null
+  },
+  {
+    "text": " matatakutin.",
+    "startMs": 1120,
+    "endMs": 2560,
+    "timestampMs": 1840,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Si",
+    "startMs": 2640,
+    "endMs": 2800,
+    "timestampMs": 2720,
+    "confidence": null
+  },
+  {
+    "text": " Tol,",
+    "startMs": 2840,
+    "endMs": 3440,
+    "timestampMs": 3140,
+    "confidence": null
+  },
+  {
+    "text": " puro",
+    "startMs": 3520,
+    "endMs": 3840,
+    "timestampMs": 3680,
+    "confidence": null
+  },
+  {
+    "text": " plano.",
+    "startMs": 3920,
+    "endMs": 4880,
+    "timestampMs": 4400,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

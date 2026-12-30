@@ -1,0 +1,82 @@
+[
+  {
+    "text": "Si",
+    "startMs": 0,
+    "endMs": 160,
+    "timestampMs": 80,
+    "confidence": null
+  },
+  {
+    "text": " Tonton,",
+    "startMs": 240,
+    "endMs": 1120,
+    "timestampMs": 680,
+    "confidence": null
+  },
+  {
+    "text": " may",
+    "startMs": 1200,
+    "endMs": 1360,
+    "timestampMs": 1280,
+    "confidence": null
+  },
+  {
+    "text": " hawak",
+    "startMs": 1400,
+    "endMs": 1680,
+    "timestampMs": 1540,
+    "confidence": null
+  },
+  {
+    "text": " na",
+    "startMs": 1760,
+    "endMs": 1840,
+    "timestampMs": 1800,
+    "confidence": null
+  },
+  {
+    "text": " kawayan.",
+    "startMs": 1973,
+    "endMs": 2880,
+    "timestampMs": 2427,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Isang",
+    "startMs": 3000,
+    "endMs": 3200,
+    "timestampMs": 3100,
+    "confidence": null
+  },
+  {
+    "text": " hakbang.",
+    "startMs": 3240,
+    "endMs": 4160,
+    "timestampMs": 3700,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Tapos",
+    "startMs": 4280,
+    "endMs": 4560,
+    "timestampMs": 4420,
+    "confidence": null
+  },
+  {
+    "text": " isa",
+    "startMs": 4680,
+    "endMs": 4800,
+    "timestampMs": 4740,
+    "confidence": null
+  },
+  {
+    "text": " pa.",
+    "startMs": 4920,
+    "endMs": 5520,
+    "timestampMs": 5220,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

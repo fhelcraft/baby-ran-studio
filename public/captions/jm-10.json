@@ -1,0 +1,76 @@
+[
+  {
+    "text": "Gabi.",
+    "startMs": 0,
+    "endMs": 720,
+    "timestampMs": 360,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Tahimik",
+    "startMs": 960,
+    "endMs": 1440,
+    "timestampMs": 1200,
+    "confidence": null
+  },
+  {
+    "text": " ang",
+    "startMs": 1520,
+    "endMs": 1600,
+    "timestampMs": 1560,
+    "confidence": null
+  },
+  {
+    "text": " kalsada.",
+    "startMs": 1680,
+    "endMs": 2440,
+    "timestampMs": 2060,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Dumating",
+    "startMs": 2640,
+    "endMs": 3040,
+    "timestampMs": 2840,
+    "confidence": null
+  },
+  {
+    "text": " si",
+    "startMs": 3080,
+    "endMs": 3120,
+    "timestampMs": 3100,
+    "confidence": null
+  },
+  {
+    "text": " Jomar.",
+    "startMs": 3200,
+    "endMs": 3880,
+    "timestampMs": 3540,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Umuugong",
+    "startMs": 4080,
+    "endMs": 4720,
+    "timestampMs": 4400,
+    "confidence": null
+  },
+  {
+    "text": " ang",
+    "startMs": 4800,
+    "endMs": 4880,
+    "timestampMs": 4840,
+    "confidence": null
+  },
+  {
+    "text": " makina.",
+    "startMs": 5000,
+    "endMs": 5520,
+    "timestampMs": 5260,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "text": "Pangatlo.",
+    "startMs": 0,
+    "endMs": 640,
+    "timestampMs": 320,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Ang",
+    "startMs": 1040,
+    "endMs": 1280,
+    "timestampMs": 1160,
+    "confidence": null
+  },
+  {
+    "text": " \"psst\".",
+    "startMs": 1520,
+    "endMs": 2000,
+    "timestampMs": 1760,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Sutsot",
+    "startMs": 2480,
+    "endMs": 3040,
+    "timestampMs": 2760,
+    "confidence": null
+  },
+  {
+    "text": " ang",
+    "startMs": 3120,
+    "endMs": 3200,
+    "timestampMs": 3160,
+    "confidence": null
+  },
+  {
+    "text": " tawag",
+    "startMs": 3240,
+    "endMs": 3520,
+    "timestampMs": 3380,
+    "confidence": null
+  },
+  {
+    "text": " diyan.",
+    "startMs": 3560,
+    "endMs": 4080,
+    "timestampMs": 3820,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

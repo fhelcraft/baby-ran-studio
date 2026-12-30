@@ -1,0 +1,52 @@
+[
+  {
+    "text": "Labindalawa,",
+    "startMs": 0,
+    "endMs": 1360,
+    "timestampMs": 680,
+    "confidence": null
+  },
+  {
+    "text": " para",
+    "startMs": 1520,
+    "endMs": 1680,
+    "timestampMs": 1600,
+    "confidence": null
+  },
+  {
+    "text": " sa",
+    "startMs": 1760,
+    "endMs": 1840,
+    "timestampMs": 1800,
+    "confidence": null
+  },
+  {
+    "text": " labindalawang",
+    "startMs": 1960,
+    "endMs": 2560,
+    "timestampMs": 2260,
+    "confidence": null
+  },
+  {
+    "text": " buwan",
+    "startMs": 2640,
+    "endMs": 2800,
+    "timestampMs": 2720,
+    "confidence": null
+  },
+  {
+    "text": " ng",
+    "startMs": 2880,
+    "endMs": 3040,
+    "timestampMs": 2960,
+    "confidence": null
+  },
+  {
+    "text": " taon.",
+    "startMs": 3120,
+    "endMs": 4000,
+    "timestampMs": 3560,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

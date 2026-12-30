@@ -1,0 +1,81 @@
+[
+  {
+    "text": "Pangalawa.",
+    "startMs": 0,
+    "endMs": 1120,
+    "timestampMs": 560,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Ang",
+    "startMs": 1200,
+    "endMs": 1360,
+    "timestampMs": 1280,
+    "confidence": null
+  },
+  {
+    "text": " ingay",
+    "startMs": 1440,
+    "endMs": 1760,
+    "timestampMs": 1600,
+    "confidence": null
+  },
+  {
+    "text": " ng",
+    "startMs": 1840,
+    "endMs": 1920,
+    "timestampMs": 1880,
+    "confidence": null
+  },
+  {
+    "text": " torotot",
+    "startMs": 2040,
+    "endMs": 2400,
+    "timestampMs": 2220,
+    "confidence": null
+  },
+  {
+    "text": " at",
+    "startMs": 2480,
+    "endMs": 2560,
+    "timestampMs": 2520,
+    "confidence": null
+  },
+  {
+    "text": " kaldero,",
+    "startMs": 2680,
+    "endMs": 3600,
+    "timestampMs": 3140,
+    "confidence": null
+  },
+  {
+    "text": " panakot",
+    "startMs": 3680,
+    "endMs": 4000,
+    "timestampMs": 3840,
+    "confidence": null
+  },
+  {
+    "text": " daw",
+    "startMs": 4080,
+    "endMs": 4160,
+    "timestampMs": 4120,
+    "confidence": null
+  },
+  {
+    "text": " sa",
+    "startMs": 4240,
+    "endMs": 4320,
+    "timestampMs": 4280,
+    "confidence": null
+  },
+  {
+    "text": " malas.",
+    "startMs": 4400,
+    "endMs": 5440,
+    "timestampMs": 4920,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "text": "Kasi",
+    "startMs": 0,
+    "endMs": 320,
+    "timestampMs": 160,
+    "confidence": null
+  },
+  {
+    "text": " para",
+    "startMs": 480,
+    "endMs": 720,
+    "timestampMs": 600,
+    "confidence": null
+  },
+  {
+    "text": " sa",
+    "startMs": 800,
+    "endMs": 880,
+    "timestampMs": 840,
+    "confidence": null
+  },
+  {
+    "text": " marami,",
+    "startMs": 1013,
+    "endMs": 1680,
+    "timestampMs": 1347,
+    "confidence": null
+  },
+  {
+    "text": " bastos",
+    "startMs": 1760,
+    "endMs": 2160,
+    "timestampMs": 1960,
+    "confidence": null
+  },
+  {
+    "text": " daw",
+    "startMs": 2240,
+    "endMs": 2400,
+    "timestampMs": 2320,
+    "confidence": null
+  },
+  {
+    "text": " ang",
+    "startMs": 2440,
+    "endMs": 2480,
+    "timestampMs": 2460,
+    "confidence": null
+  },
+  {
+    "text": " magturo",
+    "startMs": 2600,
+    "endMs": 3040,
+    "timestampMs": 2820,
+    "confidence": null
+  },
+  {
+    "text": " gamit",
+    "startMs": 3160,
+    "endMs": 3360,
+    "timestampMs": 3260,
+    "confidence": null
+  },
+  {
+    "text": " ang",
+    "startMs": 3440,
+    "endMs": 3520,
+    "timestampMs": 3480,
+    "confidence": null
+  },
+  {
+    "text": " daliri.",
+    "startMs": 3640,
+    "endMs": 4560,
+    "timestampMs": 4100,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

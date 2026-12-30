@@ -1,0 +1,66 @@
+[
+  {
+    "text": "Tapos",
+    "startMs": 0,
+    "endMs": 480,
+    "timestampMs": 240,
+    "confidence": null
+  },
+  {
+    "text": " babalik",
+    "startMs": 560,
+    "endMs": 960,
+    "timestampMs": 760,
+    "confidence": null
+  },
+  {
+    "text": " sila",
+    "startMs": 1040,
+    "endMs": 1200,
+    "timestampMs": 1120,
+    "confidence": null
+  },
+  {
+    "text": " sa",
+    "startMs": 1280,
+    "endMs": 1360,
+    "timestampMs": 1320,
+    "confidence": null
+  },
+  {
+    "text": " punso",
+    "startMs": 1440,
+    "endMs": 1920,
+    "timestampMs": 1680,
+    "confidence": null
+  },
+  {
+    "text": " para",
+    "startMs": 2080,
+    "endMs": 2240,
+    "timestampMs": 2160,
+    "confidence": null
+  },
+  {
+    "text": " humingi",
+    "startMs": 2320,
+    "endMs": 2680,
+    "timestampMs": 2500,
+    "confidence": null
+  },
+  {
+    "text": " ng",
+    "startMs": 2720,
+    "endMs": 2880,
+    "timestampMs": 2800,
+    "confidence": null
+  },
+  {
+    "text": " tawad.",
+    "startMs": 2920,
+    "endMs": 3920,
+    "timestampMs": 3420,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

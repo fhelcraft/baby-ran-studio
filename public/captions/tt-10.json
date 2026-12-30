@@ -1,0 +1,66 @@
+[
+  {
+    "text": "Ang",
+    "startMs": 0,
+    "endMs": 160,
+    "timestampMs": 80,
+    "confidence": null
+  },
+  {
+    "text": " buong",
+    "startMs": 240,
+    "endMs": 480,
+    "timestampMs": 360,
+    "confidence": null
+  },
+  {
+    "text": " linya",
+    "startMs": 600,
+    "endMs": 800,
+    "timestampMs": 700,
+    "confidence": null
+  },
+  {
+    "text": " pala:",
+    "startMs": 880,
+    "endMs": 1640,
+    "timestampMs": 1260,
+    "confidence": null
+  },
+  {
+    "text": " tabi-tabi",
+    "startMs": 1680,
+    "endMs": 2240,
+    "timestampMs": 1960,
+    "confidence": null
+  },
+  {
+    "text": " po,",
+    "startMs": 2480,
+    "endMs": 2747,
+    "timestampMs": 2614,
+    "confidence": null
+  },
+  {
+    "text": " baka",
+    "startMs": 2773,
+    "endMs": 3040,
+    "timestampMs": 2907,
+    "confidence": null
+  },
+  {
+    "text": " kayo",
+    "startMs": 3120,
+    "endMs": 3280,
+    "timestampMs": 3200,
+    "confidence": null
+  },
+  {
+    "text": " mabunggo.",
+    "startMs": 3333,
+    "endMs": 4480,
+    "timestampMs": 3907,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

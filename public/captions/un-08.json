@@ -1,0 +1,74 @@
+[
+  {
+    "text": "Ngayong",
+    "startMs": 0,
+    "endMs": 320,
+    "timestampMs": 160,
+    "confidence": null
+  },
+  {
+    "text": " gabi,",
+    "startMs": 427,
+    "endMs": 960,
+    "timestampMs": 694,
+    "confidence": null
+  },
+  {
+    "text": " tol,",
+    "startMs": 1120,
+    "endMs": 1600,
+    "timestampMs": 1360,
+    "confidence": null
+  },
+  {
+    "text": " dadaan",
+    "startMs": 1640,
+    "endMs": 2000,
+    "timestampMs": 1820,
+    "confidence": null
+  },
+  {
+    "text": " ako.",
+    "startMs": 2160,
+    "endMs": 2400,
+    "timestampMs": 2280,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Hindi",
+    "startMs": 2800,
+    "endMs": 3120,
+    "timestampMs": 2960,
+    "confidence": null
+  },
+  {
+    "text": " na",
+    "startMs": 3200,
+    "endMs": 3280,
+    "timestampMs": 3240,
+    "confidence": null
+  },
+  {
+    "text": " 'ko",
+    "startMs": 3333,
+    "endMs": 3440,
+    "timestampMs": 3387,
+    "confidence": null
+  },
+  {
+    "text": " mahuhuli",
+    "startMs": 3560,
+    "endMs": 3920,
+    "timestampMs": 3740,
+    "confidence": null
+  },
+  {
+    "text": " niyan.",
+    "startMs": 4000,
+    "endMs": 4640,
+    "timestampMs": 4320,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

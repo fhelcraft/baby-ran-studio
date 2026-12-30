@@ -1,0 +1,97 @@
+[
+  {
+    "text": "Pre,",
+    "startMs": 0,
+    "endMs": 640,
+    "timestampMs": 320,
+    "confidence": null
+  },
+  {
+    "text": " sorry",
+    "startMs": 800,
+    "endMs": 1120,
+    "timestampMs": 960,
+    "confidence": null
+  },
+  {
+    "text": " ha.",
+    "startMs": 1200,
+    "endMs": 1440,
+    "timestampMs": 1320,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Binenta",
+    "startMs": 1920,
+    "endMs": 2320,
+    "timestampMs": 2120,
+    "confidence": null
+  },
+  {
+    "text": " ko",
+    "startMs": 2360,
+    "endMs": 2400,
+    "timestampMs": 2380,
+    "confidence": null
+  },
+  {
+    "text": " na",
+    "startMs": 2440,
+    "endMs": 2480,
+    "timestampMs": 2460,
+    "confidence": null
+  },
+  {
+    "text": " 'yung",
+    "startMs": 2520,
+    "endMs": 2640,
+    "timestampMs": 2580,
+    "confidence": null
+  },
+  {
+    "text": " NMAX.",
+    "startMs": 2760,
+    "endMs": 3440,
+    "timestampMs": 3100,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Naka-kotse",
+    "startMs": 3600,
+    "endMs": 4160,
+    "timestampMs": 3880,
+    "confidence": null
+  },
+  {
+    "text": " na",
+    "startMs": 4240,
+    "endMs": 4320,
+    "timestampMs": 4280,
+    "confidence": null
+  },
+  {
+    "text": " ako.",
+    "startMs": 4480,
+    "endMs": 4800,
+    "timestampMs": 4640,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Naka-aircon",
+    "startMs": 4960,
+    "endMs": 5680,
+    "timestampMs": 5320,
+    "confidence": null
+  },
+  {
+    "text": " pa.",
+    "startMs": 5760,
+    "endMs": 6320,
+    "timestampMs": 6040,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

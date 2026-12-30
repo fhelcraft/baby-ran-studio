@@ -1,0 +1,66 @@
+[
+  {
+    "text": "Kaya",
+    "startMs": 0,
+    "endMs": 240,
+    "timestampMs": 120,
+    "confidence": null
+  },
+  {
+    "text": " habang",
+    "startMs": 320,
+    "endMs": 640,
+    "timestampMs": 480,
+    "confidence": null
+  },
+  {
+    "text": " may",
+    "startMs": 720,
+    "endMs": 800,
+    "timestampMs": 760,
+    "confidence": null
+  },
+  {
+    "text": " pagkakataon",
+    "startMs": 880,
+    "endMs": 1520,
+    "timestampMs": 1200,
+    "confidence": null
+  },
+  {
+    "text": " ka",
+    "startMs": 1600,
+    "endMs": 1680,
+    "timestampMs": 1640,
+    "confidence": null
+  },
+  {
+    "text": " pang",
+    "startMs": 1720,
+    "endMs": 1840,
+    "timestampMs": 1780,
+    "confidence": null
+  },
+  {
+    "text": " magmahal,",
+    "startMs": 1920,
+    "endMs": 2880,
+    "timestampMs": 2400,
+    "confidence": null
+  },
+  {
+    "text": " magmahal",
+    "startMs": 2960,
+    "endMs": 3360,
+    "timestampMs": 3160,
+    "confidence": null
+  },
+  {
+    "text": " ka.",
+    "startMs": 3440,
+    "endMs": 4240,
+    "timestampMs": 3840,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

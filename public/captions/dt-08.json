@@ -1,0 +1,80 @@
+[
+  {
+    "text": "Ang",
+    "startMs": 0,
+    "endMs": 160,
+    "timestampMs": 80,
+    "confidence": null
+  },
+  {
+    "text": " mga",
+    "startMs": 200,
+    "endMs": 400,
+    "timestampMs": 300,
+    "confidence": null
+  },
+  {
+    "text": " taong",
+    "startMs": 480,
+    "endMs": 720,
+    "timestampMs": 600,
+    "confidence": null
+  },
+  {
+    "text": " takot",
+    "startMs": 800,
+    "endMs": 1040,
+    "timestampMs": 920,
+    "confidence": null
+  },
+  {
+    "text": " kang",
+    "startMs": 1120,
+    "endMs": 1280,
+    "timestampMs": 1200,
+    "confidence": null
+  },
+  {
+    "text": " husgahan,",
+    "startMs": 1400,
+    "endMs": 2320,
+    "timestampMs": 1860,
+    "confidence": null
+  },
+  {
+    "text": " bahagi",
+    "startMs": 2400,
+    "endMs": 2800,
+    "timestampMs": 2600,
+    "confidence": null
+  },
+  {
+    "text": " na",
+    "startMs": 2880,
+    "endMs": 2960,
+    "timestampMs": 2920,
+    "confidence": null
+  },
+  {
+    "text": " lang",
+    "startMs": 3040,
+    "endMs": 3120,
+    "timestampMs": 3080,
+    "confidence": null
+  },
+  {
+    "text": " ng",
+    "startMs": 3200,
+    "endMs": 3280,
+    "timestampMs": 3240,
+    "confidence": null
+  },
+  {
+    "text": " nakaraan.",
+    "startMs": 3360,
+    "endMs": 4480,
+    "timestampMs": 3920,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

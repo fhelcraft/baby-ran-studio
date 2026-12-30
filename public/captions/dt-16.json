@@ -1,0 +1,54 @@
+[
+  {
+    "text": "Takot",
+    "startMs": 0,
+    "endMs": 320,
+    "timestampMs": 160,
+    "confidence": null
+  },
+  {
+    "text": " magkamali.",
+    "startMs": 400,
+    "endMs": 1600,
+    "timestampMs": 1000,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Takot",
+    "startMs": 1680,
+    "endMs": 2000,
+    "timestampMs": 1840,
+    "confidence": null
+  },
+  {
+    "text": " mapahiya.",
+    "startMs": 2080,
+    "endMs": 3120,
+    "timestampMs": 2600,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Takot",
+    "startMs": 3200,
+    "endMs": 3520,
+    "timestampMs": 3360,
+    "confidence": null
+  },
+  {
+    "text": " magsimula",
+    "startMs": 3600,
+    "endMs": 4080,
+    "timestampMs": 3840,
+    "confidence": null
+  },
+  {
+    "text": " ulit.",
+    "startMs": 4160,
+    "endMs": 5040,
+    "timestampMs": 4600,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]
