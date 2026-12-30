@@ -1,0 +1,73 @@
+---
+import "../styles/global.css";
+import ActiveJob from "../components/ActiveJob";
+import { Toaster } from "../components/ui/sonner";
+import { setUiLang, t } from "../lib/i18n";
+import { readSettings } from "../server/store";
+
+interface Props {
+  title: string;
+  current: "create" | "pictures" | "library" | "cast" | "settings" | "job";
+}
+const { title, current } = Astro.props;
+const lang = readSettings().uiLang;
+setUiLang(lang);
+// The wordmark is the page name from Settings: last word in the accent colour.
+const words = readSettings().handle.trim().split(/\s+/);
+const tail = words.length > 1 ? words.pop() : "";
+const head = words.join(" ");
+const nav = [
+  { id: "create", href: "/", label: t("Gumawa") },
+  { id: "pictures", href: "/larawan", label: t("Larawan") },
+  { id: "library", href: "/library", label: t("Library") },
+  { id: "cast", href: "/tauhan", label: t("Tauhan") },
+  { id: "settings", href: "/settings", label: t("Settings") },
+];
+---
+
+<!doctype html>
+<html lang={lang} class="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="/api/logo" />
+    <title>{title} · Studio</title>
+  </head>
+  <body class="min-h-dvh">
+    <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-md focus:bg-primary focus:px-3 focus:py-2 focus:text-primary-foreground">{t("Lumaktaw sa nilalaman")}</a>
+    <div class="mx-auto flex min-h-dvh w-full max-w-[1400px] flex-col lg:flex-row">
+      <header class="flex shrink-0 flex-wrap items-center gap-x-2 gap-y-2.5 border-b border-border px-5 py-3 lg:sticky lg:top-0 lg:h-dvh lg:w-64 lg:flex-col lg:flex-nowrap lg:items-stretch lg:gap-8 lg:border-b-0 lg:border-r lg:px-5 lg:py-7">
+        <a href="/" class="flex items-center gap-3 rounded-lg outline-none focus-visible:ring-2 focus-visible:ring-ring">
+          <img data-studio-logo src="/api/logo" alt="" width="44" height="44" class="size-11 rounded-full border border-border" />
+          <span class="leading-none">
+            <span data-studio-brand class="display block whitespace-nowrap text-[22px] text-foreground">{head} <span class="text-primary">{tail}</span></span>
+            <span class="eyebrow mt-1 block">Studio</span>
+          </span>
+        </a>
+        <nav aria-label={t("Pangunahing menu")} class="-mx-1 flex w-[calc(100%+0.5rem)] gap-0.5 overflow-x-auto px-1 py-0.5 sm:mx-0 sm:ml-auto sm:w-auto sm:gap-1 sm:overflow-visible sm:p-0 lg:ml-0 lg:flex-col">
+          {
+            nav.map((n) => (
+              <a
+                href={n.href}
+                aria-current={current === n.id ? "page" : undefined}
+                class:list={[
+                  "whitespace-nowrap rounded-lg px-2 py-2 text-[13px] font-semibold outline-none transition-colors focus-visible:ring-2 focus-visible:ring-ring sm:px-3 sm:text-sm",
+                  current === n.id ? "bg-secondary text-foreground" : "text-muted-foreground hover:bg-secondary/60 hover:text-foreground",
+                ]}
+              >
+                {n.label}
+              </a>
+            ))
+          }
+        </nav>
+        <div class="hidden lg:mt-auto lg:block">
+          <ActiveJob client:load lang={lang} />
+        </div>
+      </header>
+      <main id="main" class="min-w-0 flex-1 px-5 py-8 lg:px-12 lg:py-12">
+        <slot />
+      </main>
+    </div>
+    <Toaster client:load />
+  </body>
+</html>

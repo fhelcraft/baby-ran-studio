@@ -1,0 +1,14 @@
+---
+import SettingsPanel from "../components/SettingsPanel";
+import Shell from "../layouts/Shell.astro";
+import { setUiLang, t } from "../lib/i18n";
+import { listJobs, readSettings } from "../server/store";
+
+const settings = readSettings();
+setUiLang(settings.uiLang);
+const last = listJobs().find((j) => j.planUsage?.fiveHour != null);
+---
+
+<Shell title={t("Settings")} current="settings">
+  <SettingsPanel client:load lang={settings.uiLang} initial={settings} planUsage={last?.planUsage ?? null} />
+</Shell>

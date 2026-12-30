@@ -1,0 +1,15 @@
+---
+import PicturesForm from "../components/PicturesForm";
+import Shell from "../layouts/Shell.astro";
+import { setUiLang, t } from "../lib/i18n";
+import { activeId, sweepInterrupted } from "../server/runner";
+import { readSettings } from "../server/store";
+
+sweepInterrupted();
+const settings = readSettings();
+setUiLang(settings.uiLang);
+---
+
+<Shell title={t("Larawan")} current="pictures">
+  <PicturesForm client:load lang={settings.uiLang} settings={settings} busy={activeId()} />
+</Shell>

@@ -1,0 +1,111 @@
+---
+import Shell from "../layouts/Shell.astro";
+import { fmtDate, fmtDuration, picturesLabel, showLabel } from "../lib/api";
+import { setUiLang, t, tk } from "../lib/i18n";
+import { CATEGORIES, isImages, titleOf } from "../lib/types";
+import { sweepInterrupted } from "../server/runner";
+import { listJobs, readSettings } from "../server/store";
+
+sweepInterrupted();
+setUiLang(readSettings().uiLang);
+const jobs = listJobs();
+const done = jobs.filter((j) => j.status === "done");
+const other = jobs.filter((j) => j.status !== "done");
+const sets = done.filter((j) => isImages(j)).length;
+const videos = done.length - sets;
+// ?show=videos or ?show=pictures narrows the grid; anything else shows everything.
+const asked = Astro.url.searchParams.get("show");
+const show = asked === "videos" || asked === "pictures" ? asked : "all";
+const shown = done.filter((j) => (show === "all" ? true : show === "pictures" ? isImages(j) : !isImages(j)));
+const TABS = [
+  { id: "all", href: "/library", label: t("Lahat"), n: done.length },
+  { id: "videos", href: "/library?show=videos", label: t("Mga video"), n: videos },
+  { id: "pictures", href: "/library?show=pictures", label: t("Mga larawan"), n: sets },
+];
+const cat = (id: string) => t(CATEGORIES.find((c) => c.id === id)?.label ?? tk("Video"));
+const STATUS: Record<string, string> = { running: t("Ginagawa"), failed: t("Hindi natapos"), cancelled: t("Kinansela"), interrupted: t("Naputol") };
+---
+
+<Shell title={t("Library")} current="library">
+  <div class="mx-auto max-w-6xl">
+    <div class="flex flex-wrap items-end justify-between gap-4">
+      <div>
+        <p class="eyebrow">{videos === 1 ? t("{n} video", { n: videos }) : t("{n} na video", { n: videos })}{sets ? ` · ${sets === 1 ? t("{n} set ng larawan", { n: sets }) : t("{n} na set ng larawan", { n: sets })}` : ""}</p>
+        <h1 class="display mt-2 text-5xl sm:text-6xl">{t("LIBRARY")}</h1>
+      </div>
+      <a href={show === "pictures" ? "/larawan" : "/"} class="inline-flex h-11 items-center rounded-lg bg-primary px-5 text-sm font-bold text-primary-foreground outline-none transition-opacity hover:opacity-90 focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background">{t("Gumawa ng bago")}</a>
+    </div>
+
+    {
+      done.length > 0 ? (
+        <nav aria-label={t("Ipakita")} class="mt-8 inline-flex rounded-xl border border-border bg-card p-1">
+          {TABS.map((tab) => (
+            <a
+              href={tab.href}
+              aria-current={show === tab.id ? "page" : undefined}
+              class:list={[
+                "inline-flex h-9 items-center gap-2 rounded-lg px-3.5 text-sm font-semibold outline-none transition-colors focus-visible:ring-2 focus-visible:ring-ring",
+                show === tab.id ? "bg-primary text-primary-foreground" : "text-muted-foreground hover:text-foreground",
+              ]}
+            >
+              {tab.label}
+              <span class:list={["rounded-md px-1.5 py-0.5 font-mono text-[11px] tabular-nums", show === tab.id ? "bg-black/15" : "bg-secondary"]}>{tab.n}</span>
+            </a>
+          ))}
+        </nav>
+      ) : null
+    }
+
+    {
+      done.length === 0 ? (
+        <div class="mt-10 rounded-2xl border border-dashed border-border px-6 py-16 text-center">
+          <p class="text-lg font-bold">{t("Wala pang video dito.")}</p>
+          <p class="mx-auto mt-2 max-w-sm text-sm leading-relaxed text-muted-foreground">{t("Lahat ng magagawa mong video ay lalabas dito, kasama ang title at caption na handa nang i-copy.")}</p>
+        </div>
+      ) : shown.length === 0 ? (
+        <div class="mt-6 rounded-2xl border border-dashed border-border px-6 py-14 text-center">
+          <p class="text-lg font-bold">{show === "pictures" ? t("Wala pang larawan dito.") : t("Wala pang video dito.")}</p>
+          <a href={show === "pictures" ? "/larawan" : "/"} class="mt-3 inline-flex text-sm font-semibold text-primary outline-none hover:underline focus-visible:ring-2 focus-visible:ring-ring">{show === "pictures" ? t("Gumawa ng mga larawan") : t("Gumawa ng video")}</a>
+        </div>
+      ) : (
+        <ul class="mt-6 grid grid-cols-2 gap-x-5 gap-y-8 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5">
+          {shown.map((j) => (
+            <li>
+              <a href={`/jobs/${j.id}`} class="group block rounded-xl outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-4 focus-visible:ring-offset-background">
+                <div class="relative aspect-[9/16] overflow-hidden rounded-xl border border-border bg-card transition-colors group-hover:border-primary/60">
+                  {
+                    /* A picture is not 9:16: show all of it, over a blurred copy of itself that fills the tile. */
+                    j.hasThumb && isImages(j) ? <img src={`/api/videos/${j.id}?thumb=1`} alt="" aria-hidden="true" loading="lazy" class="absolute inset-0 size-full scale-125 object-cover opacity-45 blur-xl" /> : null
+                  }
+                  {j.hasThumb ? <img src={`/api/videos/${j.id}?thumb=1`} alt="" loading="lazy" class:list={["relative size-full transition-transform duration-300 group-hover:scale-[1.03]", isImages(j) ? "object-contain" : "object-cover"]} /> : null}
+                  {j.pictures ? <span class="absolute bottom-2 right-2 rounded-md bg-black/75 px-1.5 py-0.5 font-mono text-[11px] font-semibold">{picturesLabel(j.pictures.pictures.length)}</span> : null}
+                  {j.durationSec ? <span class="absolute bottom-2 right-2 rounded-md bg-black/75 px-1.5 py-0.5 font-mono text-[11px] font-semibold">{fmtDuration(j.durationSec)}</span> : null}
+                </div>
+                <p class="mt-3 line-clamp-2 text-[14px] font-bold leading-snug">{titleOf(j) || showLabel(j.label)}</p>
+                <p class="mt-1 text-xs text-muted-foreground">{isImages(j) ? t("Larawan") : cat(j.input.category)} · {fmtDate(j.createdAt)}</p>
+              </a>
+            </li>
+          ))}
+        </ul>
+      )
+    }
+
+    {
+      other.length > 0 ? (
+        <section class="mt-14" aria-label={t("Iba pang takbo")}>
+          <h2 class="eyebrow mb-3">{t("Hindi natapos o kasalukuyan")}</h2>
+          <ul class="divide-y divide-border rounded-xl border border-border bg-card">
+            {other.map((j) => (
+              <li>
+                <a href={`/jobs/${j.id}`} class="flex items-center justify-between gap-4 px-4 py-3 text-sm outline-none transition-colors hover:bg-raise focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-ring">
+                  <span class="min-w-0 truncate font-semibold">{showLabel(j.label)}</span>
+                  <span class="shrink-0 text-xs text-muted-foreground">{STATUS[j.status] ?? j.status} · {fmtDate(j.createdAt)}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ) : null
+    }
+  </div>
+</Shell>

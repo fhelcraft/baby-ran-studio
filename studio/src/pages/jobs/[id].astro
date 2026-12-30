@@ -1,0 +1,24 @@
+---
+import { existsSync, readFileSync } from "node:fs";
+import JobView from "../../components/JobView";
+import Shell from "../../layouts/Shell.astro";
+import { showLabel } from "../../lib/api";
+import { titleOf } from "../../lib/types";
+import { setUiLang } from "../../lib/i18n";
+import { sweepInterrupted } from "../../server/runner";
+import { jobFile, readJob, readSettings } from "../../server/store";
+import { withTokens } from "../../server/usage";
+
+sweepInterrupted();
+const found = readJob(Astro.params.id ?? "");
+if (!found) return Astro.redirect("/library");
+const job = withTokens(found);
+const lang = readSettings().uiLang;
+setUiLang(lang);
+const logFile = jobFile(job.id, "events.log");
+const log = existsSync(logFile) ? readFileSync(logFile, "utf8").split("\n").filter(Boolean).slice(-40) : [];
+---
+
+<Shell title={titleOf(job) || showLabel(job.label)} current="job">
+  <JobView client:load lang={lang} initial={job} initialLog={log} />
+</Shell>
