@@ -1,0 +1,349 @@
+[
+ {
+  "id": "BIDA",
+  "name": "Kuya Bandana",
+  "role": "Ang bida at host ng page. Siya ang lumalabas kapag kausap ang manonood.",
+  "mark": "Pulang bandana sa noo, puting damit",
+  "group": "Bida",
+  "look": {
+   "body": "#f4f1e6",
+   "bandana": "#d3261f"
+  }
+ },
+ {
+  "id": "LOLA",
+  "name": "Lola",
+  "role": "Ang matanda sa pamilya; maraming alam na pamahiin.",
+  "mark": "Lilang damit, abuhing pusod, salamin",
+  "group": "Pamilya",
+  "look": {
+   "body": "#8a5bb5",
+   "bun": true,
+   "hair": "#b9b6ae",
+   "glasses": true
+  }
+ },
+ {
+  "id": "TATAY",
+  "name": "Tatay",
+  "role": "Ama; tahimik pero may hirit.",
+  "mark": "Asul na damit, kayumangging flat cap",
+  "group": "Pamilya",
+  "look": {
+   "body": "#8fa9c2",
+   "flatCap": "#6b5a44"
+  }
+ },
+ {
+  "id": "ATE",
+  "name": "Ate",
+  "role": "Nakatatandang kapatid o dalaga sa kwento.",
+  "mark": "Pulang-rosas na damit, itim na pusod",
+  "group": "Pamilya",
+  "look": {
+   "body": "#c9566b",
+   "bun": true
+  }
+ },
+ {
+  "id": "BUNSO",
+  "name": "Bunso",
+  "role": "Ang bata; laging nagtatanong.",
+  "mark": "Berdeng damit, maliit",
+  "group": "Pamilya",
+  "scale": 0.7,
+  "look": {
+   "body": "#3f7a4a",
+   "shortHair": "#2a1c14"
+  }
+ },
+ {
+  "id": "PROF",
+  "name": "Prof",
+  "role": "Eksperto o siyentipiko kapag may paliwanag.",
+  "mark": "Puting damit, asul na kurbata, salamin",
+  "group": "Pamilya",
+  "look": {
+   "body": "#e4e9ec",
+   "glasses": true,
+   "tie": "#28518b"
+  }
+ },
+ {
+  "id": "TINDERA",
+  "name": "Tindera",
+  "role": "Nagtitinda sa palengke o karinderya.",
+  "mark": "Dilaw na damit, maikling buhok",
+  "group": "Pamilya",
+  "look": {
+   "body": "#e2a748",
+   "shortHair": "#2a1c14"
+  }
+ },
+ {
+  "id": "FOREIGNER",
+  "name": "Foreigner",
+  "role": "Ang nalilitong turista.",
+  "mark": "Kahel na damit, blonde",
+  "group": "Pamilya",
+  "look": {
+   "body": "#e07b39",
+   "shortHair": "#e9cf6a"
+  }
+ },
+ {
+  "id": "NENA",
+  "name": "Aling Nena",
+  "role": "May-ari ng sari-sari store; hawak ang listahan ng utang.",
+  "mark": "Pulang damit, abuhing pusod, salamin",
+  "group": "Mga kwento",
+  "look": {
+   "body": "#c9566b",
+   "bun": true,
+   "hair": "#9a9a9a",
+   "glasses": true
+  }
+ },
+ {
+  "id": "NANAY",
+  "name": "Nanay",
+  "role": "Ang nanay na nagtitipid para sa tatlong anak; ang bida ng mga kwentong pampamilya.",
+  "mark": "Berde-abong duster, kayumangging pusod",
+  "group": "Mga kwento",
+  "look": {
+   "body": "#5f8a7a",
+   "bun": true,
+   "hair": "#3a2a1e"
+  }
+ },
+ {
+  "id": "BOYET",
+  "name": "Boyet",
+  "role": "Tambay na malakas manlibre, walang pambayad.",
+  "mark": "Puting sando, pulang flat cap",
+  "group": "Mga kwento",
+  "look": {
+   "body": "#efe9d6",
+   "flatCap": "#c8241c"
+  }
+ },
+ {
+  "id": "JOMAR",
+  "name": "Jomar",
+  "role": "Rider ng Click na mahilig mag-upgrade.",
+  "mark": "Dilaw na damit, itim na buhok",
+  "group": "Mga kwento",
+  "look": {
+   "body": "#e2a748",
+   "shortHair": "#2a1c14"
+  }
+ },
+ {
+  "id": "PAENG",
+  "name": "Paeng",
+  "role": "Tropa ni Jomar; naka-NMAX, tapos naka-kotse.",
+  "mark": "Maitim na asul, salamin",
+  "group": "Mga kwento",
+  "look": {
+   "body": "#2f3e5c",
+   "glasses": true
+  }
+ },
+ {
+  "id": "TONTON",
+  "name": "Tonton",
+  "role": "Nag-gym para sa crush.",
+  "mark": "Berdeng damit, malaki ang katawan",
+  "group": "Mga kwento",
+  "look": {
+   "body": "#6fbf73",
+   "shortHair": "#2a1c14",
+   "buff": 0.9
+  }
+ },
+ {
+  "id": "MICA",
+  "name": "Mica",
+  "role": "Ang crush ni Tonton.",
+  "mark": "Rosas na damit, itim na pusod",
+  "group": "Mga kwento",
+  "look": {
+   "body": "#e86a9a",
+   "bun": true,
+   "hair": "#2a1c14"
+  }
+ },
+ {
+  "id": "JEPOY",
+  "name": "Jepoy",
+  "role": "May utang kay Aling Nena; laging umiiwas.",
+  "mark": "Teal na damit, blonde na buhok",
+  "group": "Mga kwento",
+  "look": {
+   "body": "#3f8fa8",
+   "shortHair": "#d9a441"
+  }
+ },
+ {
+  "id": "TOL",
+  "name": "Tol",
+  "role": "Ang tropa; ang nagsasabi ng \"Awit.\"",
+  "mark": "Lilang damit, itim na buhok",
+  "group": "Mga kwento",
+  "look": {
+   "body": "#7a5a8f",
+   "shortHair": "#2a1c14"
+  }
+ },
+ {
+  "id": "M_BINATA",
+  "name": "Binata",
+  "role": "Karaniwang tao o magsasaka noong unang panahon.",
+  "mark": "Kremang kamisa, salakot",
+  "group": "Makasaysayan",
+  "bright": true,
+  "look": {
+   "body": "#f3e6c4",
+   "salakot": "#c9a66a"
+  }
+ },
+ {
+  "id": "M_DALAGA",
+  "name": "Dalaga",
+  "role": "Dalaga noong panahon ng Kastila.",
+  "mark": "Pulang baro, itim na pusod",
+  "group": "Makasaysayan",
+  "bright": true,
+  "look": {
+   "body": "#c9566b",
+   "bun": true,
+   "hair": "#2a1c14"
+  }
+ },
+ {
+  "id": "M_PRAYLE",
+  "name": "Prayle",
+  "role": "Paring Kastila.",
+  "mark": "Kayumangging abito na may talukbong",
+  "group": "Makasaysayan",
+  "bright": true,
+  "look": {
+   "body": "#5a4636",
+   "hood": "#4a382a"
+  }
+ },
+ {
+  "id": "M_GUWARDIA",
+  "name": "Guwardiya Sibil",
+  "role": "Sundalo ng kolonyal na pamahalaan.",
+  "mark": "Asul na uniporme at gora",
+  "group": "Makasaysayan",
+  "bright": true,
+  "look": {
+   "body": "#2f4f7f",
+   "cap": "#1f3355"
+  }
+ },
+ {
+  "id": "M_ILUSTRADO",
+  "name": "Ilustrado",
+  "role": "Edukadong Pilipino; manunulat o repormista.",
+  "mark": "Itim na amerikana, pulang kurbata, salamin",
+  "group": "Makasaysayan",
+  "bright": true,
+  "look": {
+   "body": "#2a2a33",
+   "tie": "#b3352b",
+   "glasses": true
+  }
+ },
+ {
+  "id": "M_LOLA",
+  "name": "Lola (noon)",
+  "role": "Matanda sa baryo; tagapagkwento.",
+  "mark": "Lilang baro, abuhing pusod",
+  "group": "Makasaysayan",
+  "bright": true,
+  "look": {
+   "body": "#7a5a8f",
+   "bun": true,
+   "hair": "#c9c4b4"
+  }
+ },
+ {
+  "id": "M_BATA",
+  "name": "Bata (noon)",
+  "role": "Batang taga-baryo.",
+  "mark": "Berdeng damit, maliit",
+  "group": "Makasaysayan",
+  "bright": true,
+  "scale": 0.7,
+  "look": {
+   "body": "#5f9550",
+   "shortHair": "#2a1c14"
+  }
+ },
+ {
+  "id": "P_TROPA",
+  "name": "Tropa",
+  "role": "Kabarkada ng bida.",
+  "mark": "Teal na damit at flat cap",
+  "group": "Pop",
+  "bright": true,
+  "look": {
+   "body": "#27c9b8",
+   "flatCap": "#1f7f76"
+  }
+ },
+ {
+  "id": "P_ATE",
+  "name": "Ate (pop)",
+  "role": "Ang mataray pero mabait.",
+  "mark": "Violet na damit, itim na pusod",
+  "group": "Pop",
+  "bright": true,
+  "look": {
+   "body": "#9b5de5",
+   "bun": true,
+   "hair": "#2a1c14"
+  }
+ },
+ {
+  "id": "P_KUYA",
+  "name": "Kuya (pop)",
+  "role": "Laging naka-cellphone.",
+  "mark": "Kahel na damit, salamin",
+  "group": "Pop",
+  "bright": true,
+  "look": {
+   "body": "#ff9f1c",
+   "glasses": true
+  }
+ },
+ {
+  "id": "P_NANAY",
+  "name": "Nanay",
+  "role": "Ang may huling salita sa bahay.",
+  "mark": "Rosas na damit, kayumangging pusod",
+  "group": "Pop",
+  "bright": true,
+  "look": {
+   "body": "#ff8ad0",
+   "bun": true,
+   "hair": "#5a3a26"
+  }
+ },
+ {
+  "id": "P_BUNSO",
+  "name": "Bunso (pop)",
+  "role": "Ang makulit na bunso.",
+  "mark": "Dilaw na damit, maliit",
+  "group": "Pop",
+  "bright": true,
+  "scale": 0.7,
+  "look": {
+   "body": "#ffd23f",
+   "shortHair": "#5a3a26"
+  }
+ }
+]

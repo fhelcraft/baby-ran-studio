@@ -1,0 +1,13 @@
+node_modules/
+out/
+.venv/
+*.tmp.wav
+*.raw
+.DS_Store
+.env
+reference/
+/*.mp3
+/*.mp4
+studio/data/
+studio/dist/
+studio/.astro/
